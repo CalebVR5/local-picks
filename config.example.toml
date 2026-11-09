@@ -1,0 +1,14 @@
+# Copy to config.toml (git-ignored) and edit for this machine.
+# Relative paths are resolved from the folder holding the config file.
+
+[paths]
+# Root of the music library on the external SSD.
+library = "/Volumes/YOUR_SSD/path/to/music"
+# SQLite database and vector indexes.
+data_dir = "data"
+# Cached decoded audio and embeddings, on the internal drive.
+cache_dir = "data/cache"
+
+[llm]
+model = "qwen2.5:7b"
+host = "http://localhost:11434"

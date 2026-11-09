@@ -1,0 +1,37 @@
+# Audio is copyrighted and must never be committed
+*.mp3
+*.flac
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.opus
+
+# Local state: database, indexes, caches, model files
+data/
+models/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.faiss
+
+# Machine-specific settings
+config.toml
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# macOS and editors
+.DS_Store
+._*
+.vscode/
+.idea/
