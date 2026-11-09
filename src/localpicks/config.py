@@ -11,7 +11,7 @@ CONFIG_ENV_VAR = "LOCALPICKS_CONFIG"
 DEFAULT_CONFIG_NAME = "config.toml"
 
 _ALLOWED_KEYS = {
-    "paths": {"library", "data_dir", "cache_dir"},
+    "paths": {"library", "data_dir", "cache_dir", "exports_dir"},
     "llm": {"model", "host"},
 }
 
@@ -25,12 +25,17 @@ class Config:
     library_path: Path | None
     data_dir: Path
     cache_dir: Path
+    exports_dir: Path
     llm_model: str
     llm_host: str
 
     @property
     def db_path(self) -> Path:
         return self.data_dir / "localpicks.db"
+
+    @property
+    def clap_index_path(self) -> Path:
+        return self.data_dir / "clap.faiss"
 
 
 def load_config(path: Path | str | None = None) -> Config:
@@ -62,6 +67,7 @@ def load_config(path: Path | str | None = None) -> Config:
         library_path=_resolve(library, base) if library else None,
         data_dir=_resolve(paths.get("data_dir", "data"), base),
         cache_dir=_resolve(paths.get("cache_dir", "data/cache"), base),
+        exports_dir=_resolve(paths.get("exports_dir", "exports"), base),
         llm_model=llm.get("model", "qwen2.5:7b"),
         llm_host=llm.get("host", "http://localhost:11434"),
     )

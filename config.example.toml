@@ -8,6 +8,8 @@ library = "/Volumes/YOUR_SSD/path/to/music"
 data_dir = "data"
 # Cached decoded audio and embeddings, on the internal drive.
 cache_dir = "data/cache"
+# CSV logs and graphs.
+exports_dir = "exports"
 
 [llm]
 model = "qwen2.5:7b"
