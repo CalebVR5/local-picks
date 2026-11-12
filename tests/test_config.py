@@ -3,14 +3,35 @@ import pytest
 from localpicks.config import ConfigError, load_config
 
 
-def test_defaults_apply_without_a_config_file(tmp_path, monkeypatch):
-    monkeypatch.chdir(tmp_path)
+def test_defaults_are_rooted_at_the_project_not_the_shell(tmp_path, monkeypatch):
+    project = tmp_path / "project"
+    project.mkdir()
+    elsewhere = tmp_path / "elsewhere"
+    elsewhere.mkdir()
+    monkeypatch.chdir(elsewhere)
     monkeypatch.delenv("LOCALPICKS_CONFIG", raising=False)
+    monkeypatch.setattr("localpicks.config.PROJECT_ROOT", project)
 
     config = load_config()
 
     assert config.library_path is None
-    assert config.db_path == tmp_path.resolve() / "data" / "localpicks.db"
+    assert config.db_path == project.resolve() / "data" / "localpicks.db"
+
+
+def test_project_config_is_found_from_another_folder(tmp_path, monkeypatch):
+    project = tmp_path / "project"
+    project.mkdir()
+    (project / "config.toml").write_text('[paths]\nlibrary = "/music"\n')
+    elsewhere = tmp_path / "elsewhere"
+    elsewhere.mkdir()
+    monkeypatch.chdir(elsewhere)
+    monkeypatch.delenv("LOCALPICKS_CONFIG", raising=False)
+    monkeypatch.setattr("localpicks.config.PROJECT_ROOT", project)
+
+    config = load_config()
+
+    assert str(config.library_path) == "/music"
+    assert config.data_dir == project.resolve() / "data"
 
 
 def test_relative_paths_resolve_from_the_config_folder(tmp_path):

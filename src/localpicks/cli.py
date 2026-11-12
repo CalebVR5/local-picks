@@ -18,6 +18,7 @@ from localpicks.scanner import (
     scan_library,
     write_removal_log,
 )
+from localpicks.groups import GroupFileError
 from localpicks.store import SearchError
 
 
@@ -182,6 +183,81 @@ def _cmd_recommend(
     return 0
 
 
+def _groups_file(config: Config):
+    return config.labels_dir / "title_groups.csv"
+
+
+def _cmd_groups_suggest(config: Config, force: bool) -> int:
+    from localpicks.groups import write_review_file
+
+    conn = connect(config.db_path)
+    try:
+        init_db(conn)
+        repeated = write_review_file(conn, _groups_file(config), force)
+    finally:
+        conn.close()
+    print(f"Suggested {repeated} repeated-title groups: {_groups_file(config)}")
+    print("Edit the `group` column, then run `localpicks groups-apply`.")
+    return 0
+
+
+def _cmd_groups_apply(config: Config) -> int:
+    from localpicks.groups import apply_groups
+
+    conn = connect(config.db_path)
+    try:
+        init_db(conn)
+        groups, tracks = apply_groups(conn, _groups_file(config))
+    finally:
+        conn.close()
+    print(f"Loaded {groups} title groups covering {tracks} tracks.")
+    return 0
+
+
+def _cmd_eval(config: Config) -> int:
+    from localpicks import evaluate
+    from localpicks.store import CLAP_MODEL_ID
+
+    conn = connect(config.db_path)
+    try:
+        init_db(conn)
+        groups = evaluate.load_groups(conn)
+        if not groups:
+            raise SearchError("No title groups loaded. Run `localpicks groups-apply`.")
+        representations = [
+            evaluate.load_clap(conn, config.cache_dir, CLAP_MODEL_ID),
+            evaluate.load_mfcc(conn),
+        ]
+        results = {rep.name: evaluate.same_song_queries(rep, groups) for rep in representations}
+        summaries = [evaluate.summarize(name, items) for name, items in results.items()]
+        random_score = evaluate.random_recall(
+            results["CLAP"], len(representations[0].track_ids)
+        )
+        difference = evaluate.paired_difference(results["CLAP"], results["MFCC"])
+        exports = config.exports_dir
+        evaluate.write_summary_csv(summaries, random_score, exports / "same_song_recall.csv")
+        evaluate.write_per_track_csv(conn, results, exports / "same_song_recall_per_track.csv")
+        evaluate.plot_recall(summaries, random_score, exports / "same_song_recall.png")
+    finally:
+        conn.close()
+
+    first = summaries[0]
+    print(
+        f"Same-song recall@10 over {first.queries} tracks in {first.groups} groups, "
+        f"searching {len(representations[0].track_ids)} tracks:"
+    )
+    for row in summaries:
+        print(
+            f"  {row.name:<6} {row.recall:.3f}  (95% CI {row.recall_low:.3f}-"
+            f"{row.recall_high:.3f})  at least one version found: {row.hit_rate:.1%}"
+        )
+    print(f"  Random {random_score:.3f}")
+    mean, low, high = difference
+    print(f"CLAP minus MFCC: {mean:+.3f} (95% CI {low:+.3f} to {high:+.3f})")
+    print(f"Results in {exports}")
+    return 0
+
+
 def _cmd_smoke_llm(config: Config) -> int:
     print(f"Asking {config.llm_model} for JSON. The first load can take a minute.")
     try:
@@ -209,6 +285,10 @@ def _build_parser() -> argparse.ArgumentParser:
     target.add_argument("--seed", help="title of the seed track")
     target.add_argument("--track-id", type=int, help="ID of the seed track")
     recommend.add_argument("--count", type=int, default=10, help="results to return")
+    suggest = commands.add_parser("groups-suggest", help="write title groups for review")
+    suggest.add_argument("--force", action="store_true", help="overwrite the review file")
+    commands.add_parser("groups-apply", help="load reviewed title groups")
+    commands.add_parser("eval", help="run the same-song recall evaluation")
     commands.add_parser("smoke-llm", help="check Ollama returns valid JSON")
     return parser
 
@@ -227,8 +307,14 @@ def main(argv: list[str] | None = None) -> int:
             return _cmd_build_index(config)
         if args.command == "recommend":
             return _cmd_recommend(config, args.seed, args.track_id, args.count)
+        if args.command == "groups-suggest":
+            return _cmd_groups_suggest(config, args.force)
+        if args.command == "groups-apply":
+            return _cmd_groups_apply(config)
+        if args.command == "eval":
+            return _cmd_eval(config)
         return _cmd_smoke_llm(config)
-    except (ConfigError, SchemaVersionError, ScanError, SearchError) as exc:
+    except (ConfigError, SchemaVersionError, ScanError, SearchError, GroupFileError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1
 

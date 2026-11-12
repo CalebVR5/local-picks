@@ -10,6 +10,8 @@ data_dir = "data"
 cache_dir = "data/cache"
 # CSV logs and graphs.
 exports_dir = "exports"
+# Hand-made labels, such as reviewed title groups. Commit these.
+labels_dir = "labels"
 
 [llm]
 model = "qwen2.5:7b"

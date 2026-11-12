@@ -9,9 +9,11 @@ from pathlib import Path
 
 CONFIG_ENV_VAR = "LOCALPICKS_CONFIG"
 DEFAULT_CONFIG_NAME = "config.toml"
+# The repository root: src/localpicks/config.py -> local-picks/.
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 _ALLOWED_KEYS = {
-    "paths": {"library", "data_dir", "cache_dir", "exports_dir"},
+    "paths": {"library", "data_dir", "cache_dir", "exports_dir", "labels_dir"},
     "llm": {"model", "host"},
 }
 
@@ -26,6 +28,7 @@ class Config:
     data_dir: Path
     cache_dir: Path
     exports_dir: Path
+    labels_dir: Path
     llm_model: str
     llm_host: str
 
@@ -39,13 +42,20 @@ class Config:
 
 
 def load_config(path: Path | str | None = None) -> Config:
-    """Load settings from `path`, $LOCALPICKS_CONFIG, or ./config.toml.
+    """Load settings from `path`, $LOCALPICKS_CONFIG, ./config.toml, or the
+    project folder's config.toml, in that order.
 
-    A named file must exist. With no file named and no ./config.toml, the
-    defaults apply, rooted at the current directory.
+    A named file must exist. With no file found, the defaults apply, rooted at
+    the project folder, so a command run from another folder never creates a
+    stray empty database there.
     """
     named = path if path is not None else os.environ.get(CONFIG_ENV_VAR)
-    config_path = Path(named if named else DEFAULT_CONFIG_NAME).expanduser()
+    if named:
+        config_path = Path(named).expanduser()
+    elif Path(DEFAULT_CONFIG_NAME).is_file():
+        config_path = Path(DEFAULT_CONFIG_NAME)
+    else:
+        config_path = PROJECT_ROOT / DEFAULT_CONFIG_NAME
 
     if config_path.is_file():
         try:
@@ -68,6 +78,7 @@ def load_config(path: Path | str | None = None) -> Config:
         data_dir=_resolve(paths.get("data_dir", "data"), base),
         cache_dir=_resolve(paths.get("cache_dir", "data/cache"), base),
         exports_dir=_resolve(paths.get("exports_dir", "exports"), base),
+        labels_dir=_resolve(paths.get("labels_dir", "labels"), base),
         llm_model=llm.get("model", "qwen2.5:7b"),
         llm_host=llm.get("host", "http://localhost:11434"),
     )

@@ -30,7 +30,7 @@ _DERIVED_TABLES = ("audio_features", "clusters", "enrichment", "evidence")
 
 _VOLUME_FOLDER = re.compile(r"^Vol\. \d+ - (.+)$")
 _PARENTHETICAL = re.compile(r"\(([^()]*)\)")
-_MARIO_KART_WORLD_ALBUM = "Mario Kart World"
+MARIO_KART_WORLD_ALBUM = "Mario Kart World"
 # Trailing parentheticals in Mario Kart World titles that are not source games.
 _NOT_A_GAME = {
     "Extended",
@@ -137,7 +137,7 @@ def source_label(relative_path: str, title: str, soundtrack: str | None) -> str 
         if match:
             return match.group(1)
 
-    if soundtrack and soundtrack.startswith(_MARIO_KART_WORLD_ALBUM):
+    if soundtrack and soundtrack.startswith(MARIO_KART_WORLD_ALBUM):
         groups = _PARENTHETICAL.findall(title)
         if groups and groups[-1] not in _NOT_A_GAME:
             return groups[-1]

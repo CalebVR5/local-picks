@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-CLAP_MODEL_ID = "laion/larger_clap_music"
+CLAP_MODEL_ID = "laion/larger_clap_general"
 
 
 class SearchError(Exception):
