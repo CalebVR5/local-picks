@@ -37,14 +37,31 @@ def is_silent(window: np.ndarray) -> bool:
     return float(np.sqrt(np.mean(np.square(window)))) < SILENCE_RMS
 
 
-def extract_features(windows: list[np.ndarray], sample_rate: int) -> AudioFeatures:
-    """Summarize non-silent windows of one track."""
-    resampled = [
+def _resample(windows: list[np.ndarray], sample_rate: int) -> list[np.ndarray]:
+    return [
         librosa.resample(
             window, orig_sr=sample_rate, target_sr=ANALYSIS_RATE, res_type="soxr_hq"
         )
         for window in windows
     ]
+
+
+def _summarize_mfcc(frames: np.ndarray) -> np.ndarray:
+    return np.concatenate([frames.mean(axis=1), frames.var(axis=1)]).astype(np.float32)
+
+
+def mfcc_vector(windows: list[np.ndarray], sample_rate: int) -> np.ndarray:
+    """The MFCC baseline alone, computed exactly as in extract_features."""
+    frames = [
+        librosa.feature.mfcc(y=window, sr=ANALYSIS_RATE, n_mfcc=N_MFCC)
+        for window in _resample(windows, sample_rate)
+    ]
+    return _summarize_mfcc(np.concatenate(frames, axis=1))
+
+
+def extract_features(windows: list[np.ndarray], sample_rate: int) -> AudioFeatures:
+    """Summarize non-silent windows of one track."""
+    resampled = _resample(windows, sample_rate)
     per_window = [_analyse_window(window) for window in resampled]
     all_samples = np.concatenate(resampled)
     mfcc_frames = np.concatenate([item["mfcc"] for item in per_window], axis=1)
@@ -60,9 +77,7 @@ def extract_features(windows: list[np.ndarray], sample_rate: int) -> AudioFeatur
         spectral_centroid=float(np.mean([item["centroid"] for item in per_window])),
         onset_density=float(np.mean([item["onset_density"] for item in per_window])),
         harmonic_percussive_ratio=float(harmonic / percussive) if percussive > 0 else None,
-        mfcc_vector=np.concatenate(
-            [mfcc_frames.mean(axis=1), mfcc_frames.var(axis=1)]
-        ).astype(np.float32),
+        mfcc_vector=_summarize_mfcc(mfcc_frames),
     )
 
 

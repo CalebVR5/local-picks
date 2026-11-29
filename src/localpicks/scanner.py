@@ -24,6 +24,7 @@ MIN_DURATION_SECONDS = 60.0
 
 REASON_TOO_SHORT = "under_60_seconds"
 REASON_UNREADABLE = "unreadable"
+REASON_REVIEWED = "removed_in_review"
 
 # Tables computed from the audio, which go stale when a file's contents change.
 _DERIVED_TABLES = ("audio_features", "clusters", "enrichment", "evidence")
@@ -149,8 +150,12 @@ def scan_library(
     library: Path,
     min_duration: float = MIN_DURATION_SECONDS,
     progress: ProgressFn | None = None,
+    excluded: frozenset[str] = frozenset(),
 ) -> ScanReport:
-    """Bring the `tracks` table in line with the files in `library`."""
+    """Bring the `tracks` table in line with the files in `library`.
+
+    `excluded` holds relative paths a reviewer removed; they are left out
+    like short tracks, and deleted if already in the table."""
     if not library.is_dir():
         raise ScanError(f"Library folder not found (is the drive mounted?): {library}")
 
@@ -169,6 +174,11 @@ def scan_library(
 
     for index, path in enumerate(files, start=1):
         relative = path.relative_to(library).as_posix()
+        if relative in excluded:
+            report.removals.append(Removal(relative, REASON_REVIEWED))
+            if progress:
+                progress(index, len(files))
+            continue
         outcome = _examine(path, relative, existing, min_duration, report)
         if outcome == "keep":
             kept.add(relative)

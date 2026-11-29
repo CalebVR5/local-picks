@@ -1,0 +1,5 @@
+representation,queries,groups,recall_at_10,ci95_low,ci95_high,hit_rate_at_10
+CLAP,448,169,0.4314,0.3686,0.4968,0.5536
+MERT,448,169,0.4373,0.3787,0.4984,0.5759
+MFCC,448,169,0.3445,0.2836,0.4071,0.4799
+Random,448,169,0.0068,,,

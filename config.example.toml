@@ -8,6 +8,8 @@ library = "/Volumes/YOUR_SSD/path/to/music"
 data_dir = "data"
 # Cached decoded audio and embeddings, on the internal drive.
 cache_dir = "data/cache"
+# FMA-small for the genre sanity check (holds fma_small/ and fma_metadata/).
+# fma = "/Volumes/T7/fma"
 # CSV logs and graphs.
 exports_dir = "exports"
 # Hand-made labels, such as reviewed title groups. Commit these.

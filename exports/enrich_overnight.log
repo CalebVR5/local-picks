@@ -1,0 +1,120 @@
+
+=== 2026-11-17 17:45:04 localpicks enrich --limit 200
+Enriching 200 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  track 782: invalid after 2 attempts: reply: Value error, instrumentation: repeated label
+  track 1355: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  25/200 tracks, 55 min elapsed
+  track 1383: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 953: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 485: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  50/200 tracks, 83 min elapsed
+  track 1152: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  75/200 tracks, 114 min elapsed
+  track 639: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  100/200 tracks, 134 min elapsed
+  125/200 tracks, 156 min elapsed
+  150/200 tracks, 178 min elapsed
+  track 795: invalid after 2 attempts: reply: Value error, moods: repeated label
+  175/200 tracks, 204 min elapsed
+Ollama stopped answering: an error was encountered while running the model: unexpected EOF (status code: 500). Rerun to resume.
+
+=== 2026-11-17 21:23:21 localpicks enrich --title-only --limit 200
+Enriching 200 tracks with qwen2.5:7b (title-only-v1); cached answers are reused.
+  25/200 tracks, 16 min elapsed
+  50/200 tracks, 30 min elapsed
+  75/200 tracks, 57 min elapsed
+  100/200 tracks, 73 min elapsed
+  125/200 tracks, 88 min elapsed
+  150/200 tracks, 101 min elapsed
+  175/200 tracks, 110 min elapsed
+  200/200 tracks, 121 min elapsed
+Asked the LLM about 200 tracks (0 invalid), reused 0 cached answers.
+qwen2.5:7b evidence-v1: 186 tracks, schema-valid 95.7% (155 first try), unsupported claims 11.2% of 2375, 70.2 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 3%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+
+=== 2026-11-17 23:24:51 localpicks enrich
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  track 1157: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1260: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  200/1477 tracks, 12 min elapsed
+  225/1477 tracks, 33 min elapsed
+  track 903: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+
+=== 2026-11-18 21:30:09 localpicks enrich --limit 200
+Enriching 200 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/200 tracks, 0 min elapsed
+  50/200 tracks, 0 min elapsed
+  75/200 tracks, 0 min elapsed
+  100/200 tracks, 0 min elapsed
+  125/200 tracks, 0 min elapsed
+  150/200 tracks, 0 min elapsed
+  175/200 tracks, 0 min elapsed
+  200/200 tracks, 0 min elapsed
+Asked the LLM about 0 tracks (0 invalid), reused 200 cached answers.
+qwen2.5:7b evidence-v1: 237 tracks, schema-valid 95.4% (193 first try), unsupported claims 11.3% of 3005, 66.8 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 3%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+
+=== 2026-11-18 21:30:10 localpicks enrich --title-only --limit 200
+Enriching 200 tracks with qwen2.5:7b (title-only-v1); cached answers are reused.
+  25/200 tracks, 0 min elapsed
+  50/200 tracks, 0 min elapsed
+  75/200 tracks, 0 min elapsed
+  100/200 tracks, 0 min elapsed
+  125/200 tracks, 0 min elapsed
+  150/200 tracks, 0 min elapsed
+  175/200 tracks, 0 min elapsed
+  200/200 tracks, 0 min elapsed
+Asked the LLM about 0 tracks (0 invalid), reused 200 cached answers.
+qwen2.5:7b evidence-v1: 237 tracks, schema-valid 95.4% (193 first try), unsupported claims 11.3% of 3005, 66.8 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 3%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+
+=== 2026-11-18 21:30:10 localpicks enrich
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  200/1477 tracks, 0 min elapsed
+  225/1477 tracks, 0 min elapsed
+  250/1477 tracks, 6 min elapsed
+  track 191: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  275/1477 tracks, 18 min elapsed
+  track 925: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  300/1477 tracks, 30 min elapsed
+  track 1196: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  325/1477 tracks, 43 min elapsed
+  track 519: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1301: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 600: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  350/1477 tracks, 56 min elapsed
+  track 1402: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  375/1477 tracks, 69 min elapsed
+  track 35: invalid after 2 attempts: reply: Value error, style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  400/1477 tracks, 83 min elapsed
+  track 40: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 939: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  425/1477 tracks, 97 min elapsed
+  track 1173: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  450/1477 tracks, 111 min elapsed
+  track 146: invalid after 2 attempts: reply: Value error, instrumentation: 'unknown' must stand alone
+  475/1477 tracks, 125 min elapsed
+  track 922: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence

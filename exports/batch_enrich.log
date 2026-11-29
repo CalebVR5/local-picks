@@ -1,0 +1,2829 @@
+=== 2026-11-19 14:55:17 batch 1/3: enrich --limit 548
+Enriching 548 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/548 tracks, 0 min elapsed
+  50/548 tracks, 0 min elapsed
+  75/548 tracks, 0 min elapsed
+  100/548 tracks, 0 min elapsed
+  125/548 tracks, 0 min elapsed
+  150/548 tracks, 0 min elapsed
+  175/548 tracks, 0 min elapsed
+  200/548 tracks, 0 min elapsed
+  225/548 tracks, 0 min elapsed
+  250/548 tracks, 0 min elapsed
+  275/548 tracks, 0 min elapsed
+  300/548 tracks, 0 min elapsed
+  325/548 tracks, 0 min elapsed
+  350/548 tracks, 0 min elapsed
+  375/548 tracks, 0 min elapsed
+  400/548 tracks, 0 min elapsed
+  425/548 tracks, 0 min elapsed
+  450/548 tracks, 0 min elapsed
+  475/548 tracks, 0 min elapsed
+=== 2026-11-19 14:55:48 memory tight (free 7% swap 6249M): stopping
+=== 2026-11-19 19:26:41 batch 1/3: enrich --limit 548
+Enriching 548 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/548 tracks, 0 min elapsed
+  50/548 tracks, 0 min elapsed
+  75/548 tracks, 0 min elapsed
+  100/548 tracks, 0 min elapsed
+  125/548 tracks, 0 min elapsed
+  150/548 tracks, 0 min elapsed
+  175/548 tracks, 0 min elapsed
+  200/548 tracks, 0 min elapsed
+  225/548 tracks, 0 min elapsed
+  250/548 tracks, 0 min elapsed
+  275/548 tracks, 0 min elapsed
+  300/548 tracks, 0 min elapsed
+  325/548 tracks, 0 min elapsed
+  350/548 tracks, 0 min elapsed
+  375/548 tracks, 0 min elapsed
+  400/548 tracks, 0 min elapsed
+  425/548 tracks, 0 min elapsed
+  450/548 tracks, 0 min elapsed
+  475/548 tracks, 0 min elapsed
+=== 2026-11-19 19:27:11 memory tight (free 9% swap 2642M): stopping
+=== 2026-11-19 19:31:03 batch 1/3: enrich --limit 548
+Enriching 548 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/548 tracks, 0 min elapsed
+  50/548 tracks, 0 min elapsed
+  75/548 tracks, 0 min elapsed
+  100/548 tracks, 0 min elapsed
+  125/548 tracks, 0 min elapsed
+  150/548 tracks, 0 min elapsed
+  175/548 tracks, 0 min elapsed
+  200/548 tracks, 0 min elapsed
+  225/548 tracks, 0 min elapsed
+  250/548 tracks, 0 min elapsed
+  275/548 tracks, 0 min elapsed
+  300/548 tracks, 0 min elapsed
+  325/548 tracks, 0 min elapsed
+  350/548 tracks, 0 min elapsed
+  375/548 tracks, 0 min elapsed
+  400/548 tracks, 0 min elapsed
+  425/548 tracks, 0 min elapsed
+  450/548 tracks, 0 min elapsed
+  475/548 tracks, 0 min elapsed
+  500/548 tracks, 5 min elapsed
+  track 1217: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  525/548 tracks, 15 min elapsed
+=== 2026-11-19 19:52:05 memory tight (free 9% swap 5661M): stopping
+=== 2026-11-19 21:18:06 batch 1/11: enrich --limit 563
+Enriching 563 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/563 tracks, 0 min elapsed
+  50/563 tracks, 0 min elapsed
+  75/563 tracks, 0 min elapsed
+  100/563 tracks, 0 min elapsed
+  125/563 tracks, 0 min elapsed
+  150/563 tracks, 0 min elapsed
+  175/563 tracks, 0 min elapsed
+  200/563 tracks, 0 min elapsed
+  225/563 tracks, 0 min elapsed
+  250/563 tracks, 0 min elapsed
+  275/563 tracks, 0 min elapsed
+  300/563 tracks, 0 min elapsed
+  325/563 tracks, 0 min elapsed
+  350/563 tracks, 0 min elapsed
+  375/563 tracks, 0 min elapsed
+  400/563 tracks, 0 min elapsed
+  425/563 tracks, 0 min elapsed
+  450/563 tracks, 0 min elapsed
+  475/563 tracks, 0 min elapsed
+  500/563 tracks, 0 min elapsed
+  525/563 tracks, 0 min elapsed
+  550/563 tracks, 4 min elapsed
+  563/563 tracks, 10 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 538 cached answers.
+qwen2.5:7b evidence-v1: 563 tracks, schema-valid 95.6% (468 first try), unsupported claims 11.3% of 7161, 45.8 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 1%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-19 21:28:08 batch 1 done, 563 cached answers
+=== 2026-11-19 21:31:08 batch 2/11: enrich --limit 588
+Enriching 588 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/588 tracks, 0 min elapsed
+  50/588 tracks, 0 min elapsed
+  75/588 tracks, 0 min elapsed
+  100/588 tracks, 0 min elapsed
+  125/588 tracks, 0 min elapsed
+  150/588 tracks, 0 min elapsed
+  175/588 tracks, 0 min elapsed
+  200/588 tracks, 0 min elapsed
+  225/588 tracks, 0 min elapsed
+  250/588 tracks, 0 min elapsed
+  275/588 tracks, 0 min elapsed
+  300/588 tracks, 0 min elapsed
+  325/588 tracks, 0 min elapsed
+  350/588 tracks, 0 min elapsed
+  375/588 tracks, 0 min elapsed
+  400/588 tracks, 0 min elapsed
+  425/588 tracks, 0 min elapsed
+  450/588 tracks, 0 min elapsed
+  475/588 tracks, 0 min elapsed
+  500/588 tracks, 0 min elapsed
+  525/588 tracks, 0 min elapsed
+  550/588 tracks, 0 min elapsed
+  575/588 tracks, 5 min elapsed
+  588/588 tracks, 10 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 563 cached answers.
+qwen2.5:7b evidence-v1: 588 tracks, schema-valid 95.7% (489 first try), unsupported claims 11.6% of 7471, 44.9 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-19 21:41:39 batch 2 done, 588 cached answers
+=== 2026-11-19 21:44:39 batch 3/11: enrich --limit 613
+Enriching 613 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/613 tracks, 0 min elapsed
+  50/613 tracks, 0 min elapsed
+  75/613 tracks, 0 min elapsed
+  100/613 tracks, 0 min elapsed
+  125/613 tracks, 0 min elapsed
+  150/613 tracks, 0 min elapsed
+  175/613 tracks, 0 min elapsed
+  200/613 tracks, 0 min elapsed
+  225/613 tracks, 0 min elapsed
+  250/613 tracks, 0 min elapsed
+  275/613 tracks, 0 min elapsed
+  300/613 tracks, 0 min elapsed
+  325/613 tracks, 0 min elapsed
+  350/613 tracks, 0 min elapsed
+  375/613 tracks, 0 min elapsed
+  400/613 tracks, 0 min elapsed
+  425/613 tracks, 0 min elapsed
+  450/613 tracks, 0 min elapsed
+  475/613 tracks, 0 min elapsed
+  500/613 tracks, 0 min elapsed
+  525/613 tracks, 0 min elapsed
+  550/613 tracks, 0 min elapsed
+  575/613 tracks, 0 min elapsed
+  600/613 tracks, 5 min elapsed
+  613/613 tracks, 11 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 588 cached answers.
+qwen2.5:7b evidence-v1: 613 tracks, schema-valid 95.9% (510 first try), unsupported claims 11.5% of 7794, 44.2 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-19 21:56:11 batch 3 done, 613 cached answers
+=== 2026-11-19 21:59:11 batch 4/11: enrich --limit 638
+Enriching 638 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/638 tracks, 0 min elapsed
+  50/638 tracks, 0 min elapsed
+  75/638 tracks, 0 min elapsed
+  100/638 tracks, 0 min elapsed
+  125/638 tracks, 0 min elapsed
+  150/638 tracks, 0 min elapsed
+  175/638 tracks, 0 min elapsed
+  200/638 tracks, 0 min elapsed
+  225/638 tracks, 0 min elapsed
+  250/638 tracks, 0 min elapsed
+  275/638 tracks, 0 min elapsed
+  300/638 tracks, 0 min elapsed
+  325/638 tracks, 0 min elapsed
+  350/638 tracks, 0 min elapsed
+  375/638 tracks, 0 min elapsed
+  400/638 tracks, 0 min elapsed
+  425/638 tracks, 0 min elapsed
+  450/638 tracks, 0 min elapsed
+  475/638 tracks, 0 min elapsed
+  500/638 tracks, 0 min elapsed
+  525/638 tracks, 0 min elapsed
+  550/638 tracks, 0 min elapsed
+  575/638 tracks, 0 min elapsed
+  600/638 tracks, 0 min elapsed
+  track 1308: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  625/638 tracks, 5 min elapsed
+  638/638 tracks, 13 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 613 cached answers.
+qwen2.5:7b evidence-v1: 638 tracks, schema-valid 95.9% (531 first try), unsupported claims 11.4% of 8123, 43.7 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-19 22:12:13 batch 4 done, 638 cached answers
+=== 2026-11-19 22:15:13 batch 5/11: enrich --limit 663
+Enriching 663 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/663 tracks, 0 min elapsed
+  50/663 tracks, 0 min elapsed
+  75/663 tracks, 0 min elapsed
+  100/663 tracks, 0 min elapsed
+  125/663 tracks, 0 min elapsed
+  150/663 tracks, 0 min elapsed
+  175/663 tracks, 0 min elapsed
+  200/663 tracks, 0 min elapsed
+  225/663 tracks, 0 min elapsed
+  250/663 tracks, 0 min elapsed
+  275/663 tracks, 0 min elapsed
+  300/663 tracks, 0 min elapsed
+  325/663 tracks, 0 min elapsed
+  350/663 tracks, 0 min elapsed
+  375/663 tracks, 0 min elapsed
+  400/663 tracks, 0 min elapsed
+  425/663 tracks, 0 min elapsed
+  450/663 tracks, 0 min elapsed
+  475/663 tracks, 0 min elapsed
+  500/663 tracks, 0 min elapsed
+  525/663 tracks, 0 min elapsed
+  550/663 tracks, 0 min elapsed
+  575/663 tracks, 0 min elapsed
+  600/663 tracks, 0 min elapsed
+  625/663 tracks, 0 min elapsed
+=== 2026-11-19 22:16:43 memory tight (free 9% swap 2352M): stopping
+=== 2026-11-19 22:17:22 batch 1/10: enrich --limit 666
+Enriching 666 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/666 tracks, 0 min elapsed
+  50/666 tracks, 0 min elapsed
+  75/666 tracks, 0 min elapsed
+  100/666 tracks, 0 min elapsed
+  125/666 tracks, 0 min elapsed
+  150/666 tracks, 0 min elapsed
+  175/666 tracks, 0 min elapsed
+  200/666 tracks, 0 min elapsed
+  225/666 tracks, 0 min elapsed
+  250/666 tracks, 0 min elapsed
+  275/666 tracks, 0 min elapsed
+  300/666 tracks, 0 min elapsed
+  325/666 tracks, 0 min elapsed
+  350/666 tracks, 0 min elapsed
+  375/666 tracks, 0 min elapsed
+  400/666 tracks, 0 min elapsed
+  425/666 tracks, 0 min elapsed
+  450/666 tracks, 0 min elapsed
+  475/666 tracks, 0 min elapsed
+  500/666 tracks, 0 min elapsed
+  525/666 tracks, 0 min elapsed
+  550/666 tracks, 0 min elapsed
+  575/666 tracks, 0 min elapsed
+  600/666 tracks, 0 min elapsed
+  625/666 tracks, 0 min elapsed
+  650/666 tracks, 5 min elapsed
+  666/666 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 641 cached answers.
+qwen2.5:7b evidence-v1: 666 tracks, schema-valid 96.1% (558 first try), unsupported claims 11.5% of 8504, 43.0 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-19 22:29:23 batch 1 done, 666 cached answers
+=== 2026-11-19 22:32:23 batch 2/10: enrich --limit 691
+Enriching 691 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/691 tracks, 0 min elapsed
+  50/691 tracks, 0 min elapsed
+  75/691 tracks, 0 min elapsed
+  100/691 tracks, 0 min elapsed
+  125/691 tracks, 0 min elapsed
+  150/691 tracks, 0 min elapsed
+  175/691 tracks, 0 min elapsed
+  200/691 tracks, 0 min elapsed
+  225/691 tracks, 0 min elapsed
+  250/691 tracks, 0 min elapsed
+  275/691 tracks, 0 min elapsed
+  300/691 tracks, 0 min elapsed
+  325/691 tracks, 0 min elapsed
+  350/691 tracks, 0 min elapsed
+  375/691 tracks, 0 min elapsed
+  400/691 tracks, 0 min elapsed
+  425/691 tracks, 0 min elapsed
+  450/691 tracks, 0 min elapsed
+  475/691 tracks, 0 min elapsed
+  500/691 tracks, 0 min elapsed
+  525/691 tracks, 0 min elapsed
+  550/691 tracks, 0 min elapsed
+  575/691 tracks, 0 min elapsed
+  600/691 tracks, 0 min elapsed
+  625/691 tracks, 0 min elapsed
+  650/691 tracks, 0 min elapsed
+  track 1138: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  675/691 tracks, 4 min elapsed
+  691/691 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 666 cached answers.
+qwen2.5:7b evidence-v1: 691 tracks, schema-valid 96.1% (581 first try), unsupported claims 11.3% of 8864, 42.5 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-19 22:44:55 batch 2 done, 691 cached answers
+=== 2026-11-19 22:47:55 batch 3/10: enrich --limit 716
+Enriching 716 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/716 tracks, 0 min elapsed
+  50/716 tracks, 0 min elapsed
+  75/716 tracks, 0 min elapsed
+  100/716 tracks, 0 min elapsed
+  125/716 tracks, 0 min elapsed
+  150/716 tracks, 0 min elapsed
+  175/716 tracks, 0 min elapsed
+  200/716 tracks, 0 min elapsed
+  225/716 tracks, 0 min elapsed
+  250/716 tracks, 0 min elapsed
+  275/716 tracks, 0 min elapsed
+  300/716 tracks, 0 min elapsed
+  325/716 tracks, 0 min elapsed
+  350/716 tracks, 0 min elapsed
+  375/716 tracks, 0 min elapsed
+  400/716 tracks, 0 min elapsed
+  425/716 tracks, 0 min elapsed
+  450/716 tracks, 0 min elapsed
+  475/716 tracks, 0 min elapsed
+  500/716 tracks, 0 min elapsed
+  525/716 tracks, 0 min elapsed
+  550/716 tracks, 0 min elapsed
+  575/716 tracks, 0 min elapsed
+  600/716 tracks, 0 min elapsed
+  625/716 tracks, 0 min elapsed
+  650/716 tracks, 0 min elapsed
+  675/716 tracks, 0 min elapsed
+  700/716 tracks, 4 min elapsed
+  716/716 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 691 cached answers.
+qwen2.5:7b evidence-v1: 716 tracks, schema-valid 96.2% (606 first try), unsupported claims 11.2% of 9199, 42.0 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-19 22:59:57 batch 3 done, 716 cached answers
+=== 2026-11-19 23:02:57 batch 4/10: enrich --limit 741
+Enriching 741 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/741 tracks, 0 min elapsed
+  50/741 tracks, 0 min elapsed
+  75/741 tracks, 0 min elapsed
+  100/741 tracks, 0 min elapsed
+  125/741 tracks, 0 min elapsed
+  150/741 tracks, 0 min elapsed
+  175/741 tracks, 0 min elapsed
+  200/741 tracks, 0 min elapsed
+  225/741 tracks, 0 min elapsed
+  250/741 tracks, 0 min elapsed
+  275/741 tracks, 0 min elapsed
+  300/741 tracks, 0 min elapsed
+  325/741 tracks, 0 min elapsed
+  350/741 tracks, 0 min elapsed
+  375/741 tracks, 0 min elapsed
+  400/741 tracks, 0 min elapsed
+  425/741 tracks, 0 min elapsed
+  450/741 tracks, 0 min elapsed
+  475/741 tracks, 0 min elapsed
+  500/741 tracks, 0 min elapsed
+  525/741 tracks, 0 min elapsed
+  550/741 tracks, 0 min elapsed
+  575/741 tracks, 0 min elapsed
+  600/741 tracks, 0 min elapsed
+  625/741 tracks, 0 min elapsed
+  650/741 tracks, 0 min elapsed
+  675/741 tracks, 0 min elapsed
+  700/741 tracks, 0 min elapsed
+  725/741 tracks, 4 min elapsed
+  741/741 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 716 cached answers.
+qwen2.5:7b evidence-v1: 741 tracks, schema-valid 96.4% (629 first try), unsupported claims 11.0% of 9552, 41.6 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-19 23:15:29 batch 4 done, 741 cached answers
+=== 2026-11-19 23:18:29 batch 5/10: enrich --limit 766
+Enriching 766 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/766 tracks, 0 min elapsed
+  50/766 tracks, 0 min elapsed
+  75/766 tracks, 0 min elapsed
+  100/766 tracks, 0 min elapsed
+  125/766 tracks, 0 min elapsed
+  150/766 tracks, 0 min elapsed
+  175/766 tracks, 0 min elapsed
+  200/766 tracks, 0 min elapsed
+  225/766 tracks, 0 min elapsed
+  250/766 tracks, 0 min elapsed
+  275/766 tracks, 0 min elapsed
+  300/766 tracks, 0 min elapsed
+  325/766 tracks, 0 min elapsed
+  350/766 tracks, 0 min elapsed
+  375/766 tracks, 0 min elapsed
+  400/766 tracks, 0 min elapsed
+  425/766 tracks, 0 min elapsed
+  450/766 tracks, 0 min elapsed
+  475/766 tracks, 0 min elapsed
+  500/766 tracks, 0 min elapsed
+  525/766 tracks, 0 min elapsed
+  550/766 tracks, 0 min elapsed
+  575/766 tracks, 0 min elapsed
+  600/766 tracks, 0 min elapsed
+  625/766 tracks, 0 min elapsed
+  650/766 tracks, 0 min elapsed
+  675/766 tracks, 0 min elapsed
+  700/766 tracks, 0 min elapsed
+  725/766 tracks, 0 min elapsed
+  750/766 tracks, 4 min elapsed
+  track 1124: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  766/766 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 741 cached answers.
+qwen2.5:7b evidence-v1: 766 tracks, schema-valid 96.3% (651 first try), unsupported claims 10.9% of 9884, 41.2 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-19 23:30:31 batch 5 done, 766 cached answers
+=== 2026-11-19 23:33:31 batch 6/10: enrich --limit 791
+Enriching 791 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/791 tracks, 0 min elapsed
+  50/791 tracks, 0 min elapsed
+  75/791 tracks, 0 min elapsed
+  100/791 tracks, 0 min elapsed
+  125/791 tracks, 0 min elapsed
+  150/791 tracks, 0 min elapsed
+  175/791 tracks, 0 min elapsed
+  200/791 tracks, 0 min elapsed
+  225/791 tracks, 0 min elapsed
+  250/791 tracks, 0 min elapsed
+  275/791 tracks, 0 min elapsed
+  300/791 tracks, 0 min elapsed
+  325/791 tracks, 0 min elapsed
+  350/791 tracks, 0 min elapsed
+  375/791 tracks, 0 min elapsed
+  400/791 tracks, 0 min elapsed
+  425/791 tracks, 0 min elapsed
+  450/791 tracks, 0 min elapsed
+  475/791 tracks, 0 min elapsed
+  500/791 tracks, 0 min elapsed
+  525/791 tracks, 0 min elapsed
+  550/791 tracks, 0 min elapsed
+  575/791 tracks, 0 min elapsed
+  600/791 tracks, 0 min elapsed
+  625/791 tracks, 0 min elapsed
+  650/791 tracks, 0 min elapsed
+  675/791 tracks, 0 min elapsed
+  700/791 tracks, 0 min elapsed
+  725/791 tracks, 0 min elapsed
+  750/791 tracks, 0 min elapsed
+  track 614: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence
+  775/791 tracks, 5 min elapsed
+  track 578: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1150: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  791/791 tracks, 13 min elapsed
+Asked the LLM about 25 tracks (3 invalid), reused 766 cached answers.
+qwen2.5:7b evidence-v1: 791 tracks, schema-valid 96.1% (666 first try), unsupported claims 11.0% of 10150, 40.8 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-19 23:46:02 batch 6 done, 791 cached answers
+=== 2026-11-19 23:49:03 batch 7/10: enrich --limit 816
+Enriching 816 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/816 tracks, 0 min elapsed
+  50/816 tracks, 0 min elapsed
+  75/816 tracks, 0 min elapsed
+  100/816 tracks, 0 min elapsed
+  125/816 tracks, 0 min elapsed
+  150/816 tracks, 0 min elapsed
+  175/816 tracks, 0 min elapsed
+  200/816 tracks, 0 min elapsed
+  225/816 tracks, 0 min elapsed
+  250/816 tracks, 0 min elapsed
+  275/816 tracks, 0 min elapsed
+  300/816 tracks, 0 min elapsed
+  325/816 tracks, 0 min elapsed
+  350/816 tracks, 0 min elapsed
+  375/816 tracks, 0 min elapsed
+  400/816 tracks, 0 min elapsed
+  425/816 tracks, 0 min elapsed
+  450/816 tracks, 0 min elapsed
+  475/816 tracks, 0 min elapsed
+  500/816 tracks, 0 min elapsed
+  525/816 tracks, 0 min elapsed
+  550/816 tracks, 0 min elapsed
+  575/816 tracks, 0 min elapsed
+  600/816 tracks, 0 min elapsed
+  625/816 tracks, 0 min elapsed
+  650/816 tracks, 0 min elapsed
+  675/816 tracks, 0 min elapsed
+  700/816 tracks, 0 min elapsed
+  725/816 tracks, 0 min elapsed
+  750/816 tracks, 0 min elapsed
+  775/816 tracks, 0 min elapsed
+  track 105: invalid after 2 attempts: reply: Value error, moods: repeated label
+  800/816 tracks, 4 min elapsed
+  track 958: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  816/816 tracks, 13 min elapsed
+Asked the LLM about 25 tracks (2 invalid), reused 791 cached answers.
+qwen2.5:7b evidence-v1: 816 tracks, schema-valid 96.0% (684 first try), unsupported claims 11.2% of 10455, 40.5 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 00:02:04 batch 7 done, 816 cached answers
+=== 2026-11-20 00:05:04 batch 8/10: enrich --limit 841
+Enriching 841 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/841 tracks, 0 min elapsed
+  50/841 tracks, 0 min elapsed
+  75/841 tracks, 0 min elapsed
+  100/841 tracks, 0 min elapsed
+  125/841 tracks, 0 min elapsed
+  150/841 tracks, 0 min elapsed
+  175/841 tracks, 0 min elapsed
+  200/841 tracks, 0 min elapsed
+  225/841 tracks, 0 min elapsed
+  250/841 tracks, 0 min elapsed
+  275/841 tracks, 0 min elapsed
+  300/841 tracks, 0 min elapsed
+  325/841 tracks, 0 min elapsed
+  350/841 tracks, 0 min elapsed
+  375/841 tracks, 0 min elapsed
+  400/841 tracks, 0 min elapsed
+  425/841 tracks, 0 min elapsed
+  450/841 tracks, 0 min elapsed
+  475/841 tracks, 0 min elapsed
+  500/841 tracks, 0 min elapsed
+  525/841 tracks, 0 min elapsed
+  550/841 tracks, 0 min elapsed
+  575/841 tracks, 0 min elapsed
+  600/841 tracks, 0 min elapsed
+  625/841 tracks, 0 min elapsed
+  650/841 tracks, 0 min elapsed
+  675/841 tracks, 0 min elapsed
+  700/841 tracks, 0 min elapsed
+  725/841 tracks, 0 min elapsed
+  750/841 tracks, 0 min elapsed
+  775/841 tracks, 0 min elapsed
+  800/841 tracks, 0 min elapsed
+  825/841 tracks, 4 min elapsed
+  841/841 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 816 cached answers.
+qwen2.5:7b evidence-v1: 841 tracks, schema-valid 96.1% (706 first try), unsupported claims 11.1% of 10793, 40.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 00:17:36 batch 8 done, 841 cached answers
+=== 2026-11-20 00:20:36 batch 9/10: enrich --limit 866
+Enriching 866 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/866 tracks, 0 min elapsed
+  50/866 tracks, 0 min elapsed
+  75/866 tracks, 0 min elapsed
+  100/866 tracks, 0 min elapsed
+  125/866 tracks, 0 min elapsed
+  150/866 tracks, 0 min elapsed
+  175/866 tracks, 0 min elapsed
+  200/866 tracks, 0 min elapsed
+  225/866 tracks, 0 min elapsed
+  250/866 tracks, 0 min elapsed
+  275/866 tracks, 0 min elapsed
+  300/866 tracks, 0 min elapsed
+  325/866 tracks, 0 min elapsed
+  350/866 tracks, 0 min elapsed
+  375/866 tracks, 0 min elapsed
+  400/866 tracks, 0 min elapsed
+  425/866 tracks, 0 min elapsed
+  450/866 tracks, 0 min elapsed
+  475/866 tracks, 0 min elapsed
+  500/866 tracks, 0 min elapsed
+  525/866 tracks, 0 min elapsed
+  550/866 tracks, 0 min elapsed
+  575/866 tracks, 0 min elapsed
+  600/866 tracks, 0 min elapsed
+  625/866 tracks, 0 min elapsed
+  650/866 tracks, 0 min elapsed
+  675/866 tracks, 0 min elapsed
+  700/866 tracks, 0 min elapsed
+  725/866 tracks, 0 min elapsed
+  750/866 tracks, 0 min elapsed
+  775/866 tracks, 0 min elapsed
+  800/866 tracks, 0 min elapsed
+  825/866 tracks, 0 min elapsed
+  850/866 tracks, 4 min elapsed
+  track 1117: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  866/866 tracks, 11 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 841 cached answers.
+qwen2.5:7b evidence-v1: 866 tracks, schema-valid 96.1% (727 first try), unsupported claims 11.4% of 11118, 39.8 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 00:32:08 batch 9 done, 866 cached answers
+=== 2026-11-20 00:35:08 batch 10/10: enrich --limit 891
+Enriching 891 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/891 tracks, 0 min elapsed
+  50/891 tracks, 0 min elapsed
+  75/891 tracks, 0 min elapsed
+  100/891 tracks, 0 min elapsed
+  125/891 tracks, 0 min elapsed
+  150/891 tracks, 0 min elapsed
+  175/891 tracks, 0 min elapsed
+  200/891 tracks, 0 min elapsed
+  225/891 tracks, 0 min elapsed
+  250/891 tracks, 0 min elapsed
+  275/891 tracks, 0 min elapsed
+  300/891 tracks, 0 min elapsed
+  325/891 tracks, 0 min elapsed
+  350/891 tracks, 0 min elapsed
+  375/891 tracks, 0 min elapsed
+  400/891 tracks, 0 min elapsed
+  425/891 tracks, 0 min elapsed
+  450/891 tracks, 0 min elapsed
+  475/891 tracks, 0 min elapsed
+  500/891 tracks, 0 min elapsed
+  525/891 tracks, 0 min elapsed
+  550/891 tracks, 0 min elapsed
+  575/891 tracks, 0 min elapsed
+  600/891 tracks, 0 min elapsed
+  625/891 tracks, 0 min elapsed
+  650/891 tracks, 0 min elapsed
+  675/891 tracks, 0 min elapsed
+  700/891 tracks, 0 min elapsed
+  725/891 tracks, 0 min elapsed
+  750/891 tracks, 0 min elapsed
+  775/891 tracks, 0 min elapsed
+  800/891 tracks, 0 min elapsed
+  825/891 tracks, 0 min elapsed
+  850/891 tracks, 0 min elapsed
+  track 1381: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  875/891 tracks, 4 min elapsed
+  track 1378: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  891/891 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (2 invalid), reused 866 cached answers.
+qwen2.5:7b evidence-v1: 891 tracks, schema-valid 96.0% (749 first try), unsupported claims 11.2% of 11433, 39.5 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 00:47:40 batch 10 done, 891 cached answers
+qwen2.5:7b evidence-v1: 891 tracks, schema-valid 96.0% (749 first try), unsupported claims 11.2% of 11433, 39.5 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 00:47:40 finished
+=== 2026-11-20 00:47:40 batch 1/10: enrich --limit 916
+Enriching 916 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/916 tracks, 0 min elapsed
+  50/916 tracks, 0 min elapsed
+  75/916 tracks, 0 min elapsed
+  100/916 tracks, 0 min elapsed
+  125/916 tracks, 0 min elapsed
+  150/916 tracks, 0 min elapsed
+  175/916 tracks, 0 min elapsed
+  200/916 tracks, 0 min elapsed
+  225/916 tracks, 0 min elapsed
+  250/916 tracks, 0 min elapsed
+  275/916 tracks, 0 min elapsed
+  300/916 tracks, 0 min elapsed
+  325/916 tracks, 0 min elapsed
+  350/916 tracks, 0 min elapsed
+  375/916 tracks, 0 min elapsed
+  400/916 tracks, 0 min elapsed
+  425/916 tracks, 0 min elapsed
+  450/916 tracks, 0 min elapsed
+  475/916 tracks, 0 min elapsed
+  500/916 tracks, 0 min elapsed
+  525/916 tracks, 0 min elapsed
+  550/916 tracks, 0 min elapsed
+  575/916 tracks, 0 min elapsed
+  600/916 tracks, 0 min elapsed
+  625/916 tracks, 0 min elapsed
+  650/916 tracks, 0 min elapsed
+  675/916 tracks, 0 min elapsed
+  700/916 tracks, 0 min elapsed
+  725/916 tracks, 0 min elapsed
+  750/916 tracks, 0 min elapsed
+  775/916 tracks, 0 min elapsed
+  800/916 tracks, 0 min elapsed
+  825/916 tracks, 0 min elapsed
+  850/916 tracks, 0 min elapsed
+  875/916 tracks, 0 min elapsed
+  900/916 tracks, 5 min elapsed
+  916/916 tracks, 13 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 891 cached answers.
+qwen2.5:7b evidence-v1: 916 tracks, schema-valid 96.1% (770 first try), unsupported claims 11.3% of 11766, 39.2 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 01:00:42 batch 1 done, 916 cached answers
+=== 2026-11-20 01:03:42 batch 2/10: enrich --limit 941
+Enriching 941 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/941 tracks, 0 min elapsed
+  50/941 tracks, 0 min elapsed
+  75/941 tracks, 0 min elapsed
+  100/941 tracks, 0 min elapsed
+  125/941 tracks, 0 min elapsed
+  150/941 tracks, 0 min elapsed
+  175/941 tracks, 0 min elapsed
+  200/941 tracks, 0 min elapsed
+  225/941 tracks, 0 min elapsed
+  250/941 tracks, 0 min elapsed
+  275/941 tracks, 0 min elapsed
+  300/941 tracks, 0 min elapsed
+  325/941 tracks, 0 min elapsed
+  350/941 tracks, 0 min elapsed
+  375/941 tracks, 0 min elapsed
+  400/941 tracks, 0 min elapsed
+  425/941 tracks, 0 min elapsed
+  450/941 tracks, 0 min elapsed
+  475/941 tracks, 0 min elapsed
+  500/941 tracks, 0 min elapsed
+  525/941 tracks, 0 min elapsed
+  550/941 tracks, 0 min elapsed
+  575/941 tracks, 0 min elapsed
+  600/941 tracks, 0 min elapsed
+  625/941 tracks, 0 min elapsed
+  650/941 tracks, 0 min elapsed
+  675/941 tracks, 0 min elapsed
+  700/941 tracks, 0 min elapsed
+  725/941 tracks, 0 min elapsed
+  750/941 tracks, 0 min elapsed
+  775/941 tracks, 0 min elapsed
+  800/941 tracks, 0 min elapsed
+  825/941 tracks, 0 min elapsed
+  850/941 tracks, 0 min elapsed
+  875/941 tracks, 0 min elapsed
+  900/941 tracks, 0 min elapsed
+  925/941 tracks, 3 min elapsed
+  941/941 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 916 cached answers.
+qwen2.5:7b evidence-v1: 941 tracks, schema-valid 96.2% (792 first try), unsupported claims 11.4% of 12098, 38.9 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 01:15:44 batch 2 done, 941 cached answers
+=== 2026-11-20 01:18:44 batch 3/10: enrich --limit 966
+Enriching 966 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/966 tracks, 0 min elapsed
+  50/966 tracks, 0 min elapsed
+  75/966 tracks, 0 min elapsed
+  100/966 tracks, 0 min elapsed
+  125/966 tracks, 0 min elapsed
+  150/966 tracks, 0 min elapsed
+  175/966 tracks, 0 min elapsed
+  200/966 tracks, 0 min elapsed
+  225/966 tracks, 0 min elapsed
+  250/966 tracks, 0 min elapsed
+  275/966 tracks, 0 min elapsed
+  300/966 tracks, 0 min elapsed
+  325/966 tracks, 0 min elapsed
+  350/966 tracks, 0 min elapsed
+  375/966 tracks, 0 min elapsed
+  400/966 tracks, 0 min elapsed
+  425/966 tracks, 0 min elapsed
+  450/966 tracks, 0 min elapsed
+  475/966 tracks, 0 min elapsed
+  500/966 tracks, 0 min elapsed
+  525/966 tracks, 0 min elapsed
+  550/966 tracks, 0 min elapsed
+  575/966 tracks, 0 min elapsed
+  600/966 tracks, 0 min elapsed
+  625/966 tracks, 0 min elapsed
+  650/966 tracks, 0 min elapsed
+  675/966 tracks, 0 min elapsed
+  700/966 tracks, 0 min elapsed
+  725/966 tracks, 0 min elapsed
+  750/966 tracks, 0 min elapsed
+  775/966 tracks, 0 min elapsed
+  800/966 tracks, 0 min elapsed
+  825/966 tracks, 0 min elapsed
+  850/966 tracks, 0 min elapsed
+  875/966 tracks, 0 min elapsed
+  900/966 tracks, 0 min elapsed
+  925/966 tracks, 0 min elapsed
+  950/966 tracks, 4 min elapsed
+  track 316: invalid after 2 attempts: reply: Value error, moods: repeated label
+  966/966 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 941 cached answers.
+qwen2.5:7b evidence-v1: 966 tracks, schema-valid 96.2% (813 first try), unsupported claims 11.5% of 12419, 38.7 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 01:31:16 batch 3 done, 966 cached answers
+=== 2026-11-20 01:34:16 batch 4/10: enrich --limit 991
+Enriching 991 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/991 tracks, 0 min elapsed
+  50/991 tracks, 0 min elapsed
+  75/991 tracks, 0 min elapsed
+  100/991 tracks, 0 min elapsed
+  125/991 tracks, 0 min elapsed
+  150/991 tracks, 0 min elapsed
+  175/991 tracks, 0 min elapsed
+  200/991 tracks, 0 min elapsed
+  225/991 tracks, 0 min elapsed
+  250/991 tracks, 0 min elapsed
+  275/991 tracks, 0 min elapsed
+  300/991 tracks, 0 min elapsed
+  325/991 tracks, 0 min elapsed
+  350/991 tracks, 0 min elapsed
+  375/991 tracks, 0 min elapsed
+  400/991 tracks, 0 min elapsed
+  425/991 tracks, 0 min elapsed
+  450/991 tracks, 0 min elapsed
+  475/991 tracks, 0 min elapsed
+  500/991 tracks, 0 min elapsed
+  525/991 tracks, 0 min elapsed
+  550/991 tracks, 0 min elapsed
+  575/991 tracks, 0 min elapsed
+  600/991 tracks, 0 min elapsed
+  625/991 tracks, 0 min elapsed
+  650/991 tracks, 0 min elapsed
+  675/991 tracks, 0 min elapsed
+  700/991 tracks, 0 min elapsed
+  725/991 tracks, 0 min elapsed
+  750/991 tracks, 0 min elapsed
+  775/991 tracks, 0 min elapsed
+  800/991 tracks, 0 min elapsed
+  825/991 tracks, 0 min elapsed
+  850/991 tracks, 0 min elapsed
+  875/991 tracks, 0 min elapsed
+  900/991 tracks, 0 min elapsed
+  925/991 tracks, 0 min elapsed
+  950/991 tracks, 0 min elapsed
+  975/991 tracks, 4 min elapsed
+  991/991 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 966 cached answers.
+qwen2.5:7b evidence-v1: 991 tracks, schema-valid 96.3% (836 first try), unsupported claims 11.5% of 12775, 38.4 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 01:46:17 batch 4 done, 991 cached answers
+=== 2026-11-20 01:49:17 batch 5/10: enrich --limit 1016
+Enriching 1016 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1016 tracks, 0 min elapsed
+  50/1016 tracks, 0 min elapsed
+  75/1016 tracks, 0 min elapsed
+  100/1016 tracks, 0 min elapsed
+  125/1016 tracks, 0 min elapsed
+  150/1016 tracks, 0 min elapsed
+  175/1016 tracks, 0 min elapsed
+  200/1016 tracks, 0 min elapsed
+  225/1016 tracks, 0 min elapsed
+  250/1016 tracks, 0 min elapsed
+  275/1016 tracks, 0 min elapsed
+  300/1016 tracks, 0 min elapsed
+  325/1016 tracks, 0 min elapsed
+  350/1016 tracks, 0 min elapsed
+  375/1016 tracks, 0 min elapsed
+  400/1016 tracks, 0 min elapsed
+  425/1016 tracks, 0 min elapsed
+  450/1016 tracks, 0 min elapsed
+  475/1016 tracks, 0 min elapsed
+  500/1016 tracks, 0 min elapsed
+  525/1016 tracks, 0 min elapsed
+  550/1016 tracks, 0 min elapsed
+  575/1016 tracks, 0 min elapsed
+  600/1016 tracks, 0 min elapsed
+  625/1016 tracks, 0 min elapsed
+  650/1016 tracks, 0 min elapsed
+  675/1016 tracks, 0 min elapsed
+  700/1016 tracks, 0 min elapsed
+  725/1016 tracks, 0 min elapsed
+  750/1016 tracks, 0 min elapsed
+  775/1016 tracks, 0 min elapsed
+  800/1016 tracks, 0 min elapsed
+  825/1016 tracks, 0 min elapsed
+  850/1016 tracks, 0 min elapsed
+  875/1016 tracks, 0 min elapsed
+  900/1016 tracks, 0 min elapsed
+  925/1016 tracks, 0 min elapsed
+  950/1016 tracks, 0 min elapsed
+  975/1016 tracks, 0 min elapsed
+  track 1452: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1000/1016 tracks, 4 min elapsed
+  track 1449: invalid after 2 attempts: reply: Value error, instrumentation: a known value must cite evidence
+  track 619: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1016/1016 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (3 invalid), reused 991 cached answers.
+qwen2.5:7b evidence-v1: 1016 tracks, schema-valid 96.1% (857 first try), unsupported claims 11.4% of 13066, 38.2 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 02:01:19 batch 5 done, 1016 cached answers
+=== 2026-11-20 02:04:19 batch 6/10: enrich --limit 1041
+Enriching 1041 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1041 tracks, 0 min elapsed
+  50/1041 tracks, 0 min elapsed
+  75/1041 tracks, 0 min elapsed
+  100/1041 tracks, 0 min elapsed
+  125/1041 tracks, 0 min elapsed
+  150/1041 tracks, 0 min elapsed
+  175/1041 tracks, 0 min elapsed
+  200/1041 tracks, 0 min elapsed
+  225/1041 tracks, 0 min elapsed
+  250/1041 tracks, 0 min elapsed
+  275/1041 tracks, 0 min elapsed
+  300/1041 tracks, 0 min elapsed
+  325/1041 tracks, 0 min elapsed
+  350/1041 tracks, 0 min elapsed
+  375/1041 tracks, 0 min elapsed
+  400/1041 tracks, 0 min elapsed
+  425/1041 tracks, 0 min elapsed
+  450/1041 tracks, 0 min elapsed
+  475/1041 tracks, 0 min elapsed
+  500/1041 tracks, 0 min elapsed
+  525/1041 tracks, 0 min elapsed
+  550/1041 tracks, 0 min elapsed
+  575/1041 tracks, 0 min elapsed
+  600/1041 tracks, 0 min elapsed
+  625/1041 tracks, 0 min elapsed
+  650/1041 tracks, 0 min elapsed
+  675/1041 tracks, 0 min elapsed
+  700/1041 tracks, 0 min elapsed
+  725/1041 tracks, 0 min elapsed
+  750/1041 tracks, 0 min elapsed
+  775/1041 tracks, 0 min elapsed
+  800/1041 tracks, 0 min elapsed
+  825/1041 tracks, 0 min elapsed
+  850/1041 tracks, 0 min elapsed
+  875/1041 tracks, 0 min elapsed
+  900/1041 tracks, 0 min elapsed
+  925/1041 tracks, 0 min elapsed
+  950/1041 tracks, 0 min elapsed
+  975/1041 tracks, 0 min elapsed
+  1000/1041 tracks, 0 min elapsed
+  1025/1041 tracks, 4 min elapsed
+  track 902: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1405: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1041/1041 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (2 invalid), reused 1016 cached answers.
+qwen2.5:7b evidence-v1: 1041 tracks, schema-valid 96.0% (878 first try), unsupported claims 11.4% of 13379, 37.9 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 02:16:21 batch 6 done, 1041 cached answers
+=== 2026-11-20 02:19:21 batch 7/10: enrich --limit 1066
+Enriching 1066 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1066 tracks, 0 min elapsed
+  50/1066 tracks, 0 min elapsed
+  75/1066 tracks, 0 min elapsed
+  100/1066 tracks, 0 min elapsed
+  125/1066 tracks, 0 min elapsed
+  150/1066 tracks, 0 min elapsed
+  175/1066 tracks, 0 min elapsed
+  200/1066 tracks, 0 min elapsed
+  225/1066 tracks, 0 min elapsed
+  250/1066 tracks, 0 min elapsed
+  275/1066 tracks, 0 min elapsed
+  300/1066 tracks, 0 min elapsed
+  325/1066 tracks, 0 min elapsed
+  350/1066 tracks, 0 min elapsed
+  375/1066 tracks, 0 min elapsed
+  400/1066 tracks, 0 min elapsed
+  425/1066 tracks, 0 min elapsed
+  450/1066 tracks, 0 min elapsed
+  475/1066 tracks, 0 min elapsed
+  500/1066 tracks, 0 min elapsed
+  525/1066 tracks, 0 min elapsed
+  550/1066 tracks, 0 min elapsed
+  575/1066 tracks, 0 min elapsed
+  600/1066 tracks, 0 min elapsed
+  625/1066 tracks, 0 min elapsed
+  650/1066 tracks, 0 min elapsed
+  675/1066 tracks, 0 min elapsed
+  700/1066 tracks, 0 min elapsed
+  725/1066 tracks, 0 min elapsed
+  750/1066 tracks, 0 min elapsed
+  775/1066 tracks, 0 min elapsed
+  800/1066 tracks, 0 min elapsed
+  825/1066 tracks, 0 min elapsed
+  850/1066 tracks, 0 min elapsed
+  875/1066 tracks, 0 min elapsed
+  900/1066 tracks, 0 min elapsed
+  925/1066 tracks, 0 min elapsed
+  950/1066 tracks, 0 min elapsed
+  975/1066 tracks, 0 min elapsed
+  1000/1066 tracks, 0 min elapsed
+  1025/1066 tracks, 0 min elapsed
+  1050/1066 tracks, 4 min elapsed
+  1066/1066 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 1041 cached answers.
+qwen2.5:7b evidence-v1: 1066 tracks, schema-valid 96.1% (899 first try), unsupported claims 11.4% of 13705, 37.7 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 02:31:53 batch 7 done, 1066 cached answers
+=== 2026-11-20 02:34:53 batch 8/10: enrich --limit 1091
+Enriching 1091 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1091 tracks, 0 min elapsed
+  50/1091 tracks, 0 min elapsed
+  75/1091 tracks, 0 min elapsed
+  100/1091 tracks, 0 min elapsed
+  125/1091 tracks, 0 min elapsed
+  150/1091 tracks, 0 min elapsed
+  175/1091 tracks, 0 min elapsed
+  200/1091 tracks, 0 min elapsed
+  225/1091 tracks, 0 min elapsed
+  250/1091 tracks, 0 min elapsed
+  275/1091 tracks, 0 min elapsed
+  300/1091 tracks, 0 min elapsed
+  325/1091 tracks, 0 min elapsed
+  350/1091 tracks, 0 min elapsed
+  375/1091 tracks, 0 min elapsed
+  400/1091 tracks, 0 min elapsed
+  425/1091 tracks, 0 min elapsed
+  450/1091 tracks, 0 min elapsed
+  475/1091 tracks, 0 min elapsed
+  500/1091 tracks, 0 min elapsed
+  525/1091 tracks, 0 min elapsed
+  550/1091 tracks, 0 min elapsed
+  575/1091 tracks, 0 min elapsed
+  600/1091 tracks, 0 min elapsed
+  625/1091 tracks, 0 min elapsed
+  650/1091 tracks, 0 min elapsed
+  675/1091 tracks, 0 min elapsed
+  700/1091 tracks, 0 min elapsed
+  725/1091 tracks, 0 min elapsed
+  750/1091 tracks, 0 min elapsed
+  775/1091 tracks, 0 min elapsed
+  800/1091 tracks, 0 min elapsed
+  825/1091 tracks, 0 min elapsed
+  850/1091 tracks, 0 min elapsed
+  875/1091 tracks, 0 min elapsed
+  900/1091 tracks, 0 min elapsed
+  925/1091 tracks, 0 min elapsed
+  950/1091 tracks, 0 min elapsed
+  975/1091 tracks, 0 min elapsed
+  1000/1091 tracks, 0 min elapsed
+  1025/1091 tracks, 0 min elapsed
+  1050/1091 tracks, 0 min elapsed
+  1075/1091 tracks, 4 min elapsed
+  track 616: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1091/1091 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 1066 cached answers.
+qwen2.5:7b evidence-v1: 1091 tracks, schema-valid 96.1% (919 first try), unsupported claims 11.5% of 14032, 37.5 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 02:46:54 batch 8 done, 1091 cached answers
+=== 2026-11-20 02:49:54 batch 9/10: enrich --limit 1116
+Enriching 1116 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1116 tracks, 0 min elapsed
+  50/1116 tracks, 0 min elapsed
+  75/1116 tracks, 0 min elapsed
+  100/1116 tracks, 0 min elapsed
+  125/1116 tracks, 0 min elapsed
+  150/1116 tracks, 0 min elapsed
+  175/1116 tracks, 0 min elapsed
+  200/1116 tracks, 0 min elapsed
+  225/1116 tracks, 0 min elapsed
+  250/1116 tracks, 0 min elapsed
+  275/1116 tracks, 0 min elapsed
+  300/1116 tracks, 0 min elapsed
+  325/1116 tracks, 0 min elapsed
+  350/1116 tracks, 0 min elapsed
+  375/1116 tracks, 0 min elapsed
+  400/1116 tracks, 0 min elapsed
+  425/1116 tracks, 0 min elapsed
+  450/1116 tracks, 0 min elapsed
+  475/1116 tracks, 0 min elapsed
+  500/1116 tracks, 0 min elapsed
+  525/1116 tracks, 0 min elapsed
+  550/1116 tracks, 0 min elapsed
+  575/1116 tracks, 0 min elapsed
+  600/1116 tracks, 0 min elapsed
+  625/1116 tracks, 0 min elapsed
+  650/1116 tracks, 0 min elapsed
+  675/1116 tracks, 0 min elapsed
+  700/1116 tracks, 0 min elapsed
+  725/1116 tracks, 0 min elapsed
+  750/1116 tracks, 0 min elapsed
+  775/1116 tracks, 0 min elapsed
+  800/1116 tracks, 0 min elapsed
+  825/1116 tracks, 0 min elapsed
+  850/1116 tracks, 0 min elapsed
+  875/1116 tracks, 0 min elapsed
+  900/1116 tracks, 0 min elapsed
+  925/1116 tracks, 0 min elapsed
+  950/1116 tracks, 0 min elapsed
+  975/1116 tracks, 0 min elapsed
+  1000/1116 tracks, 0 min elapsed
+  1025/1116 tracks, 0 min elapsed
+  1050/1116 tracks, 0 min elapsed
+  1075/1116 tracks, 0 min elapsed
+  1100/1116 tracks, 4 min elapsed
+  track 1074: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1116/1116 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 1091 cached answers.
+qwen2.5:7b evidence-v1: 1116 tracks, schema-valid 96.1% (938 first try), unsupported claims 11.5% of 14325, 37.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 03:01:56 batch 9 done, 1116 cached answers
+=== 2026-11-20 03:04:56 batch 10/10: enrich --limit 1141
+Enriching 1141 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1141 tracks, 0 min elapsed
+  50/1141 tracks, 0 min elapsed
+  75/1141 tracks, 0 min elapsed
+  100/1141 tracks, 0 min elapsed
+  125/1141 tracks, 0 min elapsed
+  150/1141 tracks, 0 min elapsed
+  175/1141 tracks, 0 min elapsed
+  200/1141 tracks, 0 min elapsed
+  225/1141 tracks, 0 min elapsed
+  250/1141 tracks, 0 min elapsed
+  275/1141 tracks, 0 min elapsed
+  300/1141 tracks, 0 min elapsed
+  325/1141 tracks, 0 min elapsed
+  350/1141 tracks, 0 min elapsed
+  375/1141 tracks, 0 min elapsed
+  400/1141 tracks, 0 min elapsed
+  425/1141 tracks, 0 min elapsed
+  450/1141 tracks, 0 min elapsed
+  475/1141 tracks, 0 min elapsed
+  500/1141 tracks, 0 min elapsed
+  525/1141 tracks, 0 min elapsed
+  550/1141 tracks, 0 min elapsed
+  575/1141 tracks, 0 min elapsed
+  600/1141 tracks, 0 min elapsed
+  625/1141 tracks, 0 min elapsed
+  650/1141 tracks, 0 min elapsed
+  675/1141 tracks, 0 min elapsed
+  700/1141 tracks, 0 min elapsed
+  725/1141 tracks, 0 min elapsed
+  750/1141 tracks, 0 min elapsed
+  775/1141 tracks, 0 min elapsed
+  800/1141 tracks, 0 min elapsed
+  825/1141 tracks, 0 min elapsed
+  850/1141 tracks, 0 min elapsed
+  875/1141 tracks, 0 min elapsed
+  900/1141 tracks, 0 min elapsed
+  925/1141 tracks, 0 min elapsed
+  950/1141 tracks, 0 min elapsed
+  975/1141 tracks, 0 min elapsed
+  1000/1141 tracks, 0 min elapsed
+  1025/1141 tracks, 0 min elapsed
+  1050/1141 tracks, 0 min elapsed
+  1075/1141 tracks, 0 min elapsed
+  1100/1141 tracks, 0 min elapsed
+  track 486: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1125/1141 tracks, 3 min elapsed
+  track 1358: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1141/1141 tracks, 11 min elapsed
+Asked the LLM about 25 tracks (2 invalid), reused 1116 cached answers.
+qwen2.5:7b evidence-v1: 1141 tracks, schema-valid 96.0% (960 first try), unsupported claims 11.6% of 14612, 37.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 03:16:28 batch 10 done, 1141 cached answers
+qwen2.5:7b evidence-v1: 1141 tracks, schema-valid 96.0% (960 first try), unsupported claims 11.6% of 14612, 37.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 03:16:29 finished
+=== 2026-11-20 03:16:29 batch 1/10: enrich --limit 1166
+Enriching 1166 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1166 tracks, 0 min elapsed
+  50/1166 tracks, 0 min elapsed
+  75/1166 tracks, 0 min elapsed
+  100/1166 tracks, 0 min elapsed
+  125/1166 tracks, 0 min elapsed
+  150/1166 tracks, 0 min elapsed
+  175/1166 tracks, 0 min elapsed
+  200/1166 tracks, 0 min elapsed
+  225/1166 tracks, 0 min elapsed
+  250/1166 tracks, 0 min elapsed
+  275/1166 tracks, 0 min elapsed
+  300/1166 tracks, 0 min elapsed
+  325/1166 tracks, 0 min elapsed
+  350/1166 tracks, 0 min elapsed
+  375/1166 tracks, 0 min elapsed
+  400/1166 tracks, 0 min elapsed
+  425/1166 tracks, 0 min elapsed
+  450/1166 tracks, 0 min elapsed
+  475/1166 tracks, 0 min elapsed
+  500/1166 tracks, 0 min elapsed
+  525/1166 tracks, 0 min elapsed
+  550/1166 tracks, 0 min elapsed
+  575/1166 tracks, 0 min elapsed
+  600/1166 tracks, 0 min elapsed
+  625/1166 tracks, 0 min elapsed
+  650/1166 tracks, 0 min elapsed
+  675/1166 tracks, 0 min elapsed
+  700/1166 tracks, 0 min elapsed
+  725/1166 tracks, 0 min elapsed
+  750/1166 tracks, 0 min elapsed
+  775/1166 tracks, 0 min elapsed
+  800/1166 tracks, 0 min elapsed
+  825/1166 tracks, 0 min elapsed
+  850/1166 tracks, 0 min elapsed
+  875/1166 tracks, 0 min elapsed
+  900/1166 tracks, 0 min elapsed
+  925/1166 tracks, 0 min elapsed
+  950/1166 tracks, 0 min elapsed
+  975/1166 tracks, 0 min elapsed
+  1000/1166 tracks, 0 min elapsed
+  1025/1166 tracks, 0 min elapsed
+  1050/1166 tracks, 0 min elapsed
+  1075/1166 tracks, 0 min elapsed
+  1100/1166 tracks, 0 min elapsed
+  1125/1166 tracks, 0 min elapsed
+  1150/1166 tracks, 5 min elapsed
+  track 954: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1166/1166 tracks, 13 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 1141 cached answers.
+qwen2.5:7b evidence-v1: 1166 tracks, schema-valid 96.0% (978 first try), unsupported claims 11.7% of 14921, 36.9 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 03:29:30 batch 1 done, 1166 cached answers
+=== 2026-11-20 03:32:31 batch 2/10: enrich --limit 1191
+Enriching 1191 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1191 tracks, 0 min elapsed
+  50/1191 tracks, 0 min elapsed
+  75/1191 tracks, 0 min elapsed
+  100/1191 tracks, 0 min elapsed
+  125/1191 tracks, 0 min elapsed
+  150/1191 tracks, 0 min elapsed
+  175/1191 tracks, 0 min elapsed
+  200/1191 tracks, 0 min elapsed
+  225/1191 tracks, 0 min elapsed
+  250/1191 tracks, 0 min elapsed
+  275/1191 tracks, 0 min elapsed
+  300/1191 tracks, 0 min elapsed
+  325/1191 tracks, 0 min elapsed
+  350/1191 tracks, 0 min elapsed
+  375/1191 tracks, 0 min elapsed
+  400/1191 tracks, 0 min elapsed
+  425/1191 tracks, 0 min elapsed
+  450/1191 tracks, 0 min elapsed
+  475/1191 tracks, 0 min elapsed
+  500/1191 tracks, 0 min elapsed
+  525/1191 tracks, 0 min elapsed
+  550/1191 tracks, 0 min elapsed
+  575/1191 tracks, 0 min elapsed
+  600/1191 tracks, 0 min elapsed
+  625/1191 tracks, 0 min elapsed
+  650/1191 tracks, 0 min elapsed
+  675/1191 tracks, 0 min elapsed
+  700/1191 tracks, 0 min elapsed
+  725/1191 tracks, 0 min elapsed
+  750/1191 tracks, 0 min elapsed
+  775/1191 tracks, 0 min elapsed
+  800/1191 tracks, 0 min elapsed
+  825/1191 tracks, 0 min elapsed
+  850/1191 tracks, 0 min elapsed
+  875/1191 tracks, 0 min elapsed
+  900/1191 tracks, 0 min elapsed
+  925/1191 tracks, 0 min elapsed
+  950/1191 tracks, 0 min elapsed
+  975/1191 tracks, 0 min elapsed
+  1000/1191 tracks, 0 min elapsed
+  1025/1191 tracks, 0 min elapsed
+  1050/1191 tracks, 0 min elapsed
+  1075/1191 tracks, 0 min elapsed
+  1100/1191 tracks, 0 min elapsed
+  1125/1191 tracks, 0 min elapsed
+  1150/1191 tracks, 0 min elapsed
+  1175/1191 tracks, 4 min elapsed
+  track 579: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 840: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1191/1191 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (2 invalid), reused 1166 cached answers.
+qwen2.5:7b evidence-v1: 1191 tracks, schema-valid 95.9% (998 first try), unsupported claims 11.7% of 15233, 36.7 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 03:44:32 batch 2 done, 1191 cached answers
+=== 2026-11-20 03:47:32 batch 3/10: enrich --limit 1216
+Enriching 1216 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1216 tracks, 0 min elapsed
+  50/1216 tracks, 0 min elapsed
+  75/1216 tracks, 0 min elapsed
+  100/1216 tracks, 0 min elapsed
+  125/1216 tracks, 0 min elapsed
+  150/1216 tracks, 0 min elapsed
+  175/1216 tracks, 0 min elapsed
+  200/1216 tracks, 0 min elapsed
+  225/1216 tracks, 0 min elapsed
+  250/1216 tracks, 0 min elapsed
+  275/1216 tracks, 0 min elapsed
+  300/1216 tracks, 0 min elapsed
+  325/1216 tracks, 0 min elapsed
+  350/1216 tracks, 0 min elapsed
+  375/1216 tracks, 0 min elapsed
+  400/1216 tracks, 0 min elapsed
+  425/1216 tracks, 0 min elapsed
+  450/1216 tracks, 0 min elapsed
+  475/1216 tracks, 0 min elapsed
+  500/1216 tracks, 0 min elapsed
+  525/1216 tracks, 0 min elapsed
+  550/1216 tracks, 0 min elapsed
+  575/1216 tracks, 0 min elapsed
+  600/1216 tracks, 0 min elapsed
+  625/1216 tracks, 0 min elapsed
+  650/1216 tracks, 0 min elapsed
+  675/1216 tracks, 0 min elapsed
+  700/1216 tracks, 0 min elapsed
+  725/1216 tracks, 0 min elapsed
+  750/1216 tracks, 0 min elapsed
+  775/1216 tracks, 0 min elapsed
+  800/1216 tracks, 0 min elapsed
+  825/1216 tracks, 0 min elapsed
+  850/1216 tracks, 0 min elapsed
+  875/1216 tracks, 0 min elapsed
+  900/1216 tracks, 0 min elapsed
+  925/1216 tracks, 0 min elapsed
+  950/1216 tracks, 0 min elapsed
+  975/1216 tracks, 0 min elapsed
+  1000/1216 tracks, 0 min elapsed
+  1025/1216 tracks, 0 min elapsed
+  1050/1216 tracks, 0 min elapsed
+  1075/1216 tracks, 0 min elapsed
+  1100/1216 tracks, 0 min elapsed
+  1125/1216 tracks, 0 min elapsed
+  1150/1216 tracks, 0 min elapsed
+  1175/1216 tracks, 0 min elapsed
+  track 386: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1200/1216 tracks, 4 min elapsed
+  1216/1216 tracks, 11 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 1191 cached answers.
+qwen2.5:7b evidence-v1: 1216 tracks, schema-valid 95.9% (1019 first try), unsupported claims 11.8% of 15530, 36.5 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 03:59:04 batch 3 done, 1216 cached answers
+=== 2026-11-20 04:02:04 batch 4/10: enrich --limit 1241
+Enriching 1241 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1241 tracks, 0 min elapsed
+  50/1241 tracks, 0 min elapsed
+  75/1241 tracks, 0 min elapsed
+  100/1241 tracks, 0 min elapsed
+  125/1241 tracks, 0 min elapsed
+  150/1241 tracks, 0 min elapsed
+  175/1241 tracks, 0 min elapsed
+  200/1241 tracks, 0 min elapsed
+  225/1241 tracks, 0 min elapsed
+  250/1241 tracks, 0 min elapsed
+  275/1241 tracks, 0 min elapsed
+  300/1241 tracks, 0 min elapsed
+  325/1241 tracks, 0 min elapsed
+  350/1241 tracks, 0 min elapsed
+  375/1241 tracks, 0 min elapsed
+  400/1241 tracks, 0 min elapsed
+  425/1241 tracks, 0 min elapsed
+  450/1241 tracks, 0 min elapsed
+  475/1241 tracks, 0 min elapsed
+  500/1241 tracks, 0 min elapsed
+  525/1241 tracks, 0 min elapsed
+  550/1241 tracks, 0 min elapsed
+  575/1241 tracks, 0 min elapsed
+  600/1241 tracks, 0 min elapsed
+  625/1241 tracks, 0 min elapsed
+  650/1241 tracks, 0 min elapsed
+  675/1241 tracks, 0 min elapsed
+  700/1241 tracks, 0 min elapsed
+  725/1241 tracks, 0 min elapsed
+  750/1241 tracks, 0 min elapsed
+  775/1241 tracks, 0 min elapsed
+  800/1241 tracks, 0 min elapsed
+  825/1241 tracks, 0 min elapsed
+  850/1241 tracks, 0 min elapsed
+  875/1241 tracks, 0 min elapsed
+  900/1241 tracks, 0 min elapsed
+  925/1241 tracks, 0 min elapsed
+  950/1241 tracks, 0 min elapsed
+  975/1241 tracks, 0 min elapsed
+  1000/1241 tracks, 0 min elapsed
+  1025/1241 tracks, 0 min elapsed
+  1050/1241 tracks, 0 min elapsed
+  1075/1241 tracks, 0 min elapsed
+  1100/1241 tracks, 0 min elapsed
+  1125/1241 tracks, 0 min elapsed
+  1150/1241 tracks, 0 min elapsed
+  1175/1241 tracks, 0 min elapsed
+  1200/1241 tracks, 0 min elapsed
+  track 680: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1225/1241 tracks, 3 min elapsed
+  1241/1241 tracks, 11 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 1216 cached answers.
+qwen2.5:7b evidence-v1: 1241 tracks, schema-valid 95.9% (1041 first try), unsupported claims 11.7% of 15839, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 04:13:36 batch 4 done, 1241 cached answers
+=== 2026-11-20 04:16:36 batch 5/10: enrich --limit 1266
+Enriching 1266 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1266 tracks, 0 min elapsed
+  50/1266 tracks, 0 min elapsed
+  75/1266 tracks, 0 min elapsed
+  100/1266 tracks, 0 min elapsed
+  125/1266 tracks, 0 min elapsed
+  150/1266 tracks, 0 min elapsed
+  175/1266 tracks, 0 min elapsed
+  200/1266 tracks, 0 min elapsed
+  225/1266 tracks, 0 min elapsed
+  250/1266 tracks, 0 min elapsed
+  275/1266 tracks, 0 min elapsed
+  300/1266 tracks, 0 min elapsed
+  325/1266 tracks, 0 min elapsed
+  350/1266 tracks, 0 min elapsed
+  375/1266 tracks, 0 min elapsed
+  400/1266 tracks, 0 min elapsed
+  425/1266 tracks, 0 min elapsed
+  450/1266 tracks, 0 min elapsed
+  475/1266 tracks, 0 min elapsed
+  500/1266 tracks, 0 min elapsed
+  525/1266 tracks, 0 min elapsed
+  550/1266 tracks, 0 min elapsed
+  575/1266 tracks, 0 min elapsed
+  600/1266 tracks, 0 min elapsed
+  625/1266 tracks, 0 min elapsed
+  650/1266 tracks, 0 min elapsed
+  675/1266 tracks, 0 min elapsed
+  700/1266 tracks, 0 min elapsed
+  725/1266 tracks, 0 min elapsed
+  750/1266 tracks, 0 min elapsed
+  775/1266 tracks, 0 min elapsed
+  800/1266 tracks, 0 min elapsed
+  825/1266 tracks, 0 min elapsed
+  850/1266 tracks, 0 min elapsed
+  875/1266 tracks, 0 min elapsed
+  900/1266 tracks, 0 min elapsed
+  925/1266 tracks, 0 min elapsed
+  950/1266 tracks, 0 min elapsed
+  975/1266 tracks, 0 min elapsed
+  1000/1266 tracks, 0 min elapsed
+  1025/1266 tracks, 0 min elapsed
+  1050/1266 tracks, 0 min elapsed
+  1075/1266 tracks, 0 min elapsed
+  1100/1266 tracks, 0 min elapsed
+  1125/1266 tracks, 0 min elapsed
+  1150/1266 tracks, 0 min elapsed
+  1175/1266 tracks, 0 min elapsed
+  1200/1266 tracks, 0 min elapsed
+  1225/1266 tracks, 0 min elapsed
+  1250/1266 tracks, 4 min elapsed
+  1266/1266 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 1241 cached answers.
+qwen2.5:7b evidence-v1: 1266 tracks, schema-valid 96.0% (1064 first try), unsupported claims 11.7% of 16196, 36.2 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 04:28:37 batch 5 done, 1266 cached answers
+=== 2026-11-20 04:31:37 batch 6/10: enrich --limit 1291
+Enriching 1291 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1291 tracks, 0 min elapsed
+  50/1291 tracks, 0 min elapsed
+  75/1291 tracks, 0 min elapsed
+  100/1291 tracks, 0 min elapsed
+  125/1291 tracks, 0 min elapsed
+  150/1291 tracks, 0 min elapsed
+  175/1291 tracks, 0 min elapsed
+  200/1291 tracks, 0 min elapsed
+  225/1291 tracks, 0 min elapsed
+  250/1291 tracks, 0 min elapsed
+  275/1291 tracks, 0 min elapsed
+  300/1291 tracks, 0 min elapsed
+  325/1291 tracks, 0 min elapsed
+  350/1291 tracks, 0 min elapsed
+  375/1291 tracks, 0 min elapsed
+  400/1291 tracks, 0 min elapsed
+  425/1291 tracks, 0 min elapsed
+  450/1291 tracks, 0 min elapsed
+  475/1291 tracks, 0 min elapsed
+  500/1291 tracks, 0 min elapsed
+  525/1291 tracks, 0 min elapsed
+  550/1291 tracks, 0 min elapsed
+  575/1291 tracks, 0 min elapsed
+  600/1291 tracks, 0 min elapsed
+  625/1291 tracks, 0 min elapsed
+  650/1291 tracks, 0 min elapsed
+  675/1291 tracks, 0 min elapsed
+  700/1291 tracks, 0 min elapsed
+  725/1291 tracks, 0 min elapsed
+  750/1291 tracks, 0 min elapsed
+  775/1291 tracks, 0 min elapsed
+  800/1291 tracks, 0 min elapsed
+  825/1291 tracks, 0 min elapsed
+  850/1291 tracks, 0 min elapsed
+  875/1291 tracks, 0 min elapsed
+  900/1291 tracks, 0 min elapsed
+  925/1291 tracks, 0 min elapsed
+  950/1291 tracks, 0 min elapsed
+  975/1291 tracks, 0 min elapsed
+  1000/1291 tracks, 0 min elapsed
+  1025/1291 tracks, 0 min elapsed
+  1050/1291 tracks, 0 min elapsed
+  1075/1291 tracks, 0 min elapsed
+  1100/1291 tracks, 0 min elapsed
+  1125/1291 tracks, 0 min elapsed
+  1150/1291 tracks, 0 min elapsed
+  1175/1291 tracks, 0 min elapsed
+  1200/1291 tracks, 0 min elapsed
+  1225/1291 tracks, 0 min elapsed
+  1250/1291 tracks, 0 min elapsed
+  1275/1291 tracks, 4 min elapsed
+  track 16: invalid after 2 attempts: reply: Value error, moods: 'unknown' must stand alone
+  1291/1291 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 1266 cached answers.
+qwen2.5:7b evidence-v1: 1291 tracks, schema-valid 96.0% (1082 first try), unsupported claims 11.8% of 16495, 36.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 04:44:09 batch 6 done, 1291 cached answers
+=== 2026-11-20 04:47:09 batch 7/10: enrich --limit 1316
+Enriching 1316 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1316 tracks, 0 min elapsed
+  50/1316 tracks, 0 min elapsed
+  75/1316 tracks, 0 min elapsed
+  100/1316 tracks, 0 min elapsed
+  125/1316 tracks, 0 min elapsed
+  150/1316 tracks, 0 min elapsed
+  175/1316 tracks, 0 min elapsed
+  200/1316 tracks, 0 min elapsed
+  225/1316 tracks, 0 min elapsed
+  250/1316 tracks, 0 min elapsed
+  275/1316 tracks, 0 min elapsed
+  300/1316 tracks, 0 min elapsed
+  325/1316 tracks, 0 min elapsed
+  350/1316 tracks, 0 min elapsed
+  375/1316 tracks, 0 min elapsed
+  400/1316 tracks, 0 min elapsed
+  425/1316 tracks, 0 min elapsed
+  450/1316 tracks, 0 min elapsed
+  475/1316 tracks, 0 min elapsed
+  500/1316 tracks, 0 min elapsed
+  525/1316 tracks, 0 min elapsed
+  550/1316 tracks, 0 min elapsed
+  575/1316 tracks, 0 min elapsed
+  600/1316 tracks, 0 min elapsed
+  625/1316 tracks, 0 min elapsed
+  650/1316 tracks, 0 min elapsed
+  675/1316 tracks, 0 min elapsed
+  700/1316 tracks, 0 min elapsed
+  725/1316 tracks, 0 min elapsed
+  750/1316 tracks, 0 min elapsed
+  775/1316 tracks, 0 min elapsed
+  800/1316 tracks, 0 min elapsed
+  825/1316 tracks, 0 min elapsed
+  850/1316 tracks, 0 min elapsed
+  875/1316 tracks, 0 min elapsed
+  900/1316 tracks, 0 min elapsed
+  925/1316 tracks, 0 min elapsed
+  950/1316 tracks, 0 min elapsed
+  975/1316 tracks, 0 min elapsed
+  1000/1316 tracks, 0 min elapsed
+  1025/1316 tracks, 0 min elapsed
+  1050/1316 tracks, 0 min elapsed
+  1075/1316 tracks, 0 min elapsed
+  1100/1316 tracks, 0 min elapsed
+  1125/1316 tracks, 0 min elapsed
+  1150/1316 tracks, 0 min elapsed
+  1175/1316 tracks, 0 min elapsed
+  1200/1316 tracks, 0 min elapsed
+  1225/1316 tracks, 0 min elapsed
+  1250/1316 tracks, 0 min elapsed
+  1275/1316 tracks, 0 min elapsed
+  1300/1316 tracks, 4 min elapsed
+  1316/1316 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 1291 cached answers.
+qwen2.5:7b evidence-v1: 1316 tracks, schema-valid 96.0% (1104 first try), unsupported claims 11.7% of 16834, 35.9 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 04:59:41 batch 7 done, 1316 cached answers
+=== 2026-11-20 05:02:41 batch 8/10: enrich --limit 1341
+Enriching 1341 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1341 tracks, 0 min elapsed
+  50/1341 tracks, 0 min elapsed
+  75/1341 tracks, 0 min elapsed
+  100/1341 tracks, 0 min elapsed
+  125/1341 tracks, 0 min elapsed
+  150/1341 tracks, 0 min elapsed
+  175/1341 tracks, 0 min elapsed
+  200/1341 tracks, 0 min elapsed
+  225/1341 tracks, 0 min elapsed
+  250/1341 tracks, 0 min elapsed
+  275/1341 tracks, 0 min elapsed
+  300/1341 tracks, 0 min elapsed
+  325/1341 tracks, 0 min elapsed
+  350/1341 tracks, 0 min elapsed
+  375/1341 tracks, 0 min elapsed
+  400/1341 tracks, 0 min elapsed
+  425/1341 tracks, 0 min elapsed
+  450/1341 tracks, 0 min elapsed
+  475/1341 tracks, 0 min elapsed
+  500/1341 tracks, 0 min elapsed
+  525/1341 tracks, 0 min elapsed
+  550/1341 tracks, 0 min elapsed
+  575/1341 tracks, 0 min elapsed
+  600/1341 tracks, 0 min elapsed
+  625/1341 tracks, 0 min elapsed
+  650/1341 tracks, 0 min elapsed
+  675/1341 tracks, 0 min elapsed
+  700/1341 tracks, 0 min elapsed
+  725/1341 tracks, 0 min elapsed
+  750/1341 tracks, 0 min elapsed
+  775/1341 tracks, 0 min elapsed
+  800/1341 tracks, 0 min elapsed
+  825/1341 tracks, 0 min elapsed
+  850/1341 tracks, 0 min elapsed
+  875/1341 tracks, 0 min elapsed
+  900/1341 tracks, 0 min elapsed
+  925/1341 tracks, 0 min elapsed
+  950/1341 tracks, 0 min elapsed
+  975/1341 tracks, 0 min elapsed
+  1000/1341 tracks, 0 min elapsed
+  1025/1341 tracks, 0 min elapsed
+  1050/1341 tracks, 0 min elapsed
+  1075/1341 tracks, 0 min elapsed
+  1100/1341 tracks, 0 min elapsed
+  1125/1341 tracks, 0 min elapsed
+  1150/1341 tracks, 0 min elapsed
+  1175/1341 tracks, 0 min elapsed
+  1200/1341 tracks, 0 min elapsed
+  1225/1341 tracks, 0 min elapsed
+  1250/1341 tracks, 0 min elapsed
+  1275/1341 tracks, 0 min elapsed
+  1300/1341 tracks, 0 min elapsed
+  track 962: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1325/1341 tracks, 4 min elapsed
+  track 1160: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 88: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1341/1341 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (3 invalid), reused 1316 cached answers.
+qwen2.5:7b evidence-v1: 1341 tracks, schema-valid 95.9% (1121 first try), unsupported claims 11.7% of 17136, 35.8 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 05:15:13 batch 8 done, 1341 cached answers
+=== 2026-11-20 05:18:13 batch 9/10: enrich --limit 1366
+Enriching 1366 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1366 tracks, 0 min elapsed
+  50/1366 tracks, 0 min elapsed
+  75/1366 tracks, 0 min elapsed
+  100/1366 tracks, 0 min elapsed
+  125/1366 tracks, 0 min elapsed
+  150/1366 tracks, 0 min elapsed
+  175/1366 tracks, 0 min elapsed
+  200/1366 tracks, 0 min elapsed
+  225/1366 tracks, 0 min elapsed
+  250/1366 tracks, 0 min elapsed
+  275/1366 tracks, 0 min elapsed
+  300/1366 tracks, 0 min elapsed
+  325/1366 tracks, 0 min elapsed
+  350/1366 tracks, 0 min elapsed
+  375/1366 tracks, 0 min elapsed
+  400/1366 tracks, 0 min elapsed
+  425/1366 tracks, 0 min elapsed
+  450/1366 tracks, 0 min elapsed
+  475/1366 tracks, 0 min elapsed
+  500/1366 tracks, 0 min elapsed
+  525/1366 tracks, 0 min elapsed
+  550/1366 tracks, 0 min elapsed
+  575/1366 tracks, 0 min elapsed
+  600/1366 tracks, 0 min elapsed
+  625/1366 tracks, 0 min elapsed
+  650/1366 tracks, 0 min elapsed
+  675/1366 tracks, 0 min elapsed
+  700/1366 tracks, 0 min elapsed
+  725/1366 tracks, 0 min elapsed
+  750/1366 tracks, 0 min elapsed
+  775/1366 tracks, 0 min elapsed
+  800/1366 tracks, 0 min elapsed
+  825/1366 tracks, 0 min elapsed
+  850/1366 tracks, 0 min elapsed
+  875/1366 tracks, 0 min elapsed
+  900/1366 tracks, 0 min elapsed
+  925/1366 tracks, 0 min elapsed
+  950/1366 tracks, 0 min elapsed
+  975/1366 tracks, 0 min elapsed
+  1000/1366 tracks, 0 min elapsed
+  1025/1366 tracks, 0 min elapsed
+  1050/1366 tracks, 0 min elapsed
+  1075/1366 tracks, 0 min elapsed
+  1100/1366 tracks, 0 min elapsed
+  1125/1366 tracks, 0 min elapsed
+  1150/1366 tracks, 0 min elapsed
+  1175/1366 tracks, 0 min elapsed
+  1200/1366 tracks, 0 min elapsed
+  1225/1366 tracks, 0 min elapsed
+  1250/1366 tracks, 0 min elapsed
+  1275/1366 tracks, 0 min elapsed
+  1300/1366 tracks, 0 min elapsed
+  1325/1366 tracks, 0 min elapsed
+  track 538: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1350/1366 tracks, 4 min elapsed
+  1366/1366 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 1341 cached answers.
+qwen2.5:7b evidence-v1: 1366 tracks, schema-valid 95.9% (1142 first try), unsupported claims 11.6% of 17469, 35.7 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 05:30:14 batch 9 done, 1366 cached answers
+=== 2026-11-20 05:33:15 batch 10/10: enrich --limit 1391
+Enriching 1391 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1391 tracks, 0 min elapsed
+  50/1391 tracks, 0 min elapsed
+  75/1391 tracks, 0 min elapsed
+  100/1391 tracks, 0 min elapsed
+  125/1391 tracks, 0 min elapsed
+  150/1391 tracks, 0 min elapsed
+  175/1391 tracks, 0 min elapsed
+  200/1391 tracks, 0 min elapsed
+  225/1391 tracks, 0 min elapsed
+  250/1391 tracks, 0 min elapsed
+  275/1391 tracks, 0 min elapsed
+  300/1391 tracks, 0 min elapsed
+  325/1391 tracks, 0 min elapsed
+  350/1391 tracks, 0 min elapsed
+  375/1391 tracks, 0 min elapsed
+  400/1391 tracks, 0 min elapsed
+  425/1391 tracks, 0 min elapsed
+  450/1391 tracks, 0 min elapsed
+  475/1391 tracks, 0 min elapsed
+  500/1391 tracks, 0 min elapsed
+  525/1391 tracks, 0 min elapsed
+  550/1391 tracks, 0 min elapsed
+  575/1391 tracks, 0 min elapsed
+  600/1391 tracks, 0 min elapsed
+  625/1391 tracks, 0 min elapsed
+  650/1391 tracks, 0 min elapsed
+  675/1391 tracks, 0 min elapsed
+  700/1391 tracks, 0 min elapsed
+  725/1391 tracks, 0 min elapsed
+  750/1391 tracks, 0 min elapsed
+  775/1391 tracks, 0 min elapsed
+  800/1391 tracks, 0 min elapsed
+  825/1391 tracks, 0 min elapsed
+  850/1391 tracks, 0 min elapsed
+  875/1391 tracks, 0 min elapsed
+  900/1391 tracks, 0 min elapsed
+  925/1391 tracks, 0 min elapsed
+  950/1391 tracks, 0 min elapsed
+  975/1391 tracks, 0 min elapsed
+  1000/1391 tracks, 0 min elapsed
+  1025/1391 tracks, 0 min elapsed
+  1050/1391 tracks, 0 min elapsed
+  1075/1391 tracks, 0 min elapsed
+  1100/1391 tracks, 0 min elapsed
+  1125/1391 tracks, 0 min elapsed
+  1150/1391 tracks, 0 min elapsed
+  1175/1391 tracks, 0 min elapsed
+  1200/1391 tracks, 0 min elapsed
+  1225/1391 tracks, 0 min elapsed
+  1250/1391 tracks, 0 min elapsed
+  1275/1391 tracks, 0 min elapsed
+  1300/1391 tracks, 0 min elapsed
+  1325/1391 tracks, 0 min elapsed
+  1350/1391 tracks, 0 min elapsed
+  1375/1391 tracks, 3 min elapsed
+  track 327: invalid after 2 attempts: reply: Value error, moods: repeated label
+  1391/1391 tracks, 11 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 1366 cached answers.
+qwen2.5:7b evidence-v1: 1391 tracks, schema-valid 95.9% (1163 first try), unsupported claims 11.7% of 17773, 35.5 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 05:44:46 batch 10 done, 1391 cached answers
+qwen2.5:7b evidence-v1: 1391 tracks, schema-valid 95.9% (1163 first try), unsupported claims 11.7% of 17773, 35.5 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 05:44:47 finished
+=== 2026-11-20 05:44:47 batch 1/10: enrich --limit 1416
+Enriching 1416 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1416 tracks, 0 min elapsed
+  50/1416 tracks, 0 min elapsed
+  75/1416 tracks, 0 min elapsed
+  100/1416 tracks, 0 min elapsed
+  125/1416 tracks, 0 min elapsed
+  150/1416 tracks, 0 min elapsed
+  175/1416 tracks, 0 min elapsed
+  200/1416 tracks, 0 min elapsed
+  225/1416 tracks, 0 min elapsed
+  250/1416 tracks, 0 min elapsed
+  275/1416 tracks, 0 min elapsed
+  300/1416 tracks, 0 min elapsed
+  325/1416 tracks, 0 min elapsed
+  350/1416 tracks, 0 min elapsed
+  375/1416 tracks, 0 min elapsed
+  400/1416 tracks, 0 min elapsed
+  425/1416 tracks, 0 min elapsed
+  450/1416 tracks, 0 min elapsed
+  475/1416 tracks, 0 min elapsed
+  500/1416 tracks, 0 min elapsed
+  525/1416 tracks, 0 min elapsed
+  550/1416 tracks, 0 min elapsed
+  575/1416 tracks, 0 min elapsed
+  600/1416 tracks, 0 min elapsed
+  625/1416 tracks, 0 min elapsed
+  650/1416 tracks, 0 min elapsed
+  675/1416 tracks, 0 min elapsed
+  700/1416 tracks, 0 min elapsed
+  725/1416 tracks, 0 min elapsed
+  750/1416 tracks, 0 min elapsed
+  775/1416 tracks, 0 min elapsed
+  800/1416 tracks, 0 min elapsed
+  825/1416 tracks, 0 min elapsed
+  850/1416 tracks, 0 min elapsed
+  875/1416 tracks, 0 min elapsed
+  900/1416 tracks, 0 min elapsed
+  925/1416 tracks, 0 min elapsed
+  950/1416 tracks, 0 min elapsed
+  975/1416 tracks, 0 min elapsed
+  1000/1416 tracks, 0 min elapsed
+  1025/1416 tracks, 0 min elapsed
+  1050/1416 tracks, 0 min elapsed
+  1075/1416 tracks, 0 min elapsed
+  1100/1416 tracks, 0 min elapsed
+  1125/1416 tracks, 0 min elapsed
+  1150/1416 tracks, 0 min elapsed
+  1175/1416 tracks, 0 min elapsed
+  1200/1416 tracks, 0 min elapsed
+  1225/1416 tracks, 0 min elapsed
+  1250/1416 tracks, 0 min elapsed
+  1275/1416 tracks, 0 min elapsed
+  1300/1416 tracks, 0 min elapsed
+  1325/1416 tracks, 0 min elapsed
+  1350/1416 tracks, 0 min elapsed
+  1375/1416 tracks, 0 min elapsed
+  1400/1416 tracks, 4 min elapsed
+  track 1012: invalid after 2 attempts: reply: Value error, style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1416/1416 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (1 invalid), reused 1391 cached answers.
+qwen2.5:7b evidence-v1: 1416 tracks, schema-valid 95.9% (1185 first try), unsupported claims 11.7% of 18102, 35.4 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 05:57:19 batch 1 done, 1416 cached answers
+=== 2026-11-20 06:00:19 batch 2/10: enrich --limit 1441
+Enriching 1441 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1441 tracks, 0 min elapsed
+  50/1441 tracks, 0 min elapsed
+  75/1441 tracks, 0 min elapsed
+  100/1441 tracks, 0 min elapsed
+  125/1441 tracks, 0 min elapsed
+  150/1441 tracks, 0 min elapsed
+  175/1441 tracks, 0 min elapsed
+  200/1441 tracks, 0 min elapsed
+  225/1441 tracks, 0 min elapsed
+  250/1441 tracks, 0 min elapsed
+  275/1441 tracks, 0 min elapsed
+  300/1441 tracks, 0 min elapsed
+  325/1441 tracks, 0 min elapsed
+  350/1441 tracks, 0 min elapsed
+  375/1441 tracks, 0 min elapsed
+  400/1441 tracks, 0 min elapsed
+  425/1441 tracks, 0 min elapsed
+  450/1441 tracks, 0 min elapsed
+  475/1441 tracks, 0 min elapsed
+  500/1441 tracks, 0 min elapsed
+  525/1441 tracks, 0 min elapsed
+  550/1441 tracks, 0 min elapsed
+  575/1441 tracks, 0 min elapsed
+  600/1441 tracks, 0 min elapsed
+  625/1441 tracks, 0 min elapsed
+  650/1441 tracks, 0 min elapsed
+  675/1441 tracks, 0 min elapsed
+  700/1441 tracks, 0 min elapsed
+  725/1441 tracks, 0 min elapsed
+  750/1441 tracks, 0 min elapsed
+  775/1441 tracks, 0 min elapsed
+  800/1441 tracks, 0 min elapsed
+  825/1441 tracks, 0 min elapsed
+  850/1441 tracks, 0 min elapsed
+  875/1441 tracks, 0 min elapsed
+  900/1441 tracks, 0 min elapsed
+  925/1441 tracks, 0 min elapsed
+  950/1441 tracks, 0 min elapsed
+  975/1441 tracks, 0 min elapsed
+  1000/1441 tracks, 0 min elapsed
+  1025/1441 tracks, 0 min elapsed
+  1050/1441 tracks, 0 min elapsed
+  1075/1441 tracks, 0 min elapsed
+  1100/1441 tracks, 0 min elapsed
+  1125/1441 tracks, 0 min elapsed
+  1150/1441 tracks, 0 min elapsed
+  1175/1441 tracks, 0 min elapsed
+  1200/1441 tracks, 0 min elapsed
+  1225/1441 tracks, 0 min elapsed
+  1250/1441 tracks, 0 min elapsed
+  1275/1441 tracks, 0 min elapsed
+  1300/1441 tracks, 0 min elapsed
+  1325/1441 tracks, 0 min elapsed
+  1350/1441 tracks, 0 min elapsed
+  1375/1441 tracks, 0 min elapsed
+  1400/1441 tracks, 0 min elapsed
+  1425/1441 tracks, 4 min elapsed
+  track 1144: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 946: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  1441/1441 tracks, 12 min elapsed
+Asked the LLM about 25 tracks (2 invalid), reused 1416 cached answers.
+qwen2.5:7b evidence-v1: 1441 tracks, schema-valid 95.8% (1203 first try), unsupported claims 11.7% of 18396, 35.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 06:12:20 batch 2 done, 1441 cached answers
+=== 2026-11-20 06:15:20 batch 3/10: enrich --limit 1466
+Enriching 1466 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1466 tracks, 0 min elapsed
+  50/1466 tracks, 0 min elapsed
+  75/1466 tracks, 0 min elapsed
+  100/1466 tracks, 0 min elapsed
+  125/1466 tracks, 0 min elapsed
+  150/1466 tracks, 0 min elapsed
+  175/1466 tracks, 0 min elapsed
+  200/1466 tracks, 0 min elapsed
+  225/1466 tracks, 0 min elapsed
+  250/1466 tracks, 0 min elapsed
+  275/1466 tracks, 0 min elapsed
+  300/1466 tracks, 0 min elapsed
+  325/1466 tracks, 0 min elapsed
+  350/1466 tracks, 0 min elapsed
+  375/1466 tracks, 0 min elapsed
+  400/1466 tracks, 0 min elapsed
+  425/1466 tracks, 0 min elapsed
+  450/1466 tracks, 0 min elapsed
+  475/1466 tracks, 0 min elapsed
+  500/1466 tracks, 0 min elapsed
+  525/1466 tracks, 0 min elapsed
+  550/1466 tracks, 0 min elapsed
+  575/1466 tracks, 0 min elapsed
+  600/1466 tracks, 0 min elapsed
+  625/1466 tracks, 0 min elapsed
+  650/1466 tracks, 0 min elapsed
+  675/1466 tracks, 0 min elapsed
+  700/1466 tracks, 0 min elapsed
+  725/1466 tracks, 0 min elapsed
+  750/1466 tracks, 0 min elapsed
+  775/1466 tracks, 0 min elapsed
+  800/1466 tracks, 0 min elapsed
+  825/1466 tracks, 0 min elapsed
+  850/1466 tracks, 0 min elapsed
+  875/1466 tracks, 0 min elapsed
+  900/1466 tracks, 0 min elapsed
+  925/1466 tracks, 0 min elapsed
+  950/1466 tracks, 0 min elapsed
+  975/1466 tracks, 0 min elapsed
+  1000/1466 tracks, 0 min elapsed
+  1025/1466 tracks, 0 min elapsed
+  1050/1466 tracks, 0 min elapsed
+  1075/1466 tracks, 0 min elapsed
+  1100/1466 tracks, 0 min elapsed
+  1125/1466 tracks, 0 min elapsed
+  1150/1466 tracks, 0 min elapsed
+  1175/1466 tracks, 0 min elapsed
+  1200/1466 tracks, 0 min elapsed
+  1225/1466 tracks, 0 min elapsed
+  1250/1466 tracks, 0 min elapsed
+  1275/1466 tracks, 0 min elapsed
+  1300/1466 tracks, 0 min elapsed
+  1325/1466 tracks, 0 min elapsed
+  1350/1466 tracks, 0 min elapsed
+  1375/1466 tracks, 0 min elapsed
+  1400/1466 tracks, 0 min elapsed
+  1425/1466 tracks, 0 min elapsed
+  1450/1466 tracks, 4 min elapsed
+=== 2026-11-20 06:19:51 memory tight (free 9% swap 2585M): stopping
+=== 2026-11-20 06:19:51 cooling down 10 min after memory stop
+=== 2026-11-20 06:29:51 batch 1/10: enrich --limit 1476
+Enriching 1476 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1476 tracks, 0 min elapsed
+  50/1476 tracks, 0 min elapsed
+  75/1476 tracks, 0 min elapsed
+  100/1476 tracks, 0 min elapsed
+  125/1476 tracks, 0 min elapsed
+  150/1476 tracks, 0 min elapsed
+  175/1476 tracks, 0 min elapsed
+  200/1476 tracks, 0 min elapsed
+  225/1476 tracks, 0 min elapsed
+  250/1476 tracks, 0 min elapsed
+  275/1476 tracks, 0 min elapsed
+  300/1476 tracks, 0 min elapsed
+  325/1476 tracks, 0 min elapsed
+  350/1476 tracks, 0 min elapsed
+  375/1476 tracks, 0 min elapsed
+  400/1476 tracks, 0 min elapsed
+  425/1476 tracks, 0 min elapsed
+  450/1476 tracks, 0 min elapsed
+  475/1476 tracks, 0 min elapsed
+  500/1476 tracks, 0 min elapsed
+  525/1476 tracks, 0 min elapsed
+  550/1476 tracks, 0 min elapsed
+  575/1476 tracks, 0 min elapsed
+  600/1476 tracks, 0 min elapsed
+  625/1476 tracks, 0 min elapsed
+  650/1476 tracks, 0 min elapsed
+  675/1476 tracks, 0 min elapsed
+  700/1476 tracks, 0 min elapsed
+  725/1476 tracks, 0 min elapsed
+  750/1476 tracks, 0 min elapsed
+  775/1476 tracks, 0 min elapsed
+  800/1476 tracks, 0 min elapsed
+  825/1476 tracks, 0 min elapsed
+  850/1476 tracks, 0 min elapsed
+  875/1476 tracks, 0 min elapsed
+  900/1476 tracks, 0 min elapsed
+  925/1476 tracks, 0 min elapsed
+  950/1476 tracks, 0 min elapsed
+  975/1476 tracks, 0 min elapsed
+  1000/1476 tracks, 0 min elapsed
+  1025/1476 tracks, 0 min elapsed
+  1050/1476 tracks, 0 min elapsed
+  1075/1476 tracks, 0 min elapsed
+  1100/1476 tracks, 0 min elapsed
+  1125/1476 tracks, 0 min elapsed
+  1150/1476 tracks, 0 min elapsed
+  1175/1476 tracks, 0 min elapsed
+  1200/1476 tracks, 0 min elapsed
+  1225/1476 tracks, 0 min elapsed
+  1250/1476 tracks, 0 min elapsed
+  1275/1476 tracks, 0 min elapsed
+  1300/1476 tracks, 0 min elapsed
+  1325/1476 tracks, 0 min elapsed
+  1350/1476 tracks, 0 min elapsed
+  1375/1476 tracks, 0 min elapsed
+  1400/1476 tracks, 0 min elapsed
+  1425/1476 tracks, 0 min elapsed
+  1450/1476 tracks, 0 min elapsed
+  1475/1476 tracks, 11 min elapsed
+  1476/1476 tracks, 11 min elapsed
+Asked the LLM about 25 tracks (0 invalid), reused 1451 cached answers.
+qwen2.5:7b evidence-v1: 1476 tracks, schema-valid 95.9% (1231 first try), unsupported claims 11.7% of 18836, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 06:41:23 batch 1 done, 1476 cached answers
+=== 2026-11-20 06:44:23 batch 2/10: enrich --limit 1501
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  200/1477 tracks, 0 min elapsed
+  225/1477 tracks, 0 min elapsed
+  250/1477 tracks, 0 min elapsed
+  275/1477 tracks, 0 min elapsed
+  300/1477 tracks, 0 min elapsed
+  325/1477 tracks, 0 min elapsed
+  350/1477 tracks, 0 min elapsed
+  375/1477 tracks, 0 min elapsed
+  400/1477 tracks, 0 min elapsed
+  425/1477 tracks, 0 min elapsed
+  450/1477 tracks, 0 min elapsed
+  475/1477 tracks, 0 min elapsed
+  500/1477 tracks, 0 min elapsed
+  525/1477 tracks, 0 min elapsed
+  550/1477 tracks, 0 min elapsed
+  575/1477 tracks, 0 min elapsed
+  600/1477 tracks, 0 min elapsed
+  625/1477 tracks, 0 min elapsed
+  650/1477 tracks, 0 min elapsed
+  675/1477 tracks, 0 min elapsed
+  700/1477 tracks, 0 min elapsed
+  725/1477 tracks, 0 min elapsed
+  750/1477 tracks, 0 min elapsed
+  775/1477 tracks, 0 min elapsed
+  800/1477 tracks, 0 min elapsed
+  825/1477 tracks, 0 min elapsed
+  850/1477 tracks, 0 min elapsed
+  875/1477 tracks, 0 min elapsed
+  900/1477 tracks, 0 min elapsed
+  925/1477 tracks, 0 min elapsed
+  950/1477 tracks, 0 min elapsed
+  975/1477 tracks, 0 min elapsed
+  1000/1477 tracks, 0 min elapsed
+  1025/1477 tracks, 0 min elapsed
+  1050/1477 tracks, 0 min elapsed
+  1075/1477 tracks, 0 min elapsed
+  1100/1477 tracks, 0 min elapsed
+  1125/1477 tracks, 0 min elapsed
+  1150/1477 tracks, 0 min elapsed
+  1175/1477 tracks, 0 min elapsed
+  1200/1477 tracks, 0 min elapsed
+  1225/1477 tracks, 0 min elapsed
+  1250/1477 tracks, 0 min elapsed
+  1275/1477 tracks, 0 min elapsed
+  1300/1477 tracks, 0 min elapsed
+  1325/1477 tracks, 0 min elapsed
+  1350/1477 tracks, 0 min elapsed
+  1375/1477 tracks, 0 min elapsed
+  1400/1477 tracks, 0 min elapsed
+  1425/1477 tracks, 0 min elapsed
+  1450/1477 tracks, 0 min elapsed
+  1475/1477 tracks, 0 min elapsed
+  1477/1477 tracks, 1 min elapsed
+Asked the LLM about 1 tracks (0 invalid), reused 1476 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 95.9% (1232 first try), unsupported claims 11.7% of 18851, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 06:45:24 batch 2 done, 1477 cached answers
+=== 2026-11-20 06:48:24 batch 3/10: enrich --limit 1502
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  200/1477 tracks, 0 min elapsed
+  225/1477 tracks, 0 min elapsed
+  250/1477 tracks, 0 min elapsed
+  275/1477 tracks, 0 min elapsed
+  300/1477 tracks, 0 min elapsed
+  325/1477 tracks, 0 min elapsed
+  350/1477 tracks, 0 min elapsed
+  375/1477 tracks, 0 min elapsed
+  400/1477 tracks, 0 min elapsed
+  425/1477 tracks, 0 min elapsed
+  450/1477 tracks, 0 min elapsed
+  475/1477 tracks, 0 min elapsed
+  500/1477 tracks, 0 min elapsed
+  525/1477 tracks, 0 min elapsed
+  550/1477 tracks, 0 min elapsed
+  575/1477 tracks, 0 min elapsed
+  600/1477 tracks, 0 min elapsed
+  625/1477 tracks, 0 min elapsed
+  650/1477 tracks, 0 min elapsed
+  675/1477 tracks, 0 min elapsed
+  700/1477 tracks, 0 min elapsed
+  725/1477 tracks, 0 min elapsed
+  750/1477 tracks, 0 min elapsed
+  775/1477 tracks, 0 min elapsed
+  800/1477 tracks, 0 min elapsed
+  825/1477 tracks, 0 min elapsed
+  850/1477 tracks, 0 min elapsed
+  875/1477 tracks, 0 min elapsed
+  900/1477 tracks, 0 min elapsed
+  925/1477 tracks, 0 min elapsed
+  950/1477 tracks, 0 min elapsed
+  975/1477 tracks, 0 min elapsed
+  1000/1477 tracks, 0 min elapsed
+  1025/1477 tracks, 0 min elapsed
+  1050/1477 tracks, 0 min elapsed
+  1075/1477 tracks, 0 min elapsed
+  1100/1477 tracks, 0 min elapsed
+  1125/1477 tracks, 0 min elapsed
+  1150/1477 tracks, 0 min elapsed
+  1175/1477 tracks, 0 min elapsed
+  1200/1477 tracks, 0 min elapsed
+  1225/1477 tracks, 0 min elapsed
+  1250/1477 tracks, 0 min elapsed
+  1275/1477 tracks, 0 min elapsed
+  1300/1477 tracks, 0 min elapsed
+  1325/1477 tracks, 0 min elapsed
+  1350/1477 tracks, 0 min elapsed
+  1375/1477 tracks, 0 min elapsed
+  1400/1477 tracks, 0 min elapsed
+  1425/1477 tracks, 0 min elapsed
+  1450/1477 tracks, 0 min elapsed
+  1475/1477 tracks, 0 min elapsed
+  1477/1477 tracks, 0 min elapsed
+Asked the LLM about 0 tracks (0 invalid), reused 1477 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 95.9% (1232 first try), unsupported claims 11.7% of 18851, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 06:48:54 batch 3 done, 1477 cached answers
+=== 2026-11-20 06:51:54 batch 4/10: enrich --limit 1502
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  200/1477 tracks, 0 min elapsed
+  225/1477 tracks, 0 min elapsed
+  250/1477 tracks, 0 min elapsed
+  275/1477 tracks, 0 min elapsed
+  300/1477 tracks, 0 min elapsed
+  325/1477 tracks, 0 min elapsed
+  350/1477 tracks, 0 min elapsed
+  375/1477 tracks, 0 min elapsed
+  400/1477 tracks, 0 min elapsed
+  425/1477 tracks, 0 min elapsed
+  450/1477 tracks, 0 min elapsed
+  475/1477 tracks, 0 min elapsed
+  500/1477 tracks, 0 min elapsed
+  525/1477 tracks, 0 min elapsed
+  550/1477 tracks, 0 min elapsed
+  575/1477 tracks, 0 min elapsed
+  600/1477 tracks, 0 min elapsed
+  625/1477 tracks, 0 min elapsed
+  650/1477 tracks, 0 min elapsed
+  675/1477 tracks, 0 min elapsed
+  700/1477 tracks, 0 min elapsed
+  725/1477 tracks, 0 min elapsed
+  750/1477 tracks, 0 min elapsed
+  775/1477 tracks, 0 min elapsed
+  800/1477 tracks, 0 min elapsed
+  825/1477 tracks, 0 min elapsed
+  850/1477 tracks, 0 min elapsed
+  875/1477 tracks, 0 min elapsed
+  900/1477 tracks, 0 min elapsed
+  925/1477 tracks, 0 min elapsed
+  950/1477 tracks, 0 min elapsed
+  975/1477 tracks, 0 min elapsed
+  1000/1477 tracks, 0 min elapsed
+  1025/1477 tracks, 0 min elapsed
+  1050/1477 tracks, 0 min elapsed
+  1075/1477 tracks, 0 min elapsed
+  1100/1477 tracks, 0 min elapsed
+  1125/1477 tracks, 0 min elapsed
+  1150/1477 tracks, 0 min elapsed
+  1175/1477 tracks, 0 min elapsed
+  1200/1477 tracks, 0 min elapsed
+  1225/1477 tracks, 0 min elapsed
+  1250/1477 tracks, 0 min elapsed
+  1275/1477 tracks, 0 min elapsed
+  1300/1477 tracks, 0 min elapsed
+  1325/1477 tracks, 0 min elapsed
+  1350/1477 tracks, 0 min elapsed
+  1375/1477 tracks, 0 min elapsed
+  1400/1477 tracks, 0 min elapsed
+  1425/1477 tracks, 0 min elapsed
+  1450/1477 tracks, 0 min elapsed
+  1475/1477 tracks, 0 min elapsed
+  1477/1477 tracks, 0 min elapsed
+Asked the LLM about 0 tracks (0 invalid), reused 1477 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 95.9% (1232 first try), unsupported claims 11.7% of 18851, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 06:52:24 batch 4 done, 1477 cached answers
+=== 2026-11-20 06:55:24 batch 5/10: enrich --limit 1502
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  200/1477 tracks, 0 min elapsed
+  225/1477 tracks, 0 min elapsed
+  250/1477 tracks, 0 min elapsed
+  275/1477 tracks, 0 min elapsed
+  300/1477 tracks, 0 min elapsed
+  325/1477 tracks, 0 min elapsed
+  350/1477 tracks, 0 min elapsed
+  375/1477 tracks, 0 min elapsed
+  400/1477 tracks, 0 min elapsed
+  425/1477 tracks, 0 min elapsed
+  450/1477 tracks, 0 min elapsed
+  475/1477 tracks, 0 min elapsed
+  500/1477 tracks, 0 min elapsed
+  525/1477 tracks, 0 min elapsed
+  550/1477 tracks, 0 min elapsed
+  575/1477 tracks, 0 min elapsed
+  600/1477 tracks, 0 min elapsed
+  625/1477 tracks, 0 min elapsed
+  650/1477 tracks, 0 min elapsed
+  675/1477 tracks, 0 min elapsed
+  700/1477 tracks, 0 min elapsed
+  725/1477 tracks, 0 min elapsed
+  750/1477 tracks, 0 min elapsed
+  775/1477 tracks, 0 min elapsed
+  800/1477 tracks, 0 min elapsed
+  825/1477 tracks, 0 min elapsed
+  850/1477 tracks, 0 min elapsed
+  875/1477 tracks, 0 min elapsed
+  900/1477 tracks, 0 min elapsed
+  925/1477 tracks, 0 min elapsed
+  950/1477 tracks, 0 min elapsed
+  975/1477 tracks, 0 min elapsed
+  1000/1477 tracks, 0 min elapsed
+  1025/1477 tracks, 0 min elapsed
+  1050/1477 tracks, 0 min elapsed
+  1075/1477 tracks, 0 min elapsed
+  1100/1477 tracks, 0 min elapsed
+  1125/1477 tracks, 0 min elapsed
+  1150/1477 tracks, 0 min elapsed
+  1175/1477 tracks, 0 min elapsed
+  1200/1477 tracks, 0 min elapsed
+  1225/1477 tracks, 0 min elapsed
+  1250/1477 tracks, 0 min elapsed
+  1275/1477 tracks, 0 min elapsed
+  1300/1477 tracks, 0 min elapsed
+  1325/1477 tracks, 0 min elapsed
+  1350/1477 tracks, 0 min elapsed
+  1375/1477 tracks, 0 min elapsed
+  1400/1477 tracks, 0 min elapsed
+  1425/1477 tracks, 0 min elapsed
+  1450/1477 tracks, 0 min elapsed
+  1475/1477 tracks, 0 min elapsed
+  1477/1477 tracks, 0 min elapsed
+Asked the LLM about 0 tracks (0 invalid), reused 1477 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 95.9% (1232 first try), unsupported claims 11.7% of 18851, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 06:55:54 batch 5 done, 1477 cached answers
+=== 2026-11-20 06:58:54 batch 6/10: enrich --limit 1502
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  200/1477 tracks, 0 min elapsed
+  225/1477 tracks, 0 min elapsed
+  250/1477 tracks, 0 min elapsed
+  275/1477 tracks, 0 min elapsed
+  300/1477 tracks, 0 min elapsed
+  325/1477 tracks, 0 min elapsed
+  350/1477 tracks, 0 min elapsed
+  375/1477 tracks, 0 min elapsed
+  400/1477 tracks, 0 min elapsed
+  425/1477 tracks, 0 min elapsed
+  450/1477 tracks, 0 min elapsed
+  475/1477 tracks, 0 min elapsed
+  500/1477 tracks, 0 min elapsed
+  525/1477 tracks, 0 min elapsed
+  550/1477 tracks, 0 min elapsed
+  575/1477 tracks, 0 min elapsed
+  600/1477 tracks, 0 min elapsed
+  625/1477 tracks, 0 min elapsed
+  650/1477 tracks, 0 min elapsed
+  675/1477 tracks, 0 min elapsed
+  700/1477 tracks, 0 min elapsed
+  725/1477 tracks, 0 min elapsed
+  750/1477 tracks, 0 min elapsed
+  775/1477 tracks, 0 min elapsed
+  800/1477 tracks, 0 min elapsed
+  825/1477 tracks, 0 min elapsed
+  850/1477 tracks, 0 min elapsed
+  875/1477 tracks, 0 min elapsed
+  900/1477 tracks, 0 min elapsed
+  925/1477 tracks, 0 min elapsed
+  950/1477 tracks, 0 min elapsed
+  975/1477 tracks, 0 min elapsed
+  1000/1477 tracks, 0 min elapsed
+  1025/1477 tracks, 0 min elapsed
+  1050/1477 tracks, 0 min elapsed
+  1075/1477 tracks, 0 min elapsed
+  1100/1477 tracks, 0 min elapsed
+  1125/1477 tracks, 0 min elapsed
+  1150/1477 tracks, 0 min elapsed
+  1175/1477 tracks, 0 min elapsed
+  1200/1477 tracks, 0 min elapsed
+  1225/1477 tracks, 0 min elapsed
+  1250/1477 tracks, 0 min elapsed
+  1275/1477 tracks, 0 min elapsed
+  1300/1477 tracks, 0 min elapsed
+  1325/1477 tracks, 0 min elapsed
+  1350/1477 tracks, 0 min elapsed
+  1375/1477 tracks, 0 min elapsed
+  1400/1477 tracks, 0 min elapsed
+  1425/1477 tracks, 0 min elapsed
+  1450/1477 tracks, 0 min elapsed
+  1475/1477 tracks, 0 min elapsed
+  1477/1477 tracks, 0 min elapsed
+Asked the LLM about 0 tracks (0 invalid), reused 1477 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 95.9% (1232 first try), unsupported claims 11.7% of 18851, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 06:59:24 batch 6 done, 1477 cached answers
+=== 2026-11-20 07:02:24 batch 7/10: enrich --limit 1502
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  200/1477 tracks, 0 min elapsed
+  225/1477 tracks, 0 min elapsed
+  250/1477 tracks, 0 min elapsed
+  275/1477 tracks, 0 min elapsed
+  300/1477 tracks, 0 min elapsed
+  325/1477 tracks, 0 min elapsed
+  350/1477 tracks, 0 min elapsed
+  375/1477 tracks, 0 min elapsed
+  400/1477 tracks, 0 min elapsed
+  425/1477 tracks, 0 min elapsed
+  450/1477 tracks, 0 min elapsed
+  475/1477 tracks, 0 min elapsed
+  500/1477 tracks, 0 min elapsed
+  525/1477 tracks, 0 min elapsed
+  550/1477 tracks, 0 min elapsed
+  575/1477 tracks, 0 min elapsed
+  600/1477 tracks, 0 min elapsed
+  625/1477 tracks, 0 min elapsed
+  650/1477 tracks, 0 min elapsed
+  675/1477 tracks, 0 min elapsed
+  700/1477 tracks, 0 min elapsed
+  725/1477 tracks, 0 min elapsed
+  750/1477 tracks, 0 min elapsed
+  775/1477 tracks, 0 min elapsed
+  800/1477 tracks, 0 min elapsed
+  825/1477 tracks, 0 min elapsed
+  850/1477 tracks, 0 min elapsed
+  875/1477 tracks, 0 min elapsed
+  900/1477 tracks, 0 min elapsed
+  925/1477 tracks, 0 min elapsed
+  950/1477 tracks, 0 min elapsed
+  975/1477 tracks, 0 min elapsed
+  1000/1477 tracks, 0 min elapsed
+  1025/1477 tracks, 0 min elapsed
+  1050/1477 tracks, 0 min elapsed
+  1075/1477 tracks, 0 min elapsed
+  1100/1477 tracks, 0 min elapsed
+  1125/1477 tracks, 0 min elapsed
+  1150/1477 tracks, 0 min elapsed
+  1175/1477 tracks, 0 min elapsed
+  1200/1477 tracks, 0 min elapsed
+  1225/1477 tracks, 0 min elapsed
+  1250/1477 tracks, 0 min elapsed
+  1275/1477 tracks, 0 min elapsed
+  1300/1477 tracks, 0 min elapsed
+  1325/1477 tracks, 0 min elapsed
+  1350/1477 tracks, 0 min elapsed
+  1375/1477 tracks, 0 min elapsed
+  1400/1477 tracks, 0 min elapsed
+  1425/1477 tracks, 0 min elapsed
+  1450/1477 tracks, 0 min elapsed
+  1475/1477 tracks, 0 min elapsed
+  1477/1477 tracks, 0 min elapsed
+Asked the LLM about 0 tracks (0 invalid), reused 1477 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 95.9% (1232 first try), unsupported claims 11.7% of 18851, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 07:02:54 batch 7 done, 1477 cached answers
+=== 2026-11-20 07:05:54 batch 8/10: enrich --limit 1502
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  200/1477 tracks, 0 min elapsed
+  225/1477 tracks, 0 min elapsed
+  250/1477 tracks, 0 min elapsed
+  275/1477 tracks, 0 min elapsed
+  300/1477 tracks, 0 min elapsed
+  325/1477 tracks, 0 min elapsed
+  350/1477 tracks, 0 min elapsed
+  375/1477 tracks, 0 min elapsed
+  400/1477 tracks, 0 min elapsed
+  425/1477 tracks, 0 min elapsed
+  450/1477 tracks, 0 min elapsed
+  475/1477 tracks, 0 min elapsed
+  500/1477 tracks, 0 min elapsed
+  525/1477 tracks, 0 min elapsed
+  550/1477 tracks, 0 min elapsed
+  575/1477 tracks, 0 min elapsed
+  600/1477 tracks, 0 min elapsed
+  625/1477 tracks, 0 min elapsed
+  650/1477 tracks, 0 min elapsed
+  675/1477 tracks, 0 min elapsed
+  700/1477 tracks, 0 min elapsed
+  725/1477 tracks, 0 min elapsed
+  750/1477 tracks, 0 min elapsed
+  775/1477 tracks, 0 min elapsed
+  800/1477 tracks, 0 min elapsed
+  825/1477 tracks, 0 min elapsed
+  850/1477 tracks, 0 min elapsed
+  875/1477 tracks, 0 min elapsed
+  900/1477 tracks, 0 min elapsed
+  925/1477 tracks, 0 min elapsed
+  950/1477 tracks, 0 min elapsed
+  975/1477 tracks, 0 min elapsed
+  1000/1477 tracks, 0 min elapsed
+  1025/1477 tracks, 0 min elapsed
+  1050/1477 tracks, 0 min elapsed
+  1075/1477 tracks, 0 min elapsed
+  1100/1477 tracks, 0 min elapsed
+  1125/1477 tracks, 0 min elapsed
+  1150/1477 tracks, 0 min elapsed
+  1175/1477 tracks, 0 min elapsed
+  1200/1477 tracks, 0 min elapsed
+  1225/1477 tracks, 0 min elapsed
+  1250/1477 tracks, 0 min elapsed
+  1275/1477 tracks, 0 min elapsed
+  1300/1477 tracks, 0 min elapsed
+  1325/1477 tracks, 0 min elapsed
+  1350/1477 tracks, 0 min elapsed
+  1375/1477 tracks, 0 min elapsed
+  1400/1477 tracks, 0 min elapsed
+  1425/1477 tracks, 0 min elapsed
+  1450/1477 tracks, 0 min elapsed
+  1475/1477 tracks, 0 min elapsed
+  1477/1477 tracks, 0 min elapsed
+Asked the LLM about 0 tracks (0 invalid), reused 1477 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 95.9% (1232 first try), unsupported claims 11.7% of 18851, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 07:06:24 batch 8 done, 1477 cached answers
+=== 2026-11-20 07:09:24 batch 9/10: enrich --limit 1502
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  200/1477 tracks, 0 min elapsed
+  225/1477 tracks, 0 min elapsed
+  250/1477 tracks, 0 min elapsed
+  275/1477 tracks, 0 min elapsed
+  300/1477 tracks, 0 min elapsed
+  325/1477 tracks, 0 min elapsed
+  350/1477 tracks, 0 min elapsed
+  375/1477 tracks, 0 min elapsed
+  400/1477 tracks, 0 min elapsed
+  425/1477 tracks, 0 min elapsed
+  450/1477 tracks, 0 min elapsed
+  475/1477 tracks, 0 min elapsed
+  500/1477 tracks, 0 min elapsed
+  525/1477 tracks, 0 min elapsed
+  550/1477 tracks, 0 min elapsed
+  575/1477 tracks, 0 min elapsed
+  600/1477 tracks, 0 min elapsed
+  625/1477 tracks, 0 min elapsed
+  650/1477 tracks, 0 min elapsed
+  675/1477 tracks, 0 min elapsed
+  700/1477 tracks, 0 min elapsed
+  725/1477 tracks, 0 min elapsed
+  750/1477 tracks, 0 min elapsed
+  775/1477 tracks, 0 min elapsed
+  800/1477 tracks, 0 min elapsed
+  825/1477 tracks, 0 min elapsed
+  850/1477 tracks, 0 min elapsed
+  875/1477 tracks, 0 min elapsed
+  900/1477 tracks, 0 min elapsed
+  925/1477 tracks, 0 min elapsed
+  950/1477 tracks, 0 min elapsed
+  975/1477 tracks, 0 min elapsed
+  1000/1477 tracks, 0 min elapsed
+  1025/1477 tracks, 0 min elapsed
+  1050/1477 tracks, 0 min elapsed
+  1075/1477 tracks, 0 min elapsed
+  1100/1477 tracks, 0 min elapsed
+  1125/1477 tracks, 0 min elapsed
+  1150/1477 tracks, 0 min elapsed
+  1175/1477 tracks, 0 min elapsed
+  1200/1477 tracks, 0 min elapsed
+  1225/1477 tracks, 0 min elapsed
+  1250/1477 tracks, 0 min elapsed
+  1275/1477 tracks, 0 min elapsed
+  1300/1477 tracks, 0 min elapsed
+  1325/1477 tracks, 0 min elapsed
+  1350/1477 tracks, 0 min elapsed
+  1375/1477 tracks, 0 min elapsed
+  1400/1477 tracks, 0 min elapsed
+  1425/1477 tracks, 0 min elapsed
+  1450/1477 tracks, 0 min elapsed
+  1475/1477 tracks, 0 min elapsed
+  1477/1477 tracks, 0 min elapsed
+Asked the LLM about 0 tracks (0 invalid), reused 1477 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 95.9% (1232 first try), unsupported claims 11.7% of 18851, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 07:09:55 batch 9 done, 1477 cached answers
+=== 2026-11-20 07:12:55 batch 10/10: enrich --limit 1502
+Enriching 1477 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  25/1477 tracks, 0 min elapsed
+  50/1477 tracks, 0 min elapsed
+  75/1477 tracks, 0 min elapsed
+  100/1477 tracks, 0 min elapsed
+  125/1477 tracks, 0 min elapsed
+  150/1477 tracks, 0 min elapsed
+  175/1477 tracks, 0 min elapsed
+  200/1477 tracks, 0 min elapsed
+  225/1477 tracks, 0 min elapsed
+  250/1477 tracks, 0 min elapsed
+  275/1477 tracks, 0 min elapsed
+  300/1477 tracks, 0 min elapsed
+  325/1477 tracks, 0 min elapsed
+  350/1477 tracks, 0 min elapsed
+  375/1477 tracks, 0 min elapsed
+  400/1477 tracks, 0 min elapsed
+  425/1477 tracks, 0 min elapsed
+  450/1477 tracks, 0 min elapsed
+  475/1477 tracks, 0 min elapsed
+  500/1477 tracks, 0 min elapsed
+  525/1477 tracks, 0 min elapsed
+  550/1477 tracks, 0 min elapsed
+  575/1477 tracks, 0 min elapsed
+  600/1477 tracks, 0 min elapsed
+  625/1477 tracks, 0 min elapsed
+  650/1477 tracks, 0 min elapsed
+  675/1477 tracks, 0 min elapsed
+  700/1477 tracks, 0 min elapsed
+  725/1477 tracks, 0 min elapsed
+  750/1477 tracks, 0 min elapsed
+  775/1477 tracks, 0 min elapsed
+  800/1477 tracks, 0 min elapsed
+  825/1477 tracks, 0 min elapsed
+  850/1477 tracks, 0 min elapsed
+  875/1477 tracks, 0 min elapsed
+  900/1477 tracks, 0 min elapsed
+  925/1477 tracks, 0 min elapsed
+  950/1477 tracks, 0 min elapsed
+  975/1477 tracks, 0 min elapsed
+  1000/1477 tracks, 0 min elapsed
+  1025/1477 tracks, 0 min elapsed
+  1050/1477 tracks, 0 min elapsed
+  1075/1477 tracks, 0 min elapsed
+  1100/1477 tracks, 0 min elapsed
+  1125/1477 tracks, 0 min elapsed
+  1150/1477 tracks, 0 min elapsed
+  1175/1477 tracks, 0 min elapsed
+  1200/1477 tracks, 0 min elapsed
+  1225/1477 tracks, 0 min elapsed
+  1250/1477 tracks, 0 min elapsed
+  1275/1477 tracks, 0 min elapsed
+  1300/1477 tracks, 0 min elapsed
+  1325/1477 tracks, 0 min elapsed
+  1350/1477 tracks, 0 min elapsed
+  1375/1477 tracks, 0 min elapsed
+  1400/1477 tracks, 0 min elapsed
+  1425/1477 tracks, 0 min elapsed
+  1450/1477 tracks, 0 min elapsed
+  1475/1477 tracks, 0 min elapsed
+  1477/1477 tracks, 0 min elapsed
+Asked the LLM about 0 tracks (0 invalid), reused 1477 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 95.9% (1232 first try), unsupported claims 11.7% of 18851, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 07:13:25 batch 10 done, 1477 cached answers
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 95.9% (1232 first try), unsupported claims 11.7% of 18851, 35.1 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-20 07:13:25 finished
+=== 2026-11-20 07:13:25 all 1477 tracks have a cached answer
+=== 2026-11-21 08:48:02 retry 20 tracks from 1
+Enriching 20 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  track 1012: invalid after 2 attempts: reply: Value error, style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+=== 2026-11-21 08:49:32 memory tight (free 9% swap 3619M): stopping
+=== 2026-11-21 10:26:28 retry 20 tracks from 1
+Sampling changed for this run: {'temperature': 0.3, 'seed': 7, 'num_ctx': 4096}
+Enriching 20 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  track 1012: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 105: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 1074: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1124: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1144: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1150: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1152: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1157: invalid after 2 attempts: reply: Value error, style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1160: invalid after 2 attempts: reply: Value error, instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1173: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1196: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1217: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1355: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1358: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1378: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  20/20 tracks, 8 min elapsed
+Asked the LLM about 20 tracks (15 invalid), reused 0 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 96.3% (1235 first try), unsupported claims 11.8% of 18908, 34.9 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-21 10:37:59 retry 20 tracks from 21
+Sampling changed for this run: {'temperature': 0.3, 'seed': 7, 'num_ctx': 4096}
+Enriching 20 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  track 1383: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1402: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1405: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 1449: invalid after 2 attempts: reply: Value error, instrumentation: a known value must cite evidence
+  track 1452: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 191: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 35: invalid after 2 attempts: reply: Value error, style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 386: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 40: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 485: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 486: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 538: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 578: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 579: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  20/20 tracks, 10 min elapsed
+Asked the LLM about 20 tracks (14 invalid), reused 0 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 96.7% (1238 first try), unsupported claims 11.8% of 18978, 34.7 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-21 10:51:01 retry 20 tracks from 41
+Sampling changed for this run: {'temperature': 0.3, 'seed': 7, 'num_ctx': 4096}
+Enriching 20 tracks with qwen2.5:7b (evidence-v1); cached answers are reused.
+  track 600: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 614: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence
+  track 619: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 639: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 782: invalid after 2 attempts: reply: Value error, instrumentation: repeated label
+  track 840: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 88: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 902: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 954: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 958: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  track 962: invalid after 2 attempts: reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence
+  20/20 tracks, 9 min elapsed
+Asked the LLM about 20 tracks (11 invalid), reused 0 cached answers.
+qwen2.5:7b evidence-v1: 1477 tracks, schema-valid 97.3% (1243 first try), unsupported claims 11.9% of 19082, 34.4 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 2%, description 0%
+qwen2.5:7b title-only-v1: 200 tracks, schema-valid 100.0% (200 first try), unsupported claims 93.0% of 2772, 36.3 s per track
+  unknown: moods 0%, energy 0%, style 0%, instrumentation 0%, description 0%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-21 11:00:32 retry finished
+=== 2026-11-28 17:37:28 enrich --model qwen2.5:3b --limit 200
+Enriching 200 tracks with qwen2.5:3b (evidence-v1); cached answers are reused.
+  track 1269: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 394: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 510: invalid after 2 attempts: reply: Value error, moods: 'unknown' must stand alone
+  track 948: invalid after 2 attempts: reply: Value error, moods: repeated label; instrumentation: 'unknown' must stand alone
+  track 596: invalid after 2 attempts: reply: Value error, instrumentation: repeated label
+  track 934: invalid after 2 attempts: reply: Value error, moods: repeated label
+  25/200 tracks, 5 min elapsed
+  track 793: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 93: invalid after 2 attempts: reply: Value error, moods: repeated label
+  50/200 tracks, 34 min elapsed
+  track 811: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 652: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 546: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 36: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 543: invalid after 2 attempts: reply: Value error, instrumentation: repeated label
+  75/200 tracks, 41 min elapsed
+  track 1439: invalid after 2 attempts: reply: Value error, instrumentation: repeated label
+  track 945: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 563: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 89: invalid after 2 attempts: reply: Value error, moods: 'unknown' must stand alone; moods: repeated label
+  track 382: invalid after 2 attempts: reply: Value error, moods: 'unknown' must stand alone; moods: repeated label; instrumentation: repeated label
+  track 681: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 1246: invalid after 2 attempts: reply: Value error, moods: 'unknown' must stand alone; moods: repeated label
+  track 670: invalid after 2 attempts: reply: Value error, moods: repeated label
+  100/200 tracks, 51 min elapsed
+  track 1343: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 285: invalid after 2 attempts: reply: Value error, instrumentation: repeated label
+=== 2026-11-28 18:31:03 memory tight (free 16% swap 9126M): stopping
+=== 2026-11-28 19:13:29 enrich --model qwen2.5:3b --limit 200
+Enriching 200 tracks with qwen2.5:3b (evidence-v1); cached answers are reused.
+  25/200 tracks, 0 min elapsed
+  50/200 tracks, 0 min elapsed
+  75/200 tracks, 0 min elapsed
+  100/200 tracks, 0 min elapsed
+  track 205: invalid after 2 attempts: reply: Value error, instrumentation: 'unknown' must stand alone
+  track 1202: invalid after 2 attempts: reply: Value error, moods: repeated label; instrumentation: repeated label
+  track 1082: invalid after 2 attempts: reply: Value error, moods: repeated label
+  125/200 tracks, 8 min elapsed
+  track 905: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 693: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 365: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 1307: invalid after 2 attempts: reply: Value error, moods: 'unknown' must stand alone
+  track 786: invalid after 2 attempts: reply: Value error, moods: repeated label; instrumentation: repeated label
+  track 884: invalid after 2 attempts: reply: Value error, moods: 'unknown' must stand alone; moods: repeated label; instrumentation: repeated label
+  150/200 tracks, 20 min elapsed
+  track 1242: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 108: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 892: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 41: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 890: invalid after 2 attempts: reply: Value error, moods: repeated label; instrumentation: repeated label
+  175/200 tracks, 32 min elapsed
+  track 1313: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 265: invalid after 2 attempts: reply: Value error, instrumentation: repeated label
+  track 866: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 1194: invalid after 2 attempts: reply: Value error, instrumentation: repeated label
+  200/200 tracks, 45 min elapsed
+Asked the LLM about 88 tracks (18 invalid), reused 112 cached answers.
+qwen2.5:3b evidence-v1: 253 tracks, schema-valid 78.7% (171 first try), unsupported claims 16.6% of 2522, 27.1 s per track
+  unknown: moods 37%, energy 10%, style 2%, instrumentation 4%, description 6%
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports
+=== 2026-11-28 20:12:57 enrich --model qwen2.5:3b --limit 200 finished

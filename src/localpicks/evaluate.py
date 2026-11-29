@@ -16,7 +16,7 @@ from pathlib import Path
 
 import numpy as np
 
-from localpicks.store import SearchError, embedding_path
+from localpicks.store import SearchError, embedding_path, load_embedding
 
 K = 10
 BOOTSTRAP_SAMPLES = 2000
@@ -53,10 +53,40 @@ class Summary:
     hit_rate: float
 
 
-def load_clap(conn: sqlite3.Connection, cache_dir: Path, model_id: str) -> Representation:
+@dataclass(frozen=True)
+class Agreement:
+    """How often a track's nearest neighbour shares a weak label."""
+
+    name: str
+    label: str
+    queries: int
+    accuracy: float
+    chance: float
+
+
+def load_model(
+    conn: sqlite3.Connection,
+    cache_dir: Path,
+    model_id: str,
+    name: str,
+    layer: int | None = None,
+) -> Representation:
+    """Cached embeddings for every indexed track; all must exist."""
     rows = _indexed_rows(conn)
-    vectors = [np.load(embedding_path(cache_dir, model_id, row["file_hash"])) for row in rows]
-    return Representation("CLAP", [row["track_id"] for row in rows], _unit(np.stack(vectors)))
+    paths = [embedding_path(cache_dir, model_id, row["file_hash"]) for row in rows]
+    missing = sum(not path.exists() for path in paths)
+    if missing:
+        raise SearchError(
+            f"{missing} of {len(rows)} tracks have no {name} embedding. "
+            "Run `localpicks features` for that model."
+        )
+    vectors = np.stack([load_embedding(path, layer) for path in paths])
+    return Representation(name, [row["track_id"] for row in rows], vectors)
+
+
+def layer_count(cache_dir: Path, model_id: str, conn: sqlite3.Connection) -> int:
+    first = _indexed_rows(conn)[0]
+    return int(np.load(embedding_path(cache_dir, model_id, first["file_hash"])).shape[0])
 
 
 def load_mfcc(conn: sqlite3.Connection) -> Representation:
@@ -100,6 +130,65 @@ def same_song_queries(rep: Representation, groups: dict[int, str]) -> list[Query
         found = {rep.track_ids[index] for index in top}
         results.append(QueryResult(track_id, group, len(mates), len(found & mates)))
     return results
+
+
+def neighbour_agreement(
+    rep: Representation,
+    labels: dict[int, str],
+    label_name: str,
+    groups: dict[int, str],
+    within: dict[int, str] | None = None,
+) -> Agreement:
+    """Share of tracks whose nearest labelled neighbour has the same label.
+
+    Versions of the same song are never counted as neighbours, since they
+    share a label trivially. With `within`, neighbours must also share that key
+    (for example, the soundtrack), so the score is not just soundtrack
+    separation. Chance is the share of eligible neighbours with the same label.
+    """
+    keep = [i for i, tid in enumerate(rep.track_ids) if tid in labels]
+    ids = [rep.track_ids[i] for i in keep]
+    vectors = rep.vectors[keep]
+    label = np.array([labels[tid] for tid in ids])
+    group = np.array([groups.get(tid, f"solo-{tid}") for tid in ids])
+    scope = np.array([within[tid] if within else "" for tid in ids])
+
+    similarity = vectors @ vectors.T
+    hits, chances = [], []
+    for i in range(len(ids)):
+        eligible = (scope == scope[i]) & (group != group[i])
+        eligible[i] = False
+        if not eligible.any():
+            continue
+        same = label == label[i]
+        row = np.where(eligible, similarity[i], -np.inf)
+        hits.append(bool(same[int(np.argmax(row))]))
+        chances.append(float(same[eligible].mean()))
+    return Agreement(rep.name, label_name, len(hits), float(np.mean(hits)), float(np.mean(chances)))
+
+
+def write_agreement_csv(rows: list[Agreement], path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["representation", "label", "queries", "nn_accuracy", "chance"])
+        for row in rows:
+            writer.writerow(
+                [row.name, row.label, row.queries, f"{row.accuracy:.4f}", f"{row.chance:.4f}"]
+            )
+
+
+def write_layer_csv(rows: list[Summary], path: Path) -> None:
+    """Per-layer MERT recall. A diagnostic only: picking the best layer here
+    would tune on the test set."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["layer", "recall_at_10", "ci95_low", "ci95_high"])
+        for row in rows:
+            writer.writerow(
+                [row.name, f"{row.recall:.4f}", f"{row.recall_low:.4f}", f"{row.recall_high:.4f}"]
+            )
 
 
 def random_recall(results: list[QueryResult], library_size: int) -> float:
@@ -177,13 +266,15 @@ def plot_recall(rows: list[Summary], random_score: float, path: Path) -> None:
     lower = [row.recall - row.recall_low for row in rows] + [0]
     upper = [row.recall_high - row.recall for row in rows] + [0]
 
-    figure, axes = plt.subplots(figsize=(5, 3.5))
-    axes.bar(names, values, yerr=[lower, upper], capsize=6, color=["#3b6ea5", "#a5a5a5", "#d9d9d9"])
+    fixed = {"CLAP": "#3b6ea5", "MERT": "#c0703a", "MFCC": "#a5a5a5", "Random": "#d9d9d9"}
+    colors = [fixed.get(name, "#5a9a68") for name in names]
+    figure, axes = plt.subplots(figsize=(1.4 * len(names) + 1.5, 3.5))
+    axes.bar(names, values, yerr=[lower, upper], capsize=6, color=colors)
     axes.set_ylabel("Same-song recall@10")
     axes.set_ylim(0, 1)
     axes.set_title(f"Same-song recall ({rows[0].queries} tracks, {rows[0].groups} groups)")
     for index, value in enumerate(values):
-        axes.text(index, value + 0.03, f"{value:.2f}", ha="center")
+        axes.text(index, value + upper[index] + 0.03, f"{value:.2f}", ha="center")
     figure.tight_layout()
     path.parent.mkdir(parents=True, exist_ok=True)
     figure.savefig(path, dpi=150)

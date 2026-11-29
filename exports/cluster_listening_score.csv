@@ -1,0 +1,11 @@
+cluster_id,auto_name,listener_name,nameable,tracks
+0,"Funk, cool · busy",upbeat jazz,yes,5
+1,"Tense, orchestral · sparse",dramatic battle music,yes,5
+2,"Orchestral, strings · sparse",large scale adventurous orchestral,yes,5
+3,"Metal, aggressive · bright",driving aggressive with rock elements,yes,5
+4,"Synthesizer, march · busy",dramatic driven percussive,yes,5
+5,"Majestic, saxophone · dark",fast joyful,yes,5
+6,"Saxophone, majestic, funk · percussive",joyful quick winds,yes,5
+7,"Techno, tense · bright",upbeat experimental electronic,yes,5
+8,"Electronic, synthesizer · bright",complex battle music,yes,5
+9,"Synthesizer, chiptune · melodic",joyful quick orchestral with electronic elements,yes,5

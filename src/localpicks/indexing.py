@@ -36,10 +36,14 @@ class IndexReport:
 
 
 def average_embedding(window_vectors: np.ndarray) -> np.ndarray:
-    """Average unit-normalized window vectors into one unit-length vector."""
-    norms = np.linalg.norm(window_vectors, axis=1, keepdims=True)
+    """Average unit-normalized window vectors into one unit-length vector.
+
+    Input is (windows, dims), or (windows, layers, dims) for a model that keeps
+    every hidden layer; each layer is then averaged across windows separately.
+    """
+    norms = np.linalg.norm(window_vectors, axis=-1, keepdims=True)
     mean = (window_vectors / norms).mean(axis=0)
-    return (mean / np.linalg.norm(mean)).astype(np.float32)
+    return (mean / np.linalg.norm(mean, axis=-1, keepdims=True)).astype(np.float32)
 
 
 def load_tracks_with_status(conn: sqlite3.Connection) -> list[sqlite3.Row]:

@@ -1,0 +1,392 @@
+{
+  "model": "qwen2.5:3b",
+  "options": {
+    "temperature": 0,
+    "seed": 565,
+    "num_ctx": 4096
+  },
+  "keep_alive": "30m",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You label tracks in a video game music library for a recommender.\nYou get numbered evidence about one track: its file tags, audio features measured from the recording, audio tags from the CLAP model, the cluster of similar-sounding tracks it belongs to, and tags shared by its nearest neighbours.\n\nRules:\n- Use only the evidence. Do not use anything you may know about the game, the composer or the piece; a famous title is not evidence of how this recording sounds.\n- Every field lists the ids of the evidence it relies on in evidence_ids.\n- If the evidence does not support a field, its value is \"unknown\" (for lists, [\"unknown\"]) and evidence_ids is empty.\n- Moods, style and instrumentation must be labels from the allowed lists. Prefer labels the CLAP tags or neighbour tags name.\n- Energy is low, medium or high, judged from tempo, loudness, note density and mood evidence.\n- The description is one or two plain sentences about how the track sounds. It may only state what its cited evidence says; no names, numbers or details that are not in that evidence.\n- Confidence runs from 0 to 1: how strongly the cited evidence supports the value."
+    },
+    {
+      "role": "user",
+      "content": "Evidence:\n[e1] title: N's Castle\n[e2] composer: Shota Kageyama\n[e3] year: 2014\n[e4] album: Super Smash Bros. Anthology\n[e5] series or source game: Pokémon\n[e6] key: D minor\n[e7] tempo: 144 BPM (faster than 74% of the library)\n[e8] loudness: -13.8 dB (quieter than 89% of the library)\n[e9] brightness: 1897 Hz spectral centroid (darker than 87% of the library)\n[e10] note density: 4.07 onsets per second (sparser than 78% of the library)\n[e11] melodic/percussive balance: 6.32 harmonic-to-percussive ratio (more melodic than 84% of the library)\n[e12] CLAP audio tag, mood: epic (2.1 standard deviations above the library average)\n[e13] CLAP audio tag, mood: romantic (2.1 standard deviations above the library average)\n[e14] CLAP audio tag, mood: calm (2.1 standard deviations above the library average)\n[e15] CLAP audio tag, style: orchestral battle (2.0 standard deviations above the library average)\n[e16] CLAP audio tag, style: orchestral (2.0 standard deviations above the library average)\n[e17] CLAP audio tag, style: boss music (1.6 standard deviations above the library average)\n[e18] CLAP audio tag, instrument: strings (2.2 standard deviations above the library average)\n[e19] CLAP audio tag, instrument: orchestral percussion (1.6 standard deviations above the library average)\n[e20] CLAP audio tag, instrument: choir (1.2 standard deviations above the library average)\n[e21] cluster: \"Tense, orchestral · sparse\" (one of 125 tracks grouped by sound)\n[e22] 6 of its 10 most similar-sounding tracks have the CLAP mood tag: energetic\n[e23] 6 of its 10 most similar-sounding tracks have the CLAP mood tag: epic\n[e24] 5 of its 10 most similar-sounding tracks have the CLAP instrument tag: strings\n[e25] 5 of its 10 most similar-sounding tracks have the CLAP style tag: boss music\n[e26] 4 of its 10 most similar-sounding tracks have the CLAP instrument tag: organ\n[e27] 4 of its 10 most similar-sounding tracks have the CLAP style tag: orchestral battle\n\nAllowed moods (up to 3): calm, happy, playful, triumphant, heroic, epic, tense, dark, sad, nostalgic, mysterious, aggressive, energetic, relaxing, dreamy, romantic, silly, urgent, majestic, cool\nAllowed styles (one): chiptune, orchestral, orchestral battle, boss music, rock, metal, jazz, funk, electronic, techno, pop, latin, ambient, folk, celtic, hip hop, march, waltz, choral, vocal song, lounge, surf rock\nAllowed instruments (up to 4): piano, strings, brass, electric guitar, acoustic guitar, synthesizer, drum kit, orchestral percussion, flute, saxophone, organ, harp, bass guitar, accordion, steel drums, choir, bells, whistle\nReply with JSON only."
+    }
+  ],
+  "format": {
+    "type": "object",
+    "properties": {
+      "moods": {
+        "type": "object",
+        "properties": {
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5",
+                "e6",
+                "e7",
+                "e8",
+                "e9",
+                "e10",
+                "e11",
+                "e12",
+                "e13",
+                "e14",
+                "e15",
+                "e16",
+                "e17",
+                "e18",
+                "e19",
+                "e20",
+                "e21",
+                "e22",
+                "e23",
+                "e24",
+                "e25",
+                "e26",
+                "e27"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "value": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 3,
+            "items": {
+              "type": "string",
+              "enum": [
+                "calm",
+                "happy",
+                "playful",
+                "triumphant",
+                "heroic",
+                "epic",
+                "tense",
+                "dark",
+                "sad",
+                "nostalgic",
+                "mysterious",
+                "aggressive",
+                "energetic",
+                "relaxing",
+                "dreamy",
+                "romantic",
+                "silly",
+                "urgent",
+                "majestic",
+                "cool",
+                "unknown"
+              ]
+            }
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "evidence_ids",
+          "value",
+          "confidence"
+        ],
+        "additionalProperties": false
+      },
+      "energy": {
+        "type": "object",
+        "properties": {
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5",
+                "e6",
+                "e7",
+                "e8",
+                "e9",
+                "e10",
+                "e11",
+                "e12",
+                "e13",
+                "e14",
+                "e15",
+                "e16",
+                "e17",
+                "e18",
+                "e19",
+                "e20",
+                "e21",
+                "e22",
+                "e23",
+                "e24",
+                "e25",
+                "e26",
+                "e27"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "value": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "unknown"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "evidence_ids",
+          "value",
+          "confidence"
+        ],
+        "additionalProperties": false
+      },
+      "style": {
+        "type": "object",
+        "properties": {
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5",
+                "e6",
+                "e7",
+                "e8",
+                "e9",
+                "e10",
+                "e11",
+                "e12",
+                "e13",
+                "e14",
+                "e15",
+                "e16",
+                "e17",
+                "e18",
+                "e19",
+                "e20",
+                "e21",
+                "e22",
+                "e23",
+                "e24",
+                "e25",
+                "e26",
+                "e27"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "value": {
+            "type": "string",
+            "enum": [
+              "chiptune",
+              "orchestral",
+              "orchestral battle",
+              "boss music",
+              "rock",
+              "metal",
+              "jazz",
+              "funk",
+              "electronic",
+              "techno",
+              "pop",
+              "latin",
+              "ambient",
+              "folk",
+              "celtic",
+              "hip hop",
+              "march",
+              "waltz",
+              "choral",
+              "vocal song",
+              "lounge",
+              "surf rock",
+              "unknown"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "evidence_ids",
+          "value",
+          "confidence"
+        ],
+        "additionalProperties": false
+      },
+      "instrumentation": {
+        "type": "object",
+        "properties": {
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5",
+                "e6",
+                "e7",
+                "e8",
+                "e9",
+                "e10",
+                "e11",
+                "e12",
+                "e13",
+                "e14",
+                "e15",
+                "e16",
+                "e17",
+                "e18",
+                "e19",
+                "e20",
+                "e21",
+                "e22",
+                "e23",
+                "e24",
+                "e25",
+                "e26",
+                "e27"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "value": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "items": {
+              "type": "string",
+              "enum": [
+                "piano",
+                "strings",
+                "brass",
+                "electric guitar",
+                "acoustic guitar",
+                "synthesizer",
+                "drum kit",
+                "orchestral percussion",
+                "flute",
+                "saxophone",
+                "organ",
+                "harp",
+                "bass guitar",
+                "accordion",
+                "steel drums",
+                "choir",
+                "bells",
+                "whistle",
+                "unknown"
+              ]
+            }
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "evidence_ids",
+          "value",
+          "confidence"
+        ],
+        "additionalProperties": false
+      },
+      "description": {
+        "type": "object",
+        "properties": {
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5",
+                "e6",
+                "e7",
+                "e8",
+                "e9",
+                "e10",
+                "e11",
+                "e12",
+                "e13",
+                "e14",
+                "e15",
+                "e16",
+                "e17",
+                "e18",
+                "e19",
+                "e20",
+                "e21",
+                "e22",
+                "e23",
+                "e24",
+                "e25",
+                "e26",
+                "e27"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "value": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "evidence_ids",
+          "value",
+          "confidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "moods",
+      "energy",
+      "style",
+      "instrumentation",
+      "description"
+    ],
+    "additionalProperties": false
+  }
+}

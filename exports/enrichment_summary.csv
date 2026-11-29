@@ -1,0 +1,3 @@
+model,prompt_version,tracks,schema_valid_rate,valid_first_try,claims,unsupported_claim_rate,unknown_moods,unknown_energy,unknown_style,unknown_instrumentation,unknown_description,seconds_mean,seconds_median
+qwen2.5:7b,evidence-v1,1477,0.9729,1243,19082,0.1188,0.0042,0.0021,0.0021,0.0202,0.0021,34.42,29.27
+qwen2.5:7b,title-only-v1,200,1.0000,200,2772,0.9304,0.0000,0.0000,0.0000,0.0000,0.0000,36.34,31.74

@@ -13,7 +13,7 @@ DEFAULT_CONFIG_NAME = "config.toml"
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 _ALLOWED_KEYS = {
-    "paths": {"library", "data_dir", "cache_dir", "exports_dir", "labels_dir"},
+    "paths": {"library", "data_dir", "cache_dir", "exports_dir", "labels_dir", "fma"},
     "llm": {"model", "host"},
 }
 
@@ -31,6 +31,7 @@ class Config:
     labels_dir: Path
     llm_model: str
     llm_host: str
+    fma_path: Path | None = None
 
     @property
     def db_path(self) -> Path:
@@ -72,6 +73,7 @@ def load_config(path: Path | str | None = None) -> Config:
     paths = raw.get("paths", {})
     llm = raw.get("llm", {})
     library = paths.get("library")
+    fma = paths.get("fma")
 
     return Config(
         library_path=_resolve(library, base) if library else None,
@@ -81,6 +83,7 @@ def load_config(path: Path | str | None = None) -> Config:
         labels_dir=_resolve(paths.get("labels_dir", "labels"), base),
         llm_model=llm.get("model", "qwen2.5:7b"),
         llm_host=llm.get("host", "http://localhost:11434"),
+        fma_path=_resolve(fma, base) if fma else None,
     )
 
 

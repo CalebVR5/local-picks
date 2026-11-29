@@ -1,0 +1,19 @@
+component,run,field,tracks,precision,recall,accuracy,hit_at_3,coverage
+zero_shot,CLAP top-3,moods,5,0.4000,,,0.8000,
+zero_shot,most common 3,moods,5,0.5333,,,1.0000,
+zero_shot,CLAP top-3,style,5,0.1333,,,0.4000,
+zero_shot,most common 3,style,5,0.1333,,,0.4000,
+zero_shot,CLAP top-3,instrumentation,5,0.2667,,,0.6000,
+zero_shot,most common 3,instrumentation,5,0.4000,,,1.0000,
+enrichment,qwen2.5:7b evidence,moods,5,0.3636,0.2857,,,1.0000
+enrichment,qwen2.5:7b evidence,instrumentation,5,0.2143,0.2143,,,1.0000
+enrichment,qwen2.5:7b evidence,energy,5,,,1.0000,,1.0000
+enrichment,qwen2.5:7b evidence,style,5,,,0.2000,,1.0000
+enrichment,qwen2.5:7b title only,moods,5,0.4286,0.4286,,,1.0000
+enrichment,qwen2.5:7b title only,instrumentation,5,0.5294,0.6429,,,1.0000
+enrichment,qwen2.5:7b title only,energy,5,,,0.6000,,1.0000
+enrichment,qwen2.5:7b title only,style,5,,,0.4000,,1.0000
+enrichment,qwen2.5:3b evidence,moods,5,0.4286,0.2143,,,0.6000
+enrichment,qwen2.5:3b evidence,instrumentation,5,0.2222,0.1429,,,0.6000
+enrichment,qwen2.5:3b evidence,energy,5,,,0.4000,,0.6000
+enrichment,qwen2.5:3b evidence,style,5,,,0.0000,,0.6000

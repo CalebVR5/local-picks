@@ -7,6 +7,7 @@ import pytest
 from localpicks import scanner
 from localpicks.db import connect, init_db
 from localpicks.scanner import (
+    REASON_REVIEWED,
     REASON_TOO_SHORT,
     REASON_UNREADABLE,
     ScanError,
@@ -261,3 +262,15 @@ def test_removal_log_round_trips(conn, library, tmp_path):
 )  # fmt: skip
 def test_source_label(path, title, album, expected):
     assert source_label(path, title, album) == expected
+
+
+def test_files_removed_in_review_stay_out(conn, library):
+    make_track(library / "a.flac")
+    make_track(library / "b.flac")
+    scan_library(conn, library)
+
+    report = scan_library(conn, library, excluded=frozenset({"b.flac"}))
+
+    assert [r["file_path"] for r in tracks(conn)] == ["a.flac"]
+    assert report.deleted == 1
+    assert [(r.file_path, r.reason) for r in report.removals] == [("b.flac", REASON_REVIEWED)]

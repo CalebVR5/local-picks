@@ -1,0 +1,17 @@
+Skipping 464 tracks qwen2.5:7b already answered.
+Enriching 1013 tracks with qwen2.5:3b (evidence-v1); cached answers are reused.
+  track 795: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 939: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 649: invalid after 2 attempts: reply: Value error, moods: repeated label
+  25/1013 tracks, 5 min elapsed
+  track 1441: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 1248: invalid after 2 attempts: reply: Value error, moods: repeated label; instrumentation: repeated label
+  track 487: invalid after 2 attempts: reply: Value error, moods: repeated label; instrumentation: repeated label
+  track 598: invalid after 2 attempts: reply: Value error, moods: 'unknown' must stand alone; moods: repeated label
+  track 1179: invalid after 2 attempts: reply: Value error, instrumentation: repeated label
+  track 56: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 1233: invalid after 2 attempts: reply: Value error, moods: 'unknown' must stand alone
+  track 727: invalid after 2 attempts: reply: Value error, moods: repeated label
+  50/1013 tracks, 12 min elapsed
+  track 352: invalid after 2 attempts: reply: Value error, moods: repeated label
+  track 464: invalid after 2 attempts: reply: Value error, moods: repeated label

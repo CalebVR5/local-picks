@@ -1,0 +1,7 @@
+representation,label,queries,nn_accuracy,chance
+CLAP,soundtrack,1477,0.9628,0.6134
+CLAP,source within soundtrack,1326,0.2564,0.0427
+MERT,soundtrack,1477,0.8775,0.6134
+MERT,source within soundtrack,1326,0.2459,0.0427
+MFCC,soundtrack,1477,0.8145,0.6134
+MFCC,source within soundtrack,1326,0.1765,0.0427

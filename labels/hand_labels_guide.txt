@@ -1,0 +1,13 @@
+How to fill in hand_labels.csv
+
+Listen to each track, then fill in the four label columns using only the
+words below. Separate several labels with a semicolon, e.g. calm;mysterious.
+Write unknown when you cannot tell. Leave a whole row blank to skip it for now.
+
+moods (1 to 3): calm, happy, playful, triumphant, heroic, epic, tense, dark, sad, nostalgic, mysterious, aggressive, energetic, relaxing, dreamy, romantic, silly, urgent, majestic, cool
+energy (exactly 1): low, medium, high
+style (exactly 1): chiptune, orchestral, orchestral battle, boss music, rock, metal, jazz, funk, electronic, techno, pop, latin, ambient, folk, celtic, hip hop, march, waltz, choral, vocal song, lounge, surf rock
+instrumentation (1 to 4): piano, strings, brass, electric guitar, acoustic guitar, synthesizer, drum kit, orchestral percussion, flute, saxophone, organ, harp, bass guitar, accordion, steel drums, choir, bells, whistle
+
+notes is free text and is not scored.
+Check your work any time with: uv run localpicks label-check

@@ -1,0 +1,4 @@
+representation,train_clips,test_clips,logistic_accuracy,knn10_accuracy,chance
+CLAP,6391,800,0.5988,0.6062,0.125
+MERT,6391,800,0.5387,0.4338,0.125
+MFCC,6391,800,0.3362,0.3387,0.125

@@ -1,0 +1,262 @@
+{
+  "model": "qwen2.5:7b",
+  "options": {
+    "temperature": 0,
+    "seed": 565,
+    "num_ctx": 4096
+  },
+  "keep_alive": "30m",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You label tracks in a video game music library for a recommender.\nYou get only the track's title. Use what you know about the piece to describe how it sounds.\n\nRules:\n- Every field that relies on the title cites it: evidence_ids [\"e1\"].\n- If you cannot tell, the value is \"unknown\" (for lists, [\"unknown\"]) and evidence_ids is empty.\n- Moods, style and instrumentation must be labels from the allowed lists.\n- Energy is low, medium or high.\n- The description is one or two plain sentences about how the track sounds.\n- Confidence runs from 0 to 1: how sure you are of the value."
+    },
+    {
+      "role": "user",
+      "content": "Title:\n[e1] title: Los Angeles Laps (Mario Kart Tour)\n\nAllowed moods (up to 3): calm, happy, playful, triumphant, heroic, epic, tense, dark, sad, nostalgic, mysterious, aggressive, energetic, relaxing, dreamy, romantic, silly, urgent, majestic, cool\nAllowed styles (one): chiptune, orchestral, orchestral battle, boss music, rock, metal, jazz, funk, electronic, techno, pop, latin, ambient, folk, celtic, hip hop, march, waltz, choral, vocal song, lounge, surf rock\nAllowed instruments (up to 4): piano, strings, brass, electric guitar, acoustic guitar, synthesizer, drum kit, orchestral percussion, flute, saxophone, organ, harp, bass guitar, accordion, steel drums, choir, bells, whistle\nReply with JSON only."
+    }
+  ],
+  "format": {
+    "type": "object",
+    "properties": {
+      "moods": {
+        "type": "object",
+        "properties": {
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "e1"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "value": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 3,
+            "items": {
+              "type": "string",
+              "enum": [
+                "calm",
+                "happy",
+                "playful",
+                "triumphant",
+                "heroic",
+                "epic",
+                "tense",
+                "dark",
+                "sad",
+                "nostalgic",
+                "mysterious",
+                "aggressive",
+                "energetic",
+                "relaxing",
+                "dreamy",
+                "romantic",
+                "silly",
+                "urgent",
+                "majestic",
+                "cool",
+                "unknown"
+              ]
+            }
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "evidence_ids",
+          "value",
+          "confidence"
+        ],
+        "additionalProperties": false
+      },
+      "energy": {
+        "type": "object",
+        "properties": {
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "e1"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "value": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "unknown"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "evidence_ids",
+          "value",
+          "confidence"
+        ],
+        "additionalProperties": false
+      },
+      "style": {
+        "type": "object",
+        "properties": {
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "e1"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "value": {
+            "type": "string",
+            "enum": [
+              "chiptune",
+              "orchestral",
+              "orchestral battle",
+              "boss music",
+              "rock",
+              "metal",
+              "jazz",
+              "funk",
+              "electronic",
+              "techno",
+              "pop",
+              "latin",
+              "ambient",
+              "folk",
+              "celtic",
+              "hip hop",
+              "march",
+              "waltz",
+              "choral",
+              "vocal song",
+              "lounge",
+              "surf rock",
+              "unknown"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "evidence_ids",
+          "value",
+          "confidence"
+        ],
+        "additionalProperties": false
+      },
+      "instrumentation": {
+        "type": "object",
+        "properties": {
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "e1"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "value": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "items": {
+              "type": "string",
+              "enum": [
+                "piano",
+                "strings",
+                "brass",
+                "electric guitar",
+                "acoustic guitar",
+                "synthesizer",
+                "drum kit",
+                "orchestral percussion",
+                "flute",
+                "saxophone",
+                "organ",
+                "harp",
+                "bass guitar",
+                "accordion",
+                "steel drums",
+                "choir",
+                "bells",
+                "whistle",
+                "unknown"
+              ]
+            }
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "evidence_ids",
+          "value",
+          "confidence"
+        ],
+        "additionalProperties": false
+      },
+      "description": {
+        "type": "object",
+        "properties": {
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "e1"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "value": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "evidence_ids",
+          "value",
+          "confidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "moods",
+      "energy",
+      "style",
+      "instrumentation",
+      "description"
+    ],
+    "additionalProperties": false
+  }
+}

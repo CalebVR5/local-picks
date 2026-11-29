@@ -1,0 +1,881 @@
+track_id,title,prompt_version,attempt,error,raw
+1012,Now or Never! (Splatfest Version) - Splatoon,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""playful""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"", ""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a calm and playful feel, with electronic elements and a focus on synthesizers and drum beats."",""confidence"": 0.8}
+}"
+1012,Now or Never! (Splatfest Version) - Splatoon,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""playful""], ""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"", ""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a calm and playful feel, with electronic elements and a focus on synthesizers and drum beats."", ""confidence"": 0.8}
+}"
+105,Dry Bones Burnout (Final Lap),evidence-v1,1,"reply: Value error, moods: repeated label","{
+  ""moods"": {
+    ""evidence_ids"": [ ""e10"", ""e11"", ""e22"", ""e24"" ],
+    ""value"": [""playful"", ""majestic"", ""playful""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ""e5"", ""e6"", ""e7"", ""e8"" ],
+    ""value"": ""high"",
+    ""confidence"": 0.9
+  },
+  ""style"": {
+    ""evidence_ids"": [ ""e12"", ""e13"", ""e14"", ""e21"", ""e25"", ""e26"" ],
+    ""value"": ""funk"",
+    ""confidence"": 0.7
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ""e15"", ""e16"", ""e17"", ""e19"", ""e20"" ],
+    ""value"": [""saxophone"", ""accordion"", ""drum kit""],
+    ""confidence"": 0.9
+  },
+  ""description"": {
+    ""evidence_ids"": [ ""e10"", ""e11"", ""e12"", ""e13"", ""e14"", ""e15"", ""e16"", ""e17"", ""e21"", ""e22"", ""e25"", ""e26"" ],
+    ""value"": ""This track features a playful and majestic mood with a strong funk influence, highlighted by saxophone and accordion sounds, and includes elements of drum kit and other percussion instruments."",
+    ""confidence"": 0.8
+  }
+}"
+105,Dry Bones Burnout (Final Lap),evidence-v1,2,"reply: Value error, moods: repeated label","{
+  ""moods"": {
+    ""evidence_ids"": [ ""e10"", ""e11"", ""e22"", ""e24"" ],
+    ""value"": [""playful"", ""majestic"", ""playful""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ""e5"", ""e6"", ""e7"", ""e8"" ],
+    ""value"": ""high"",
+    ""confidence"": 0.9
+  },
+  ""style"": {
+    ""evidence_ids"": [ ""e12"", ""e13"", ""e14"", ""e21"", ""e25"", ""e26"" ],
+    ""value"": ""funk"",
+    ""confidence"": 0.7
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ""e15"", ""e16"", ""e17"", ""e19"", ""e20"" ],
+    ""value"": [""saxophone"", ""accordion"", ""drum kit""],
+    ""confidence"": 0.9
+  },
+  ""description"": {
+    ""evidence_ids"": [ ""e10"", ""e11"", ""e12"", ""e13"", ""e14"", ""e15"", ""e16"", ""e17"", ""e21"", ""e22"", ""e25"", ""e26"" ],
+    ""value"": ""This track features a playful and majestic mood with a strong funk influence, highlighted by saxophone and accordion sounds, and includes elements of drum kit and other percussion instruments."",
+    ""confidence"": 0.8
+  }
+}"
+1074,Snake Man Stage,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""organ"", ""accordion""],""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track is fast-paced and bright, with a tense and dark mood, featuring electronic elements and a percussive texture."",""confidence"": 1}
+}"
+1074,Snake Man Stage,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""organ"", ""accordion""],""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track is fast-paced and bright, with a tense and dark mood, featuring electronic elements and a percussive texture."",""confidence"": 1}
+}"
+1124,Dhalsim Stage Type A,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""low"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""march"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""bells""], ""confidence"": 0.8},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a tense and dark atmosphere, with a march-like structure and prominent synthesizer and bell sounds."",""confidence"": 0.9}
+}"
+1124,Dhalsim Stage Type A,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark""], ""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""low"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""march"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""bells""], ""confidence"": 0.8},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a tense and dark atmosphere, with a march-like structure and prominent synthesizer and bell sounds."", ""confidence"": 0.9}
+}"
+1144,Ryu Stage Type B (Pinch),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""march"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a tense and dark atmosphere, with a high energy level and a busy, percussive synthesizer-driven march."",""confidence"": 0.8}
+}"
+1144,Ryu Stage Type B (Pinch),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""march"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a tense and dark atmosphere, with a high energy level and a busy, percussive synthesizer-driven march."",""confidence"": 0.8}
+}"
+1150,Chun-Li Stage Type B (Pinch),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""march"",""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""bells""],""confidence"": 1},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a tense and dark mood, with a high energy level, characterized by synthesizer and bell sounds, fitting a march style."",""confidence"": 0.9}
+}"
+1150,Chun-Li Stage Type B (Pinch),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""march"",""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""bells""],""confidence"": 1},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a tense and dark mood, with high energy, characterized by synthesizer and bell sounds, fitting a march style."",""confidence"": 0.9}
+}"
+1152,Blanka Stage Type B (Pinch),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""march"",""confidence"": 0.95},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""accordion"", ""synthesizer""],""confidence"": 0.85},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a tense and dark atmosphere, with a fast tempo and a busy melody, featuring an accordion and synthesizer."",""confidence"": 0.8}
+}"
+1152,Blanka Stage Type B (Pinch),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""march"",""confidence"": 0.95},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""accordion"", ""synthesizer""],""confidence"": 0.85},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a tense and dark atmosphere, with a fast tempo and a busy melody, featuring an accordion and synthesizer."",""confidence"": 0.8}
+}"
+1157,Dhalsim Stage Type B,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""epic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""celtic"", ""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a calm and epic feel, with a Celtic style heavily featuring synthesizers."",""confidence"": 0.8}
+}"
+1157,Dhalsim Stage Type B,evidence-v1,2,"reply: Value error, style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""unknown""], ""confidence"": 0},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""unknown"", ""confidence"": 0},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""celtic"", ""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a celtic style and prominently features synthesizers."",""confidence"": 0.8}
+}"
+1160,Balrog Stage Type B (Pinch),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""heroic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""boss music"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""accordion"", ""synthesizer""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a tense and heroic mood with a fast tempo and busy note density, featuring an accordion and synthesizer."",""confidence"": 0.8}
+}"
+1160,Balrog Stage Type B (Pinch),evidence-v1,2,"reply: Value error, instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""unknown""],""confidence"": 0.5},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""unknown"",""confidence"": 0.5},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""unknown"",""confidence"": 0.5},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""accordion"", ""synthesizer""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track features an accordion and synthesizer with a fast tempo and busy note density."",""confidence"": 0.8}
+}"
+1173,Cammy Stage Type B (Pinch),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""tense""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"",""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has an electronic sound with a tense and epic feel, featuring synthesizers and a percussive rhythm."",""confidence"": 0.8}
+}"
+1173,Cammy Stage Type B (Pinch),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""epic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has an electronic sound with a tense and epic feel, featuring synthesizers and a percussive rhythm, and a faster tempo and quieter loudness compared to most tracks in the library."",""confidence"": 0.8}
+}"
+1196,"Let's Dance, Boys!",evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""energetic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""brass"", ""saxophone"", ""accordion""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track is tense and energetic, with a bright, melodic sound featuring brass, saxophone, and accordion."",""confidence"": 0.8}
+}"
+1196,"Let's Dance, Boys!",evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""energetic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""brass"", ""saxophone"", ""accordion""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track is tense and energetic, with a bright, melodic sound featuring brass, saxophone, and accordion."",""confidence"": 0.8}
+}"
+1217,Jet Black Incursion,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""tense""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""funk"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""saxophone"", ""flute"", ""orchestral percussion""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track is energetic and tense, featuring saxophone and flute melodies with a funk rhythm."",""confidence"": 0.8}
+}"
+1217,Jet Black Incursion,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""tense""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""funk"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""saxophone"", ""flute"", ""orchestral percussion""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track is energetic and tense, featuring saxophone and flute melodies with a funk rhythm."",""confidence"": 0.8}
+}"
+1355,Mad Monster Mansion,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""epic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.6},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a tense and epic feel with a high energy level, characterized by a techno style with prominent synthesizer and drum kit parts."",""confidence"": 0.8}
+}"
+1355,Mad Monster Mansion,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""epic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.6},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a high energy level and a techno style, with prominent synthesizer and drum kit parts, giving it a tense and epic feel."",""confidence"": 0.8}
+}"
+1358,Haremar Faith Capoeira School - Song of the Fight (Believers Will Be Saved) - FATAL FURY,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""tense"", ""epic"", ""aggressive""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""high"",
+    ""confidence"": 0.9
+  },
+  ""style"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""boss music"",
+    ""confidence"": 0.7
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""strings"", ""orchestral percussion""],
+    ""confidence"": 0.8
+  },
+  ""description"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""The track is tense and epic, with a strong orchestral percussion presence and strings, creating a powerful and aggressive atmosphere."",
+    ""confidence"": 0.8
+  }
+}"
+1358,Haremar Faith Capoeira School - Song of the Fight (Believers Will Be Saved) - FATAL FURY,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""tense"", ""epic"", ""aggressive""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""high"",
+    ""confidence"": 0.9
+  },
+  ""style"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""boss music"",
+    ""confidence"": 0.7
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""strings"", ""orchestral percussion""],
+    ""confidence"": 0.8
+  },
+  ""description"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""The track is tense and epic, with a strong orchestral percussion presence and strings, creating a powerful and aggressive atmosphere."",
+    ""confidence"": 0.8
+  }
+}"
+1378,Cutting Edge - KOF 2002 UM,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""energetic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track is tense and energetic, with a bright and percussive electronic techno sound."",""confidence"": 0.8}
+}"
+1378,Cutting Edge - KOF 2002 UM,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""energetic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track is tense and energetic, with a bright and percussive electronic techno sound."",""confidence"": 0.8}
+}"
+1383,Tame a Bad Boy - KOF XIII,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""tense"", ""aggressive"", ""cool""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""high"",
+    ""confidence"": 0.9
+  },
+  ""style"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""rock"",
+    ""confidence"": 0.95
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""electric guitar"", ""bass guitar"", ""drum kit"", ""steel drums""],
+    ""confidence"": 0.85
+  },
+  ""description"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""This track has a tense and aggressive tone with a cool vibe, featuring rock elements and prominent electric guitar, bass guitar, and steel drums, creating a high-energy atmosphere."",
+    ""confidence"": 0.9
+  }
+}"
+1383,Tame a Bad Boy - KOF XIII,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""tense"", ""aggressive"", ""cool""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""high"",
+    ""confidence"": 0.9
+  },
+  ""style"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""rock"",
+    ""confidence"": 0.95
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""electric guitar"", ""bass guitar"", ""drum kit"", ""steel drums""],
+    ""confidence"": 0.85
+  },
+  ""description"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""This track has a tense and aggressive tone with a cool vibe, featuring rock elements and prominent electric guitar, bass guitar, and steel drums, creating a high-energy atmosphere."",
+    ""confidence"": 0.9
+  }
+}"
+1402,Kuri Kinton Flavor - KOF XIV,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""aggressive""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""boss music"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.6},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a tense and aggressive atmosphere with a high energy level, featuring elements of boss music and heavy use of synthesizers and drums."",""confidence"": 0.8}
+}"
+1402,Kuri Kinton Flavor - KOF XIV,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""aggressive""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""boss music"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.6},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a tense and aggressive atmosphere with a high energy level, featuring elements of boss music and heavy use of synthesizers and drums."",""confidence"": 0.8}
+}"
+1405,A New Poem That the South Thailand Wants to Tell - FATAL FURY 2,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""aggressive""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""pop"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.6},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""Fast and loud with a dark tone, the track has a busy rhythm and a percussive feel, fitting into a techno and tense pop style."",""confidence"": 0.8}
+}"
+1405,A New Poem That the South Thailand Wants to Tell - FATAL FURY 2,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""aggressive""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""pop"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.6},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track is fast and loud with a dark tone, the busy rhythm and percussive feel suggest a techno and pop style."",""confidence"": 0.8}
+}"
+1449,Only One Fight,evidence-v1,1,"reply: Value error, instrumentation: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [""e12""],
+    ""value"": [""aggressive"", ""tense""],
+    ""confidence"": 0.9
+  },
+  ""energy"": {
+    ""evidence_ids"": [""e7"", ""e8"", ""e10"", ""e12""],
+    ""value"": ""high"",
+    ""confidence"": 0.8
+  },
+  ""style"": {
+    ""evidence_ids"": [""e12"", ""e13"", ""e14"", ""e15"", ""e17"", ""e18""],
+    ""value"": ""techno"",
+    ""confidence"": 0.9
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [],
+    ""value"": [""synthesizer"", ""drum kit""],
+    ""confidence"": 0.5
+  },
+  ""description"": {
+    ""evidence_ids"": [""e12"", ""e13"", ""e14"", ""e15"", ""e16"", ""e17"", ""e18"", ""e19""],
+    ""value"": ""The track has an aggressive and tense mood, with an electronic and techno style, bright and busy with a high energy level."",
+    ""confidence"": 0.8
+  }
+}"
+1449,Only One Fight,evidence-v1,2,"reply: Value error, instrumentation: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [""e12""],
+    ""value"": [""aggressive"", ""tense""],
+    ""confidence"": 0.9
+  },
+  ""energy"": {
+    ""evidence_ids"": [""e7"", ""e8"", ""e10"", ""e12""],
+    ""value"": ""high"",
+    ""confidence"": 0.8
+  },
+  ""style"": {
+    ""evidence_ids"": [""e12"", ""e13"", ""e14"", ""e15""],
+    ""value"": ""techno"",
+    ""confidence"": 0.9
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [],
+    ""value"": [""synthesizer"", ""drum kit""],
+    ""confidence"": 0.5
+  },
+  ""description"": {
+    ""evidence_ids"": [""e12"", ""e13"", ""e14"", ""e15"", ""e16"", ""e17"", ""e18"", ""e19""],
+    ""value"": ""The track has an aggressive and tense mood, with an electronic and techno style, bright and busy with a high energy level."",
+    ""confidence"": 0.8
+  }
+}"
+1452,Arisa,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""orchestral percussion"", ""saxophone""],""confidence"": 0.8},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""A tense and dark electronic track with a prominent saxophone, featuring sparse and melodic elements."",""confidence"": 0.9}
+}"
+1452,Arisa,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark"", ""epic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""orchestral percussion"", ""saxophone""],""confidence"": 0.8},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""A tense and dark techno track with a prominent saxophone, featuring sparse and melodic elements."",""confidence"": 0.9}
+}"
+191,Baby Park (Mario Kart Double Dash!!),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""silly"", ""dark""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""medium"",
+    ""confidence"": 0.7
+  },
+  ""style"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""techno"",
+    ""confidence"": 0.9
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""synthesizer"", ""organ""],
+    ""confidence"": 0.8
+  },
+  ""description"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""The track has a silly and dark mood, with a techno style and features synthesizer and organ sounds, creating a busy and percussive atmosphere."",
+    ""confidence"": 0.9
+  }
+}"
+191,Baby Park (Mario Kart Double Dash!!),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""silly"", ""dark""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""medium"",
+    ""confidence"": 0.7
+  },
+  ""style"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""techno"",
+    ""confidence"": 0.9
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""synthesizer"", ""organ""],
+    ""confidence"": 0.8
+  },
+  ""description"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""The track has a silly and dark mood, with a techno style and features synthesizer and organ sounds, creating a busy and percussive atmosphere."",
+    ""confidence"": 0.9
+  }
+}"
+35,Airship Fortress (Intro),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""cool""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""surf rock"",""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""electric guitar"", ""synthesizer"", ""drum kit""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has an energetic and cool vibe, with surf rock influences and a busy, melodic feel."",""confidence"": 0.9}
+}"
+35,Airship Fortress (Intro),evidence-v1,2,"reply: Value error, style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""unknown""],""confidence"": 0.5},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""unknown"",""confidence"": 0.5},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""surf rock"",""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""electric guitar"", ""synthesizer"", ""drum kit""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track is characterized by surf rock influences and a busy, melodic feel with a high tempo and quieter volume."",""confidence"": 0.9}
+}"
+386,Rainbow Road (Lap 1) (Melody Only),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""happy"", ""playful"", ""romantic""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""medium"",
+    ""confidence"": 0.7
+  },
+  ""style"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""chiptune"",
+    ""confidence"": 0.9
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""synthesizer"", ""flute"", ""whistle""],
+    ""confidence"": 0.8
+  },
+  ""description"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""The track has a playful and happy tone with elements of romance, featuring a synthesizer, flute, and whistle, creating a melodic and upbeat atmosphere."",
+    ""confidence"": 0.9
+  }
+}"
+386,Rainbow Road (Lap 1) (Melody Only),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""happy"", ""playful"", ""romantic""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""medium"",
+    ""confidence"": 0.7
+  },
+  ""style"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""chiptune"",
+    ""confidence"": 0.9
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""synthesizer"", ""flute"", ""whistle""],
+    ""confidence"": 0.8
+  },
+  ""description"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""The track has a playful and happy tone with elements of romance, featuring a synthesizer, flute, and whistle, creating a melodic and upbeat atmosphere."",
+    ""confidence"": 0.9
+  }
+}"
+40,DK Pass (Intro),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""epic"", ""mysterious""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"",""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""celtic"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""bells"", ""whistle"", ""flute""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a calm and mysterious vibe with a medium energy level, featuring celtic elements and prominent use of bells, whistles, and flutes."",""confidence"": 0.8}
+}"
+40,DK Pass (Intro),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""epic"", ""mysterious""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"",""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""celtic"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""bells"", ""whistle"", ""flute""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a calm and mysterious vibe with a medium energy level, featuring celtic elements and prominent use of bells, whistles, and flutes."",""confidence"": 0.8}
+}"
+485,Title Theme - Mario vs. Donkey Kong: Tipping Stars,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""playful""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""low"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""orchestral"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""bells"", ""bass guitar"", ""organ"", ""saxophone""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track features a calm and playful melody with elements of orchestral music, highlighted by the use of bells, bass guitar, organ, and saxophone."",""confidence"": 0.8}
+}"
+485,Title Theme - Mario vs. Donkey Kong: Tipping Stars,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""playful""], ""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""low"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""orchestral"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""bells"", ""bass guitar"", ""organ"", ""saxophone""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track features a calm and playful melody with elements of orchestral music, highlighted by the use of bells, bass guitar, organ, and saxophone."", ""confidence"": 0.8}
+}"
+486,Ground Theme (Band Performance) - Super Mario Bros. (Guitar),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""playful"", ""silly""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""orchestral"", ""confidence"": 0.6},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""electric guitar"", ""whistle""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a playful and silly mood, with a medium energy level, featuring an electric guitar and a whistle."",""confidence"": 0.8}
+}"
+486,Ground Theme (Band Performance) - Super Mario Bros. (Guitar),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""playful"", ""silly""], ""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""orchestral"", ""confidence"": 0.6},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""electric guitar"", ""whistle""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a playful and silly mood, with a medium energy level, featuring an electric guitar and a whistle."", ""confidence"": 0.8}
+}"
+538,Ground Theme - Super Mario Bros. (Melee) (Brawl Mix),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""playful"", ""happy""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""jazz"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""organ"", ""piano"", ""drum kit"", ""steel drums""],""confidence"": 0.8},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a playful and happy mood, with a high energy level. It features jazz elements and includes organ, piano, drum kit, and steel drums."",""confidence"": 0.9}
+}"
+538,Ground Theme - Super Mario Bros. (Melee) (Brawl Mix),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""playful"", ""happy""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""jazz"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""organ"", ""piano"", ""drum kit"", ""steel drums""],""confidence"": 0.8},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a playful and happy mood, with a high energy level. It features jazz elements and includes organ, piano, drum kit, and steel drums."",""confidence"": 0.9}
+}"
+578,Waluigi Pinball - Mario Kart DS,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""energetic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a tense and energetic feel, with a bright, melodic electronic sound, reminiscent of techno music."",""confidence"": 0.8}
+}"
+578,Waluigi Pinball - Mario Kart DS,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""energetic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a tense and energetic feel, with a bright, melodic electronic sound, reminiscent of techno music."",""confidence"": 0.8}
+}"
+579,Mushroom Gorge - Mario Kart Wii,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""energetic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""Fast and loud with a dark tone, this track features synthesizers and drums, giving it a tense and energetic feel."",""confidence"": 0.8}
+}"
+579,Mushroom Gorge - Mario Kart Wii,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""energetic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""techno"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""drum kit""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track is fast-paced and loud, with a dark tone, featuring synthesizers and drums, giving it a tense and energetic feel."",""confidence"": 0.8}
+}"
+600,King K. Rool / Ship Deck 2,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""metal"", ""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""acoustic guitar"", ""saxophone""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a dark and tense atmosphere with metallic and electronic elements, featuring acoustic guitar and saxophone melodies."",""confidence"": 0.8}
+}"
+600,King K. Rool / Ship Deck 2,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""tense"", ""dark""], ""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""metal"", ""confidence"": 1},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""acoustic guitar"", ""saxophone""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a dark and tense atmosphere with metallic and electronic elements, featuring acoustic guitar and saxophone melodies."", ""confidence"": 0.8}
+}"
+614,The Map Page / Bonus Level,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [], ""value"": [""calm"", ""relaxing""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ""e7"", ""e8"", ""e10"", ""e11""], ""value"": ""low"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ""e13"", ""e14""], ""value"": ""techno"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ""e12""], ""value"": [""bells""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [], ""value"": ""The track features sparse, dark-sounding bells and has a calm, low-energy feel, reminiscent of techno music."",""confidence"": 0.8}
+}"
+614,The Map Page / Bonus Level,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [], ""value"": [""calm"", ""relaxing""], ""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ""e7"", ""e8"", ""e10"", ""e11""], ""value"": ""low"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ""e13"", ""e14""], ""value"": ""techno"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ""e12""], ""value"": [""bells""], ""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ""e7"", ""e8"", ""e10"", ""e11""], ""value"": ""The track features sparse, dark-sounding bells and has a calm, low-energy feel, reminiscent of techno music."",""confidence"": 0.8}
+}"
+619,Overworld Theme - The Legend of Zelda: A Link to the Past,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""triumphant"", ""happy"", ""playful""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""high"",
+    ""confidence"": 0.9
+  },
+  ""style"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""orchestral battle"",
+    ""confidence"": 0.7
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""synthesizer"", ""organ"", ""brass""],
+    ""confidence"": 0.9
+  },
+  ""description"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""The track is energetic and triumphant, with a mix of synthesizer, organ, and brass sounds, giving it an orchestral battle feel."",
+    ""confidence"": 0.8
+  }
+}"
+619,Overworld Theme - The Legend of Zelda: A Link to the Past,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""triumphant"", ""happy"", ""playful""],
+    ""confidence"": 0.8
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""high"",
+    ""confidence"": 0.9
+  },
+  ""style"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""orchestral battle"",
+    ""confidence"": 0.7
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ],
+    ""value"": [""synthesizer"", ""organ"", ""brass""],
+    ""confidence"": 0.9
+  },
+  ""description"": {
+    ""evidence_ids"": [ ],
+    ""value"": ""The track is energetic and triumphant, with a mix of synthesizer, organ, and brass sounds, giving it an orchestral battle feel."",
+    ""confidence"": 0.8
+  }
+}"
+639,Overworld Theme - The Legend of Zelda (64),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""majestic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""orchestral"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""saxophone"", ""accordion""],""confidence"": 0.8},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""An epic and majestic track with a synthesizer and saxophone, featuring a dark and sparse melody."",""confidence"": 0.9}
+}"
+639,Overworld Theme - The Legend of Zelda (64),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""majestic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""orchestral"",""confidence"": 0.7},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""saxophone"", ""accordion""],""confidence"": 0.8},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track features a synthesizer and saxophone, with a dark and sparse melody, giving it an epic and majestic feel."",""confidence"": 0.9}
+}"
+782,N's Castle,evidence-v1,1,"reply: Value error, instrumentation: repeated label","{
+  ""moods"": {
+    ""evidence_ids"": [ ""e12"", ""e13"", ""e14"" ],
+    ""value"": [ ""epic"", ""romantic"", ""calm"" ],
+    ""confidence"": 1
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ""e7"", ""e8"", ""e10"", ""e22"", ""e23"" ],
+    ""value"": ""high"",
+    ""confidence"": 0.9
+  },
+  ""style"": {
+    ""evidence_ids"": [ ""e15"", ""e16"", ""e25"", ""e27"" ],
+    ""value"": ""orchestral battle"",
+    ""confidence"": 0.8
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ""e18"", ""e19"", ""e24"", ""e26"" ],
+    ""value"": [ ""strings"", ""orchestral percussion"", ""strings"", ""organ"" ],
+    ""confidence"": 0.8
+  },
+  ""description"": {
+    ""evidence_ids"": [ ""e12"", ""e13"", ""e14"", ""e15"", ""e16"", ""e17"", ""e18"", ""e19"", ""e20"", ""e21"", ""e22"", ""e23"", ""e24"", ""e25"", ""e26"" ],
+    ""value"": ""This track features epic and romantic orchestral battle music with strings and organ, creating a tense and majestic atmosphere."",
+    ""confidence"": 0.9
+  }
+}"
+782,N's Castle,evidence-v1,2,"reply: Value error, instrumentation: repeated label","{
+  ""moods"": {
+    ""evidence_ids"": [ ""e12"", ""e13"", ""e14"" ],
+    ""value"": [ ""epic"", ""romantic"", ""calm"" ],
+    ""confidence"": 1
+  },
+  ""energy"": {
+    ""evidence_ids"": [ ""e7"", ""e8"", ""e10"", ""e22"", ""e23"" ],
+    ""value"": ""high"",
+    ""confidence"": 0.9
+  },
+  ""style"": {
+    ""evidence_ids"": [ ""e15"", ""e16"", ""e25"", ""e27"" ],
+    ""value"": ""orchestral battle"",
+    ""confidence"": 0.8
+  },
+  ""instrumentation"": {
+    ""evidence_ids"": [ ""e18"", ""e19"", ""e20"", ""e24"", ""e26"" ],
+    ""value"": [ ""strings"", ""orchestral percussion"", ""choir"", ""strings"" ],
+    ""confidence"": 0.8
+  },
+  ""description"": {
+    ""evidence_ids"": [ ""e12"", ""e13"", ""e14"", ""e15"", ""e16"", ""e17"", ""e18"", ""e19"", ""e20"", ""e21"", ""e22"", ""e23"", ""e24"", ""e25"", ""e26"" ],
+    ""value"": ""This track features epic and romantic orchestral battle music with strings, orchestral percussion, and choir, creating a tense and majestic atmosphere."",
+    ""confidence"": 0.9
+  }
+}"
+840,Pollyanna (I Believe in You) (Short),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""relaxing""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"",""confidence"": 0.6},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""orchestral"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""bells"", ""whistle"", ""piano""],""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track features a calm and relaxing atmosphere with bells and a whistle, complemented by sparse piano elements."",""confidence"": 0.8}
+}"
+840,Pollyanna (I Believe in You) (Short),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""relaxing""], ""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"", ""confidence"": 0.6},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""orchestral"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""bells"", ""whistle"", ""piano""], ""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track features a calm and relaxing atmosphere with bells and a whistle, complemented by sparse piano elements."", ""confidence"": 0.8}
+}"
+88,Cheep Cheep Falls (Intro),evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""triumphant""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""celtic"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""flute"", ""saxophone""],""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""A lively and triumphant track with a Celtic flavor, featuring flute and saxophone, and a busy, energetic melody."",""confidence"": 0.8}
+}"
+88,Cheep Cheep Falls (Intro),evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""epic"", ""triumphant""], ""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"", ""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""celtic"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""flute"", ""saxophone""], ""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a lively and triumphant feel with a Celtic style, featuring flute and saxophone, and a busy, energetic melody."", ""confidence"": 0.8}
+}"
+902,Flat Zone,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""tense"", ""dark""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""ambient"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""whistle""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track is tense and dark, with a high energy level. It features synthesizer and whistle sounds, creating an ambient atmosphere."",""confidence"": 0.8}
+}"
+902,Flat Zone,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""tense"", ""dark"", ""aggressive""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""high"",""confidence"": 0.9},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""ambient"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""whistle""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track is tense and dark with aggressive undertones, featuring high energy levels. It includes synthesizer and whistle sounds, creating an ambient atmosphere."",""confidence"": 0.8}
+}"
+954,K.K. Western,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""relaxing""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"",""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"",""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer""],""confidence"": 1},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a calm, melodic feel with a prominent synthesizer, sounding both electronic and relaxing."",""confidence"": 0.8}
+}"
+954,K.K. Western,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""relaxing""], ""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer""], ""confidence"": 1},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a calm, melodic feel with a prominent synthesizer, sounding both electronic and relaxing."", ""confidence"": 0.8}
+}"
+958,DJ K.K.,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""dark"", ""epic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"",""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""orchestral"",""confidence"": 0.6},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""whistle""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a dark and epic feel with a mix of synthesizer and whistle sounds, creating a sparse and percussive atmosphere."",""confidence"": 0.8}
+}"
+958,DJ K.K.,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""dark"", ""epic""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"",""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""orchestral"",""confidence"": 0.6},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""whistle""],""confidence"": 0.9},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""The track has a dark and epic feel with a mix of synthesizer and whistle sounds, creating a sparse and percussive atmosphere."",""confidence"": 0.8}
+}"
+962,2:00 a.m. - Animal Crossing: Wild World,evidence-v1,1,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""playful""],""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""saxophone""], ""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a calm and playful mood, with a medium energy level. It features electronic and synthesizer sounds, and is reminiscent of a lively, upbeat atmosphere."",""confidence"": 0.8}
+}"
+962,2:00 a.m. - Animal Crossing: Wild World,evidence-v1,2,"reply: Value error, moods: a known value must cite evidence; energy: a known value must cite evidence; style: a known value must cite evidence; instrumentation: a known value must cite evidence; description: a known value must cite evidence","{
+  ""moods"": {""evidence_ids"": [ ], ""value"": [""calm"", ""playful""], ""confidence"": 0.8},
+  ""energy"": {""evidence_ids"": [ ], ""value"": ""medium"", ""confidence"": 0.7},
+  ""style"": {""evidence_ids"": [ ], ""value"": ""electronic"", ""confidence"": 0.9},
+  ""instrumentation"": {""evidence_ids"": [ ], ""value"": [""synthesizer"", ""saxophone""], ""confidence"": 0.7},
+  ""description"": {""evidence_ids"": [ ], ""value"": ""This track has a calm and playful mood, with a medium energy level. It features electronic and synthesizer sounds, and is reminiscent of a lively, upbeat atmosphere."", ""confidence"": 0.8}
+}"

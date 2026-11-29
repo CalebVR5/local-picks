@@ -1,0 +1,119 @@
+W1121 20:35:31.554000 5963 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Embedding 8000 FMA-small clips (cached, resumable)...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/555 [00:00<?, ?it/s]Loading weights: 100%|██████████| 555/555 [00:00<00:00, 38994.89it/s]
+[transformers] You are using a model of type `mert_model` to instantiate a model of type `hubert`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+Loading weights:   0%|          | 0/211 [00:00<?, ?it/s]Loading weights: 100%|██████████| 211/211 [00:00<00:00, 48594.23it/s]
+  100/8000 clips, 42 s elapsed, ~3355 s left
+  200/8000 clips, 110 s elapsed, ~4290 s left
+  300/8000 clips, 177 s elapsed, ~4554 s left
+  400/8000 clips, 245 s elapsed, ~4656 s left
+  500/8000 clips, 313 s elapsed, ~4701 s left
+  600/8000 clips, 382 s elapsed, ~4708 s left
+  700/8000 clips, 450 s elapsed, ~4692 s left
+  800/8000 clips, 518 s elapsed, ~4664 s left
+  900/8000 clips, 587 s elapsed, ~4629 s left
+  1000/8000 clips, 655 s elapsed, ~4587 s left
+  1100/8000 clips, 724 s elapsed, ~4541 s left
+  1200/8000 clips, 793 s elapsed, ~4492 s left
+  1300/8000 clips, 862 s elapsed, ~4441 s left
+  1400/8000 clips, 931 s elapsed, ~4390 s left
+  1500/8000 clips, 1001 s elapsed, ~4336 s left
+  1600/8000 clips, 1070 s elapsed, ~4281 s left
+  1700/8000 clips, 1140 s elapsed, ~4224 s left
+  1800/8000 clips, 1210 s elapsed, ~4167 s left
+  1900/8000 clips, 1280 s elapsed, ~4108 s left
+  2000/8000 clips, 1350 s elapsed, ~4049 s left
+  2100/8000 clips, 1420 s elapsed, ~3990 s left
+  2200/8000 clips, 1490 s elapsed, ~3929 s left
+  2300/8000 clips, 1561 s elapsed, ~3868 s left
+  2400/8000 clips, 1631 s elapsed, ~3806 s left
+  2500/8000 clips, 1702 s elapsed, ~3744 s left
+  2600/8000 clips, 1772 s elapsed, ~3681 s left
+  2700/8000 clips, 1843 s elapsed, ~3618 s left
+  2800/8000 clips, 1914 s elapsed, ~3555 s left
+  2900/8000 clips, 1985 s elapsed, ~3491 s left
+  3000/8000 clips, 2056 s elapsed, ~3427 s left
+  3100/8000 clips, 2127 s elapsed, ~3362 s left
+  3200/8000 clips, 2198 s elapsed, ~3297 s left
+  3300/8000 clips, 2269 s elapsed, ~3231 s left
+  3400/8000 clips, 2340 s elapsed, ~3167 s left
+  3500/8000 clips, 2415 s elapsed, ~3105 s left
+  3600/8000 clips, 2487 s elapsed, ~3039 s left
+  3700/8000 clips, 2558 s elapsed, ~2973 s left
+  3800/8000 clips, 2630 s elapsed, ~2907 s left
+  3900/8000 clips, 2702 s elapsed, ~2840 s left
+  4000/8000 clips, 2773 s elapsed, ~2773 s left
+  4100/8000 clips, 2845 s elapsed, ~2706 s left
+  4200/8000 clips, 2917 s elapsed, ~2639 s left
+  4300/8000 clips, 2989 s elapsed, ~2572 s left
+  4400/8000 clips, 3060 s elapsed, ~2504 s left
+  4500/8000 clips, 3130 s elapsed, ~2434 s left
+  4600/8000 clips, 3202 s elapsed, ~2366 s left
+  4700/8000 clips, 3274 s elapsed, ~2299 s left
+  4800/8000 clips, 3346 s elapsed, ~2231 s left
+  4900/8000 clips, 3418 s elapsed, ~2163 s left
+  5000/8000 clips, 3490 s elapsed, ~2094 s left
+  5100/8000 clips, 3562 s elapsed, ~2025 s left
+  5200/8000 clips, 3635 s elapsed, ~1957 s left
+  5300/8000 clips, 3707 s elapsed, ~1888 s left
+  5400/8000 clips, 3780 s elapsed, ~1820 s left
+  5500/8000 clips, 3852 s elapsed, ~1751 s left
+  5600/8000 clips, 3925 s elapsed, ~1682 s left
+  5700/8000 clips, 3998 s elapsed, ~1613 s left
+  5800/8000 clips, 4074 s elapsed, ~1545 s left
+  5900/8000 clips, 4154 s elapsed, ~1479 s left
+  6000/8000 clips, 4233 s elapsed, ~1411 s left
+  6100/8000 clips, 4310 s elapsed, ~1342 s left
+  6200/8000 clips, 4388 s elapsed, ~1274 s left
+  6300/8000 clips, 4466 s elapsed, ~1205 s left
+  6400/8000 clips, 4540 s elapsed, ~1135 s left
+  6500/8000 clips, 4615 s elapsed, ~1065 s left
+  6600/8000 clips, 4690 s elapsed, ~995 s left
+  6700/8000 clips, 4765 s elapsed, ~925 s left
+  6800/8000 clips, 4839 s elapsed, ~854 s left
+  6900/8000 clips, 4914 s elapsed, ~783 s left
+  7000/8000 clips, 4987 s elapsed, ~712 s left
+  7100/8000 clips, 5062 s elapsed, ~642 s left
+  7200/8000 clips, 5136 s elapsed, ~571 s left
+  7300/8000 clips, 5210 s elapsed, ~500 s left
+  7400/8000 clips, 5284 s elapsed, ~428 s left
+  7500/8000 clips, 5358 s elapsed, ~357 s left
+  7600/8000 clips, 5432 s elapsed, ~286 s left
+  7700/8000 clips, 5506 s elapsed, ~215 s left
+  7800/8000 clips, 5580 s elapsed, ~143 s left
+  7900/8000 clips, 5654 s elapsed, ~72 s left
+  8000/8000 clips, 5728 s elapsed, ~0 s left
+  failed: 072059: all windows silent
+  failed: 098565: [aist#0:0/mp3 @ 0x7a85010180] [dec:mp3float @ 0x7a85014280] Error submitting packet to decoder: Invalid data found when processing input
+[aist#0:0/mp3 @ 0x7a85010180] [dec:mp3float @ 0x7a85014280] Decode error rate 1 exceeds maximum 0.666667
+[aist#0:0/mp3 @ 0x7a85010180] [dec:mp3float @ 0x7a85014280] Task finished with error code: -1145393733 (Error number -1145393733 occurred)
+[aist#0:0/mp3 @ 0x7a85010180] [dec:mp3float @ 0x7a85014280] Terminating thread with return code -1145393733 (Error number -1145393733 occurred)
+  failed: 098567: [aist#0:0/mp3 @ 0x777ac0c180] [dec:mp3float @ 0x777ac14280] Error submitting packet to decoder: Invalid data found when processing input
+[aist#0:0/mp3 @ 0x777ac0c180] [dec:mp3float @ 0x777ac14280] Decode error rate 1 exceeds maximum 0.666667
+[aist#0:0/mp3 @ 0x777ac0c180] [dec:mp3float @ 0x777ac14280] Task finished with error code: -1145393733 (Error number -1145393733 occurred)
+[aist#0:0/mp3 @ 0x777ac0c180] [dec:mp3float @ 0x777ac14280] Terminating thread with return code -1145393733 (Error number -1145393733 occurred)
+  failed: 098569: [aist#0:0/mp3 @ 0x78eb010180] [dec:mp3float @ 0x78eb014280] Error submitting packet to decoder: Invalid data found when processing input
+[aist#0:0/mp3 @ 0x78eb010180] [dec:mp3float @ 0x78eb014280] Decode error rate 1 exceeds maximum 0.666667
+[aist#0:0/mp3 @ 0x78eb010180] [dec:mp3float @ 0x78eb014280] Task finished with error code: -1145393733 (Error number -1145393733 occurred)
+[aist#0:0/mp3 @ 0x78eb010180] [dec:mp3float @ 0x78eb014280] Terminating thread with return code -1145393733 (Error number -1145393733 occurred)
+  failed: 099134: [mp3 @ 0x7638c18000] Failed to find two consecutive MPEG audio frames.
+[in#0 @ 0x7638c14000] Error opening input: Invalid data found when processing input
+Error opening input file /Volumes/T7/fma/fma_small/099/099134.mp3.
+Error opening input files: Invalid data found when processing input
+  failed: 107535: all windows silent
+  failed: 108925: [mp3 @ 0x7963018000] Failed to find two consecutive MPEG audio frames.
+[in#0 @ 0x7963014000] Error opening input: Invalid data found when processing input
+Error opening input file /Volumes/T7/fma/fma_small/108/108925.mp3.
+Error opening input files: Invalid data found when processing input
+  failed: 110736: all windows silent
+  failed: 133297: [mp3 @ 0x7bb9018000] Failed to find two consecutive MPEG audio frames.
+[in#0 @ 0x7bb9014000] Error opening input: Invalid data found when processing input
+Error opening input file /Volumes/T7/fma/fma_small/133/133297.mp3.
+Error opening input files: Invalid data found when processing input
+9 clips could not be decoded; 7991 used.
+Genre accuracy on the FMA-small test split (8 genres, chance 0.125), trained on 6391 clips, tested on 800:
+  CLAP  logistic 0.599   10-NN 0.606
+  MERT  logistic 0.539   10-NN 0.434
+  MFCC  logistic 0.336   10-NN 0.339
+Results in /Users/calebvanrandwyk/Desktop/CSC 565/Final Project/local-picks/exports/fma_genre_accuracy.csv

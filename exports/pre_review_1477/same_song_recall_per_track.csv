@@ -1,0 +1,1345 @@
+representation,track_id,title,title_group,mates,hits,recall_at_10
+CLAP,1,Title Theme,title theme | mario kart world,2,2,1.0000
+CLAP,2,Title Theme (Loop),title theme | mario kart world,2,2,1.0000
+CLAP,3,Title Theme (Extended),title theme | mario kart world,2,2,1.0000
+CLAP,4,Mario Bros. Circuit (Medley),mario bros circuit | mario kart world,3,2,0.6667
+CLAP,5,Mario Bros. Circuit (Intro),mario bros circuit | mario kart world,3,1,0.3333
+CLAP,6,Mario Bros. Circuit,mario bros circuit | mario kart world,3,2,0.6667
+CLAP,7,Mario Bros. Circuit (Final Lap),mario bros circuit | mario kart world,3,2,0.6667
+CLAP,8,Crown City (Medley),crown city | mario kart world,3,3,1.0000
+CLAP,9,Crown City (Intro),crown city | mario kart world,3,3,1.0000
+CLAP,10,Crown City,crown city | mario kart world,3,3,1.0000
+CLAP,11,Crown City (Final Lap),crown city | mario kart world,3,3,1.0000
+CLAP,12,Whistlestop Summit (Medley),whistlestop summit | mario kart world,3,3,1.0000
+CLAP,13,Whistlestop Summit (Intro),whistlestop summit | mario kart world,3,2,0.6667
+CLAP,14,Whistlestop Summit,whistlestop summit | mario kart world,3,2,0.6667
+CLAP,15,Whistlestop Summit (Final Lap),whistlestop summit | mario kart world,3,2,0.6667
+CLAP,16,DK Spaceport (Medley),dk spaceport | mario kart world,3,3,1.0000
+CLAP,17,DK Spaceport (Medley) (v2),dk spaceport | mario kart world,3,3,1.0000
+CLAP,18,DK Spaceport (Intro),dk spaceport | mario kart world,3,3,1.0000
+CLAP,19,DK Spaceport,dk spaceport | mario kart world,3,2,0.6667
+CLAP,20,Desert Hills (Medley),desert hills | mario kart world,4,2,0.5000
+CLAP,21,Desert Hills (Intro),desert hills | mario kart world,4,4,1.0000
+CLAP,22,Desert Hills (Intro) (Knockout Tour),desert hills | mario kart world,4,2,0.5000
+CLAP,23,Desert Hills,desert hills | mario kart world,4,3,0.7500
+CLAP,24,Desert Hills (Final Lap),desert hills | mario kart world,4,2,0.5000
+CLAP,25,Shy Guy Bazaar (Medley),shy guy bazaar | mario kart world,4,3,0.7500
+CLAP,26,Shy Guy Bazaar (Intro),shy guy bazaar | mario kart world,4,3,0.7500
+CLAP,27,Shy Guy Bazaar (Intro) (Knockout Tour),shy guy bazaar | mario kart world,4,3,0.7500
+CLAP,28,Shy Guy Bazaar,shy guy bazaar | mario kart world,4,3,0.7500
+CLAP,29,Shy Guy Bazaar (Final Lap),shy guy bazaar | mario kart world,4,3,0.7500
+CLAP,30,Wario Stadium (Medley),wario stadium | mario kart world,3,2,0.6667
+CLAP,31,Wario Stadium (Intro),wario stadium | mario kart world,3,1,0.3333
+CLAP,32,Wario Stadium,wario stadium | mario kart world,3,2,0.6667
+CLAP,33,Wario Stadium (Final Lap),wario stadium | mario kart world,3,2,0.6667
+CLAP,34,Airship Fortress (Medley),airship fortress | mario kart world,4,2,0.5000
+CLAP,35,Airship Fortress (Intro),airship fortress | mario kart world,4,1,0.2500
+CLAP,36,Airship Fortress (Intro) (Knockout Tour),airship fortress | mario kart world,4,0,0.0000
+CLAP,37,Airship Fortress,airship fortress | mario kart world,4,2,0.5000
+CLAP,38,Airship Fortress (Final Lap),airship fortress | mario kart world,4,2,0.5000
+CLAP,39,DK Pass (Medley),dk pass | mario kart world,3,2,0.6667
+CLAP,40,DK Pass (Intro),dk pass | mario kart world,3,2,0.6667
+CLAP,41,DK Pass,dk pass | mario kart world,3,2,0.6667
+CLAP,42,DK Pass (Final Lap),dk pass | mario kart world,3,2,0.6667
+CLAP,43,Starview Peak (Medley),starview peak | mario kart world,5,5,1.0000
+CLAP,44,Starview Peak (Intro),starview peak | mario kart world,5,4,0.8000
+CLAP,45,Starview Peak,starview peak | mario kart world,5,4,0.8000
+CLAP,46,Starview Peak (On the Water),starview peak | mario kart world,5,4,0.8000
+CLAP,47,Starview Peak (Final Lap),starview peak | mario kart world,5,4,0.8000
+CLAP,48,Starview Peak (On the Water) (Final Lap),starview peak | mario kart world,5,4,0.8000
+CLAP,49,Sky-High Sundae (Medley),sky high sundae | mario kart world,4,3,0.7500
+CLAP,50,Sky-High Sundae (Intro),sky high sundae | mario kart world,4,4,1.0000
+CLAP,51,Sky-High Sundae (Intro) (Knockout Tour),sky high sundae | mario kart world,4,4,1.0000
+CLAP,52,Sky-High Sundae,sky high sundae | mario kart world,4,2,0.5000
+CLAP,53,Sky-High Sundae (Final Lap),sky high sundae | mario kart world,4,2,0.5000
+CLAP,54,Wario Shipyard (Medley),wario shipyard | mario kart world,3,3,1.0000
+CLAP,55,Wario Shipyard (Intro),wario shipyard | mario kart world,3,1,0.3333
+CLAP,56,Wario Shipyard,wario shipyard | mario kart world,3,2,0.6667
+CLAP,57,Wario Shipyard (Final Lap),wario shipyard | mario kart world,3,2,0.6667
+CLAP,58,Koopa Troopa Beach (Medley),koopa troopa beach | mario kart world,3,3,1.0000
+CLAP,59,Koopa Troopa Beach (Intro),koopa troopa beach | mario kart world,3,3,1.0000
+CLAP,60,Koopa Troopa Beach,koopa troopa beach | mario kart world,3,2,0.6667
+CLAP,61,Koopa Troopa Beach (Final Lap),koopa troopa beach | mario kart world,3,2,0.6667
+CLAP,62,Faraway Oasis (Medley),faraway oasis | mario kart world,3,3,1.0000
+CLAP,63,Faraway Oasis (Intro),faraway oasis | mario kart world,3,3,1.0000
+CLAP,64,Faraway Oasis,faraway oasis | mario kart world,3,3,1.0000
+CLAP,65,Faraway Oasis (Final Lap),faraway oasis | mario kart world,3,2,0.6667
+CLAP,66,Peach Stadium (Medley),peach stadium | mario kart world,3,3,1.0000
+CLAP,67,Peach Stadium (Intro),peach stadium | mario kart world,3,3,1.0000
+CLAP,68,Peach Stadium,peach stadium | mario kart world,3,3,1.0000
+CLAP,69,Peach Stadium (Final Lap),peach stadium | mario kart world,3,3,1.0000
+CLAP,70,Peach Beach (Medley),peach beach | mario kart world,4,3,0.7500
+CLAP,71,Peach Beach (Intro),peach beach | mario kart world,4,4,1.0000
+CLAP,72,Peach Beach (Intro) (Knockout Tour),peach beach | mario kart world,4,4,1.0000
+CLAP,73,Peach Beach,peach beach | mario kart world,4,3,0.7500
+CLAP,74,Peach Beach (Final Lap),peach beach | mario kart world,4,2,0.5000
+CLAP,75,Salty Salty Speedway (Medley),salty salty speedway | mario kart world,3,3,1.0000
+CLAP,76,Salty Salty Speedway (Intro),salty salty speedway | mario kart world,3,2,0.6667
+CLAP,77,Salty Salty Speedway,salty salty speedway | mario kart world,3,2,0.6667
+CLAP,78,Salty Salty Speedway (Final Lap),salty salty speedway | mario kart world,3,2,0.6667
+CLAP,79,Dino Dino Jungle (Medley),dino dino jungle | mario kart world,3,2,0.6667
+CLAP,80,Dino Dino Jungle (Intro),dino dino jungle | mario kart world,3,1,0.3333
+CLAP,81,Dino Dino Jungle,dino dino jungle | mario kart world,3,2,0.6667
+CLAP,82,Dino Dino Jungle (Final Lap),dino dino jungle | mario kart world,3,2,0.6667
+CLAP,83,Great ? Block Ruins (Medley),great block ruins | mario kart world,3,3,1.0000
+CLAP,84,Great ? Block Ruins (Intro),great block ruins | mario kart world,3,1,0.3333
+CLAP,85,Great ? Block Ruins,great block ruins | mario kart world,3,2,0.6667
+CLAP,86,Great ? Block Ruins (Final Lap),great block ruins | mario kart world,3,2,0.6667
+CLAP,87,Cheep Cheep Falls (Medley),cheep cheep falls | mario kart world,3,3,1.0000
+CLAP,88,Cheep Cheep Falls (Intro),cheep cheep falls | mario kart world,3,3,1.0000
+CLAP,89,Cheep Cheep Falls,cheep cheep falls | mario kart world,3,2,0.6667
+CLAP,90,Cheep Cheep Falls (Final Lap),cheep cheep falls | mario kart world,3,2,0.6667
+CLAP,91,Dandelion Depths (Medley),dandelion depths | mario kart world,3,3,1.0000
+CLAP,92,Dandelion Depths (Intro),dandelion depths | mario kart world,3,1,0.3333
+CLAP,93,Dandelion Depths,dandelion depths | mario kart world,3,2,0.6667
+CLAP,94,Dandelion Depths (Final Lap),dandelion depths | mario kart world,3,2,0.6667
+CLAP,95,Boo Cinema (Medley),boo cinema | mario kart world,6,4,0.6667
+CLAP,96,Boo Cinema (Intro),boo cinema | mario kart world,6,1,0.1667
+CLAP,97,Boo Cinema (Intro) (Knockout Tour),boo cinema | mario kart world,6,1,0.1667
+CLAP,98,Boo Cinema,boo cinema | mario kart world,6,3,0.5000
+CLAP,99,Boo Cinema (Inside the Screen),boo cinema | mario kart world,6,3,0.5000
+CLAP,100,Boo Cinema (Final Lap),boo cinema | mario kart world,6,4,0.6667
+CLAP,101,Boo Cinema (Inside the Screen) (Final Lap),boo cinema | mario kart world,6,3,0.5000
+CLAP,102,Dry Bones Burnout (Medley),dry bones burnout | mario kart world,3,3,1.0000
+CLAP,103,Dry Bones Burnout (Intro),dry bones burnout | mario kart world,3,1,0.3333
+CLAP,104,Dry Bones Burnout,dry bones burnout | mario kart world,3,2,0.6667
+CLAP,105,Dry Bones Burnout (Final Lap),dry bones burnout | mario kart world,3,2,0.6667
+CLAP,106,Moo Moo Meadows (Medley),moo moo meadows | mario kart world,3,3,1.0000
+CLAP,107,Moo Moo Meadows (Intro),moo moo meadows | mario kart world,3,2,0.6667
+CLAP,108,Moo Moo Meadows,moo moo meadows | mario kart world,3,2,0.6667
+CLAP,109,Moo Moo Meadows (Final Lap),moo moo meadows | mario kart world,3,2,0.6667
+CLAP,110,Choco Mountain (Medley),choco mountain | mario kart world,3,3,1.0000
+CLAP,111,Choco Mountain (Intro),choco mountain | mario kart world,3,3,1.0000
+CLAP,112,Choco Mountain,choco mountain | mario kart world,3,3,1.0000
+CLAP,113,Choco Mountain (Final Lap),choco mountain | mario kart world,3,3,1.0000
+CLAP,114,Toad's Factory (Medley),toad s factory | mario kart world,4,2,0.5000
+CLAP,115,Toad's Factory (Intro),toad s factory | mario kart world,4,0,0.0000
+CLAP,116,Toad's Factory (Intro) (Knockout Tour),toad s factory | mario kart world,4,1,0.2500
+CLAP,117,Toad's Factory,toad s factory | mario kart world,4,2,0.5000
+CLAP,118,Toad's Factory (Final Lap),toad s factory | mario kart world,4,2,0.5000
+CLAP,119,Bowser's Castle (Medley),bowser s castle | mario kart world,4,2,0.5000
+CLAP,120,Bowser's Castle (Intro),bowser s castle | mario kart world,4,3,0.7500
+CLAP,121,Bowser's Castle (Intro) (Knockout Tour),bowser s castle | mario kart world,4,1,0.2500
+CLAP,122,Bowser's Castle,bowser s castle | mario kart world,4,2,0.5000
+CLAP,123,Bowser's Castle (Final Lap),bowser s castle | mario kart world,4,2,0.5000
+CLAP,124,Acorn Heights (Medley),acorn heights | mario kart world,3,3,1.0000
+CLAP,125,Acorn Heights (Intro),acorn heights | mario kart world,3,3,1.0000
+CLAP,126,Acorn Heights,acorn heights | mario kart world,3,3,1.0000
+CLAP,127,Acorn Heights (Final Lap),acorn heights | mario kart world,3,3,1.0000
+CLAP,128,Mario Circuit (Medley),mario circuit | mario kart world,3,2,0.6667
+CLAP,129,Mario Circuit (Intro),mario circuit | mario kart world,3,1,0.3333
+CLAP,130,Mario Circuit,mario circuit | mario kart world,3,2,0.6667
+CLAP,131,Mario Circuit (Final Lap),mario circuit | mario kart world,3,2,0.6667
+CLAP,132,Rainbow Road (Medley),rainbow road | mario kart world,6,3,0.5000
+CLAP,134,Rainbow Road,rainbow road | mario kart world,6,3,0.5000
+CLAP,135,Rainbow Road (Lap 2 Intro),rainbow road | mario kart world,6,2,0.3333
+CLAP,136,Rainbow Road (On the Water),rainbow road | mario kart world,6,2,0.3333
+CLAP,137,Rainbow Road (Space Station),rainbow road | mario kart world,6,1,0.1667
+CLAP,138,Rainbow Road (Finale),rainbow road | mario kart world,6,2,0.3333
+CLAP,149,Victory Lap,victory lap | mario kart world,1,1,1.0000
+CLAP,150,Victory Lap (Rainbow Road),victory lap | mario kart world,1,1,1.0000
+CLAP,159,Title Screen (Fusion) (Super Mario Kart),title screen | super mario kart,1,0,0.0000
+CLAP,160,Title Screen (Latin Jazz) (Super Mario Kart),title screen | super mario kart,1,0,0.0000
+CLAP,164,Choco Island (Samba) (Super Mario Kart),choco island | super mario kart,1,0,0.0000
+CLAP,165,Choco Island (Bossa Nova) (Super Mario Kart),choco island | super mario kart,1,1,1.0000
+CLAP,173,Koopa Troopa Beach (Rock) (Mario Kart 64),koopa troopa beach | mario kart 64,1,0,0.0000
+CLAP,174,Koopa Troopa Beach (Electro) (Mario Kart 64),koopa troopa beach | mario kart 64,1,0,0.0000
+CLAP,177,Frappe Snowland (Jazz Fusion) (Mario Kart 64),frappe snowland | mario kart 64,1,0,0.0000
+CLAP,178,Frappe Snowland (Soul) (Mario Kart 64),frappe snowland | mario kart 64,1,0,0.0000
+CLAP,203,Waluigi Pinball (Rock) (Mario Kart DS),waluigi pinball | mario kart ds,1,0,0.0000
+CLAP,204,Waluigi Pinball (Funk) (Mario Kart DS),waluigi pinball | mario kart ds,1,0,0.0000
+CLAP,215,Daisy Circuit (Acoustic) (Mario Kart Wii),daisy circuit | mario kart wii,1,0,0.0000
+CLAP,216,Daisy Circuit (Electro) (Mario Kart Wii),daisy circuit | mario kart wii,1,0,0.0000
+CLAP,232,Mario Kart 8 (Jazz Fusion 1) (Mario Kart 8 Deluxe),mario kart 8 | mario kart 8 deluxe,1,0,0.0000
+CLAP,233,Mario Kart 8 (Jazz Fusion 2) (Mario Kart 8 Deluxe),mario kart 8 | mario kart 8 deluxe,1,0,0.0000
+CLAP,235,Sweet Sweet Canyon (Electro) (Mario Kart 8 Deluxe),sweet sweet canyon | mario kart 8 deluxe,1,0,0.0000
+CLAP,236,Sweet Sweet Canyon (Jazz) (Mario Kart 8 Deluxe),sweet sweet canyon | mario kart 8 deluxe,1,0,0.0000
+CLAP,239,Toad Harbor (Rock) (Mario Kart 8 Deluxe),toad harbor | mario kart 8 deluxe,1,0,0.0000
+CLAP,240,Toad Harbor (Electro) (Mario Kart 8 Deluxe),toad harbor | mario kart 8 deluxe,1,0,0.0000
+CLAP,243,Sunshine Airport (Lounge Pop) (Mario Kart 8 Deluxe),sunshine airport | mario kart 8 deluxe,1,0,0.0000
+CLAP,244,Sunshine Airport (Electro) (Mario Kart 8 Deluxe),sunshine airport | mario kart 8 deluxe,1,0,0.0000
+CLAP,245,Dolphin Shoals (Jazz Fusion) (Mario Kart 8 Deluxe),dolphin shoals | mario kart 8 deluxe,1,0,0.0000
+CLAP,246,Dolphin Shoals (Electro) (Mario Kart 8 Deluxe),dolphin shoals | mario kart 8 deluxe,1,0,0.0000
+CLAP,267,Ground BGM (Latin) (Super Mario Bros.),ground bgm | super mario bros.,1,0,0.0000
+CLAP,268,Ground BGM (Acoustic) (Super Mario Bros.),ground bgm | super mario bros.,1,0,0.0000
+CLAP,269,Underground BGM (Jazz Fusion) (Super Mario Bros.),underground bgm | super mario bros.,1,0,0.0000
+CLAP,270,Underground BGM (Acoustic) (Super Mario Bros.),underground bgm | super mario bros.,1,0,0.0000
+CLAP,286,Ground BGM (Rock 'n' Roll 1) (Super Mario World),ground bgm | super mario world,3,1,0.3333
+CLAP,287,Ground BGM (Rock 'n' Roll 2) (Super Mario World),ground bgm | super mario world,3,1,0.3333
+CLAP,288,Ground BGM (Ska) (Super Mario World),ground bgm | super mario world,3,0,0.0000
+CLAP,289,Ground BGM (Country) (Super Mario World),ground bgm | super mario world,3,0,0.0000
+CLAP,302,Flower Field BGM (Ska) (Super Mario World 2 Yoshi's Island),flower field bgm | super mario world 2 yoshi's island,1,0,0.0000
+CLAP,303,Flower Field BGM (Jazz) (Super Mario World 2 Yoshi's Island),flower field bgm | super mario world 2 yoshi's island,1,0,0.0000
+CLAP,305,Stage Boss (Rock 'n' Roll) (Super Mario World 2 Yoshi's Island),stage boss | super mario world 2 yoshi's island,1,0,0.0000
+CLAP,306,Stage Boss (Jazz) (Super Mario World 2 Yoshi's Island),stage boss | super mario world 2 yoshi's island,1,0,0.0000
+CLAP,309,Title Theme (Big Band) (Super Mario 64),title theme | super mario 64,1,0,0.0000
+CLAP,310,Title Theme (Latin) (Super Mario 64),title theme | super mario 64,1,0,0.0000
+CLAP,319,Yoshi's Song (Latin) (Yoshi's Story),yoshi s song | yoshi's story,1,0,0.0000
+CLAP,320,Yoshi's Song (Bossa Nova) (Yoshi's Story),yoshi s song | yoshi's story,1,0,0.0000
+CLAP,356,Beach Theme (Jazz) (Super Mario 3D Land),beach theme | super mario 3d land,1,0,0.0000
+CLAP,357,Beach Theme (Bossa Nova) (Super Mario 3D Land),beach theme | super mario 3d land,1,1,1.0000
+CLAP,364,Athletic Theme (Jazz) (Super Mario 3D World),athletic theme | super mario 3d world,1,0,0.0000
+CLAP,365,Athletic Theme (Soul) (Super Mario 3D World),athletic theme | super mario 3d world,1,0,0.0000
+CLAP,375,Steam Gardens (Rock) (Super Mario Odyssey),steam gardens | super mario odyssey,1,0,0.0000
+CLAP,376,Steam Gardens (Soul) (Super Mario Odyssey),steam gardens | super mario odyssey,1,0,0.0000
+CLAP,386,Rainbow Road (Lap 1) (Melody Only),rainbow road | mario kart world,6,0,0.0000
+CLAP,389,Credits - Super Smash Bros.,credits super smash bros,2,0,0.0000
+CLAP,390,Credits - Super Smash Bros. (Brawl),credits super smash bros,2,0,0.0000
+CLAP,391,Credits - Super Smash Bros. (for 3DS / Wii U),credits super smash bros,2,0,0.0000
+CLAP,469,Ground Theme - Super Mario Bros.,ground theme super mario bros,8,0,0.0000
+CLAP,470,Ground Theme (Band Performance) - Super Mario Bros. (Bass),ground theme super mario bros,8,1,0.1250
+CLAP,472,Main Theme - Luigi's Mansion,main theme luigi s mansion,1,0,0.0000
+CLAP,473,Main Theme - Luigi's Mansion (Brawl),main theme luigi s mansion,1,0,0.0000
+CLAP,477,Fever,fever,1,1,1.0000
+CLAP,478,Fever (Brawl Mix),fever,1,1,1.0000
+CLAP,479,Chill (Brawl),chill,1,0,0.0000
+CLAP,480,Chill (for 3DS / Wii U),chill,1,0,0.0000
+CLAP,481,Ground Theme (Band Performance) - Super Mario Bros. (Drums),ground theme super mario bros,8,0,0.0000
+CLAP,486,Ground Theme (Band Performance) - Super Mario Bros. (Guitar),ground theme super mario bros,8,1,0.1250
+CLAP,487,Ground Theme (Band Performance) - Super Mario Bros. (Trumpet),ground theme super mario bros,8,0,0.0000
+CLAP,493,Ground Theme - Super Mario Bros. 2,ground theme super mario bros 2,1,0,0.0000
+CLAP,495,Ground Theme - Super Mario Bros. 2,ground theme super mario bros 2,1,0,0.0000
+CLAP,498,Ground Theme - Super Mario Bros. 3 (Melee),ground theme super mario bros 3,2,1,0.5000
+CLAP,499,Ground Theme - Super Mario Bros. 3 (Melee) (Brawl Mix),ground theme super mario bros 3,2,1,0.5000
+CLAP,500,Ground Theme - Super Mario Bros. 3,ground theme super mario bros 3,2,0,0.0000
+CLAP,504,Airship Theme - Super Mario Bros. 3,airship theme super mario bros 3,1,1,1.0000
+CLAP,506,Airship Theme - Super Mario Bros. 3 (Subspace Emissary Version),airship theme super mario bros 3,1,1,1.0000
+CLAP,514,Main Theme - Super Mario 64,main theme super mario 64,1,1,1.0000
+CLAP,515,Main Theme - Super Mario 64,main theme super mario 64,1,1,1.0000
+CLAP,516,Ground Theme - Super Mario Bros. (64),ground theme super mario bros,8,0,0.0000
+CLAP,517,Slide,slide,1,0,0.0000
+CLAP,518,Slide,slide,1,0,0.0000
+CLAP,519,Delfino Plaza,delfino plaza,1,0,0.0000
+CLAP,520,Delfino Plaza,delfino plaza,1,0,0.0000
+CLAP,524,Egg Planet,egg planet,1,0,0.0000
+CLAP,525,Egg Planet,egg planet,1,0,0.0000
+CLAP,527,Ground Theme - Super Mario Bros. (Melee),ground theme super mario bros,8,1,0.1250
+CLAP,538,Ground Theme - Super Mario Bros. (Melee) (Brawl Mix),ground theme super mario bros,8,1,0.1250
+CLAP,548,"Jump Up, Super Star! (Bass)",jump up super star,5,0,0.0000
+CLAP,549,Ground Theme - Super Mario Bros. (Brawl),ground theme super mario bros,8,0,0.0000
+CLAP,550,"Jump Up, Super Star! (Drums)",jump up super star,5,0,0.0000
+CLAP,551,"Jump Up, Super Star! (Piano & Guitar)",jump up super star,5,0,0.0000
+CLAP,552,"Jump Up, Super Star! (Trumpet)",jump up super star,5,0,0.0000
+CLAP,553,"Jump Up, Super Star! (Vocals)",jump up super star,5,1,0.2000
+CLAP,554,"Jump Up, Super Star!",jump up super star,5,0,0.0000
+CLAP,585,Jungle Level (64),jungle level,2,1,0.5000
+CLAP,586,Jungle Level (Melee),jungle level,2,0,0.0000
+CLAP,587,Jungle Level (Brawl),jungle level,2,0,0.0000
+CLAP,588,Jungle Level Ver. 2 (Brawl),jungle level ver 2,2,2,1.0000
+CLAP,589,Jungle Level Ver. 2 (Brawl) (Short),jungle level ver 2,2,2,1.0000
+CLAP,590,Jungle Level Ver. 2 (Subspace Emissary Version) (Brawl),jungle level ver 2,2,0,0.0000
+CLAP,595,Donkey Kong Country Returns,donkey kong country returns,1,0,0.0000
+CLAP,603,DK Rap,dk rap,1,1,1.0000
+CLAP,604,DK Rap (Short),dk rap,1,1,1.0000
+CLAP,606,Donkey Kong Country Returns (Vocals),donkey kong country returns,1,0,0.0000
+CLAP,614,The Map Page / Bonus Level,the map page bonus level,1,0,0.0000
+CLAP,615,The Map Page / Bonus Level,the map page bonus level,1,0,0.0000
+CLAP,620,Dark World (Brawl),dark world,1,0,0.0000
+CLAP,621,Dark World (for 3DS / Wii U),dark world,1,0,0.0000
+CLAP,625,Hyrule Field Theme,hyrule field theme,1,0,0.0000
+CLAP,626,Hyrule Field Theme,hyrule field theme,1,0,0.0000
+CLAP,628,Overworld Theme - The Legend of Zelda,overworld theme the legend of zelda,3,0,0.0000
+CLAP,631,Gerudo Valley,gerudo valley,1,0,0.0000
+CLAP,632,Gerudo Valley,gerudo valley,1,1,1.0000
+CLAP,633,Termina Field,termina field,1,0,0.0000
+CLAP,634,Termina Field,termina field,1,0,0.0000
+CLAP,638,Molgera,molgera,1,0,0.0000
+CLAP,639,Overworld Theme - The Legend of Zelda (64),overworld theme the legend of zelda,3,0,0.0000
+CLAP,640,Molgera,molgera,1,0,0.0000
+CLAP,643,Midna's Lament,midna s lament,1,0,0.0000
+CLAP,644,Midna's Lament,midna s lament,1,0,0.0000
+CLAP,647,Ballad of the Goddess,ballad of the goddess,1,0,0.0000
+CLAP,648,Ballad of the Goddess,ballad of the goddess,1,0,0.0000
+CLAP,650,Overworld Theme - The Legend of Zelda (Melee),overworld theme the legend of zelda,3,1,0.3333
+CLAP,660,Overworld Theme - The Legend of Zelda (Brawl),overworld theme the legend of zelda,3,1,0.3333
+CLAP,669,Vs. Ridley,vs ridley,1,1,1.0000
+CLAP,670,Vs. Ridley (Brawl),vs ridley,1,1,1.0000
+CLAP,673,Opening/Menu - Metroid Prime,opening menu metroid prime,1,1,1.0000
+CLAP,674,Opening/Menu - Metroid Prime (Subspace Emissary Version),opening menu metroid prime,1,1,1.0000
+CLAP,676,Brinstar (64),brinstar,2,0,0.0000
+CLAP,687,Brinstar / Samus Appearance Jingle / Title,brinstar samus appearance jingle title,1,1,1.0000
+CLAP,689,Brinstar / Samus Appearance Jingle / Title (Short),brinstar samus appearance jingle title,1,0,0.0000
+CLAP,690,Brinstar (Brawl),brinstar,2,1,0.5000
+CLAP,691,Brinstar (Brawl) (Subspace Emissary Version),brinstar,2,1,0.5000
+CLAP,692,Brinstar Depths,brinstar depths,2,0,0.0000
+CLAP,693,Brinstar Depths (Melee) (Brawl Mix),brinstar depths,2,1,0.5000
+CLAP,694,Brinstar Depths (Melee),brinstar depths,2,1,0.5000
+CLAP,698,Main Theme - Yoshi's New Island,main theme yoshi s new island,1,0,0.0000
+CLAP,699,Main Theme - Yoshi's New Island,main theme yoshi s new island,1,0,0.0000
+CLAP,701,Main Theme - Yoshi's Woolly World,main theme yoshi s woolly world,1,0,0.0000
+CLAP,702,Main Theme - Yoshi's Woolly World,main theme yoshi s woolly world,1,0,0.0000
+CLAP,703,Yoshi's Island (Brawl),yoshi s island,1,0,0.0000
+CLAP,704,Yoshi's Island (for 3DS / Wii U),yoshi s island,1,0,0.0000
+CLAP,708,Yoshi's Story (64),yoshi s story,1,0,0.0000
+CLAP,709,Yoshi's Story (Melee),yoshi s story,1,0,0.0000
+CLAP,711,Green Greens (Melee),green greens,2,0,0.0000
+CLAP,712,Butter Building (for 3DS / Wii U),butter building,1,0,0.0000
+CLAP,713,Gourmet Race (Brawl),gourmet race,2,0,0.0000
+CLAP,714,Gourmet Race (64),gourmet race,2,0,0.0000
+CLAP,715,Gourmet Race (Melee),gourmet race,2,0,0.0000
+CLAP,722,Green Greens (for 3DS / Wii U),green greens,2,0,0.0000
+CLAP,728,Forest/Nature Area,forest nature area,1,0,0.0000
+CLAP,729,Forest/Nature Area,forest nature area,1,0,0.0000
+CLAP,744,King Dedede's Theme (Brawl),king dedede s theme,1,0,0.0000
+CLAP,746,Green Greens,green greens,2,0,0.0000
+CLAP,750,King Dedede's Theme (for 3DS / Wii U),king dedede s theme,1,0,0.0000
+CLAP,754,Butter Building (Brawl),butter building,1,0,0.0000
+CLAP,768,Main Theme - Star Fox 64 (64),main theme star fox 64,2,0,0.0000
+CLAP,769,Main Theme - Star Fox 64 (Melee),main theme star fox 64,2,0,0.0000
+CLAP,770,Main Theme - Star Fox 64 (Brawl),main theme star fox 64,2,0,0.0000
+CLAP,771,Star Wolf,star wolf,1,0,0.0000
+CLAP,772,Star Wolf (Brawl),star wolf,1,0,0.0000
+CLAP,773,Main Theme - Pokémon Red & Pokémon Blue (64),main theme pokémon red pokémon blue,2,0,0.0000
+CLAP,775,Battle! (Wild Pokémon) - Pokémon Diamond / Pokémon Pearl,battle wild pokémon pokémon diamond pokémon pearl,1,1,1.0000
+CLAP,776,Battle! (Wild Pokémon) - Pokémon Diamond / Pokémon Pearl,battle wild pokémon pokémon diamond pokémon pearl,1,1,1.0000
+CLAP,784,Main Theme - Pokémon Red & Pokémon Blue (Melee),main theme pokémon red pokémon blue,2,0,0.0000
+CLAP,795,Main Theme - Pokémon Red & Pokémon Blue (Brawl),main theme pokémon red pokémon blue,2,0,0.0000
+CLAP,807,Mute City,mute city,3,0,0.0000
+CLAP,816,Fire Field,fire field,1,0,0.0000
+CLAP,817,Fire Field,fire field,1,0,0.0000
+CLAP,818,Mute City (Melee),mute city,3,1,0.3333
+CLAP,825,Mute City (Brawl),mute city,3,1,0.3333
+CLAP,826,Mute City (for 3DS / Wii U),mute city,3,1,0.3333
+CLAP,827,Big Blue,big blue,2,0,0.0000
+CLAP,828,Big Blue,big blue,2,0,0.0000
+CLAP,829,Big Blue (Melee),big blue,2,0,0.0000
+CLAP,830,Sand Ocean,sand ocean,1,0,0.0000
+CLAP,831,Sand Ocean,sand ocean,1,0,0.0000
+CLAP,832,Pollyanna (I Believe in You),pollyanna i believe in you,1,1,1.0000
+CLAP,833,Fourside,fourside,1,0,0.0000
+CLAP,834,Fourside (Melee),fourside,1,0,0.0000
+CLAP,840,Pollyanna (I Believe in You) (Short),pollyanna i believe in you,1,1,1.0000
+CLAP,842,Magicant,magicant,1,0,0.0000
+CLAP,843,Magicant (for 3DS / Wii U),magicant,1,0,0.0000
+CLAP,844,Bein' Friends,bein friends,1,1,1.0000
+CLAP,845,Bein' Friends (Brawl Mix),bein friends,1,1,1.0000
+CLAP,864,Crimean Army Sortie,crimean army sortie,1,0,0.0000
+CLAP,865,Crimean Army Sortie (Short),crimean army sortie,1,0,0.0000
+CLAP,876,Id (Purpose),id purpose,1,0,0.0000
+CLAP,877,Id (Purpose),id purpose,1,0,0.0000
+CLAP,878,Lost in Thoughts All Alone,lost in thoughts all alone,3,0,0.0000
+CLAP,879,Lost in Thoughts All Alone (JP),lost in thoughts all alone,3,2,0.6667
+CLAP,880,Lost in Thoughts All Alone,lost in thoughts all alone,3,2,0.6667
+CLAP,882,Lost in Thoughts All Alone (for 3DS / Wii U),lost in thoughts all alone,3,0,0.0000
+CLAP,886,Fire Emblem: Three Houses Main Theme (JP),fire emblem three houses main theme,1,1,1.0000
+CLAP,887,Fire Emblem: Three Houses Main Theme,fire emblem three houses main theme,1,1,1.0000
+CLAP,892,Story 5 Meeting (Brawl Mix),story 5 meeting,1,1,1.0000
+CLAP,896,The Edge of Dawn (Seasons of Warefare) (JP),the edge of dawn seasons of warefare,1,1,1.0000
+CLAP,897,The Edge of Dawn (Seasons of Warefare),the edge of dawn seasons of warefare,1,1,1.0000
+CLAP,898,Story 5 Meeting,story 5 meeting,1,1,1.0000
+CLAP,906,Wrath of the Reset Bomb,wrath of the reset bomb,1,0,0.0000
+CLAP,907,Wrath of the Reset Bomb,wrath of the reset bomb,1,0,0.0000
+CLAP,923,Ashley's Song (JP) (Brawl),ashley s song,2,2,1.0000
+CLAP,924,Ashley's Song,ashley s song,2,2,1.0000
+CLAP,925,Ashley's Song (JP) (for 3DS / Wii U),ashley s song,2,2,1.0000
+CLAP,926,Mike's Song (JP),mike s song,1,1,1.0000
+CLAP,927,Mike's Song,mike s song,1,1,1.0000
+CLAP,928,Mona Pizza's Song (JP),mona pizza s song,1,1,1.0000
+CLAP,929,Mona Pizza's Song,mona pizza s song,1,1,1.0000
+CLAP,930,Main Theme - Pikmin,main theme pikmin,1,0,0.0000
+CLAP,932,Garden of Hope,garden of hope,1,0,0.0000
+CLAP,933,Garden of Hope,garden of hope,1,0,0.0000
+CLAP,939,Main Theme - Pikmin,main theme pikmin,1,0,0.0000
+CLAP,960,Title Theme - Animal Crossing: Wild World,title theme animal crossing wild world,1,0,0.0000
+CLAP,961,Title Theme - Animal Crossing: Wild World (Brawl),title theme animal crossing wild world,1,0,0.0000
+CLAP,977,Minor Circuit,minor circuit,1,0,0.0000
+CLAP,978,Minor Circuit,minor circuit,1,0,0.0000
+CLAP,1009,Splattack!,splattack,1,0,0.0000
+CLAP,1010,Now or Never! - Splatoon 2,now or never splatoon 2,1,0,0.0000
+CLAP,1012,Now or Never! (Splatfest Version) - Splatoon,now or never splatoon,1,0,0.0000
+CLAP,1013,Now or Never! (Splatfest Version) - Splatoon 2,now or never splatoon 2,1,0,0.0000
+CLAP,1015,Splattack!,splattack,1,0,0.0000
+CLAP,1034,Now or Never! - Splatoon,now or never splatoon,1,0,0.0000
+CLAP,1039,Theme of Solid Snake,theme of solid snake,1,0,0.0000
+CLAP,1040,Theme of Solid Snake,theme of solid snake,1,0,0.0000
+CLAP,1044,Snake Eater,snake eater,1,0,0.0000
+CLAP,1045,Snake Eater (Instrumental),snake eater,1,0,0.0000
+CLAP,1113,E. Honda Stage Type A,e honda stage type a,1,1,1.0000
+CLAP,1114,E. Honda Stage Type A (Pinch),e honda stage type a,1,1,1.0000
+CLAP,1115,Chun-Li Stage Type A,chun li stage type a,1,1,1.0000
+CLAP,1116,Chun-Li Stage Type A (Pinch),chun li stage type a,1,1,1.0000
+CLAP,1117,Blanka Stage Type A,blanka stage type a,1,1,1.0000
+CLAP,1118,Blanka Stage Type A (Pinch),blanka stage type a,1,1,1.0000
+CLAP,1119,Zangief Stage Type A,zangief stage type a,1,0,0.0000
+CLAP,1120,Zangief Stage Type A (Pinch),zangief stage type a,1,1,1.0000
+CLAP,1121,Guile Stage Type A,guile stage type a,1,0,0.0000
+CLAP,1122,Guile Stage Type A (Pinch),guile stage type a,1,1,1.0000
+CLAP,1124,Dhalsim Stage Type A,dhalsim stage type a,1,1,1.0000
+CLAP,1125,Dhalsim Stage Type A (Pinch),dhalsim stage type a,1,1,1.0000
+CLAP,1126,Balrog Stage Type A,balrog stage type a,1,1,1.0000
+CLAP,1127,Balrog Stage Type A (Pinch),balrog stage type a,1,1,1.0000
+CLAP,1128,Vega Stage Type A,vega stage type a,1,0,0.0000
+CLAP,1129,Vega Stage Type A (Pinch),vega stage type a,1,1,1.0000
+CLAP,1130,Sagat Stage Type A,sagat stage type a,1,0,0.0000
+CLAP,1131,Sagat Stage Type A (Pinch),sagat stage type a,1,1,1.0000
+CLAP,1132,M. Bison Stage Type A,m bison stage type a,1,1,1.0000
+CLAP,1133,M. Bison Stage Type A (Pinch),m bison stage type a,1,1,1.0000
+CLAP,1135,T. Hawk Stage Type A,t hawk stage type a,1,1,1.0000
+CLAP,1136,T. Hawk Stage Type A (Pinch),t hawk stage type a,1,1,1.0000
+CLAP,1137,Fei Long Stage Type A,fei long stage type a,1,1,1.0000
+CLAP,1138,Fei Long Stage Type A (Pinch),fei long stage type a,1,1,1.0000
+CLAP,1140,Cammy Stage Type A,cammy stage type a,1,1,1.0000
+CLAP,1141,Cammy Stage Type A (Pinch),cammy stage type a,1,1,1.0000
+CLAP,1142,Ryu Stage Type B,ryu stage type b,1,0,0.0000
+CLAP,1144,Ryu Stage Type B (Pinch),ryu stage type b,1,0,0.0000
+CLAP,1145,Ken Stage Type B,ken stage type b,1,1,1.0000
+CLAP,1146,Ken Stage Type B (Pinch),ken stage type b,1,1,1.0000
+CLAP,1147,E. Honda Stage Type B,e honda stage type b,1,1,1.0000
+CLAP,1148,E. Honda Stage Type B (Pinch),e honda stage type b,1,1,1.0000
+CLAP,1149,Chun-Li Stage Type B,chun li stage type b,1,1,1.0000
+CLAP,1150,Chun-Li Stage Type B (Pinch),chun li stage type b,1,1,1.0000
+CLAP,1151,Blanka Stage Type B,blanka stage type b,1,1,1.0000
+CLAP,1152,Blanka Stage Type B (Pinch),blanka stage type b,1,1,1.0000
+CLAP,1153,Zangief Stage Type B,zangief stage type b,1,0,0.0000
+CLAP,1154,Zangief Stage Type B (Pinch),zangief stage type b,1,0,0.0000
+CLAP,1155,Guile Stage Type B,guile stage type b,1,0,0.0000
+CLAP,1156,Guile Stage Type B (Pinch),guile stage type b,1,0,0.0000
+CLAP,1157,Dhalsim Stage Type B,dhalsim stage type b,1,1,1.0000
+CLAP,1158,Dhalsim Stage Type B (Pinch),dhalsim stage type b,1,1,1.0000
+CLAP,1159,Balrog Stage Type B,balrog stage type b,1,1,1.0000
+CLAP,1160,Balrog Stage Type B (Pinch),balrog stage type b,1,1,1.0000
+CLAP,1161,Vega Stage Type B,vega stage type b,1,0,0.0000
+CLAP,1162,Vega Stage Type B (Pinch),vega stage type b,1,0,0.0000
+CLAP,1164,Ryu Stage Type A,ryu stage type a,1,1,1.0000
+CLAP,1165,M. Bison Stage Type B,m bison stage type b,1,1,1.0000
+CLAP,1166,M. Bison Stage Type B (Pinch),m bison stage type b,1,1,1.0000
+CLAP,1168,Fei Long Stage Type B,fei long stage type b,1,0,0.0000
+CLAP,1169,Fei Long Stage Type B (Pinch),fei long stage type b,1,0,0.0000
+CLAP,1171,Cammy Stage Type B,cammy stage type b,1,1,1.0000
+CLAP,1172,Ryu Stage Type A (Pinch),ryu stage type a,1,1,1.0000
+CLAP,1173,Cammy Stage Type B (Pinch),cammy stage type b,1,1,1.0000
+CLAP,1174,Ken Stage Type A,ken stage type a,1,1,1.0000
+CLAP,1175,Ken Stage Type A (Pinch),ken stage type a,1,1,1.0000
+CLAP,1198,Vampire Killer,vampire killer,1,0,0.0000
+CLAP,1209,Vampire Killer,vampire killer,1,0,0.0000
+CLAP,1232,Duck Hunt Medley,duck hunt medley,1,0,0.0000
+CLAP,1233,Ice Climber (Brawl),ice climber,1,0,0.0000
+CLAP,1244,Wrecking Crew Medley,wrecking crew medley,1,0,0.0000
+CLAP,1247,Wrecking Crew Medley (for 3DS / Wii U),wrecking crew medley,1,0,0.0000
+CLAP,1252,Famicom Medley (Brawl),famicom medley,1,0,0.0000
+CLAP,1253,Famicom Medley,famicom medley,1,0,0.0000
+CLAP,1255,Duck Hunt Medley (for 3DS / Wii U),duck hunt medley,1,0,0.0000
+CLAP,1262,Light Plane,light plane,3,0,0.0000
+CLAP,1263,Light Plane,light plane,3,0,0.0000
+CLAP,1264,Light Plane (for 3DS / Wii U),light plane,3,1,0.3333
+CLAP,1265,Light Plane (Vocal Mix) (for 3DS / Wii U),light plane,3,1,0.3333
+CLAP,1277,Balloon Trip (Brawl),balloon trip,1,0,0.0000
+CLAP,1282,Electroplankton,electroplankton,1,0,0.0000
+CLAP,1283,Electroplankton,electroplankton,1,1,1.0000
+CLAP,1284,Bathtime Theme,bathtime theme,2,0,0.0000
+CLAP,1285,Bathtime Theme (for 3DS / Wii U),bathtime theme,2,1,0.5000
+CLAP,1286,Bathtime Theme (Vocal Mix) (for 3DS / Wii U),bathtime theme,2,1,0.5000
+CLAP,1288,Balloon Trip (for 3DS / Wii U),balloon trip,1,0,0.0000
+CLAP,1294,Wii Shop Channel,wii shop channel,1,0,0.0000
+CLAP,1295,Wii Shop Channel,wii shop channel,1,0,0.0000
+CLAP,1317,Afternoon on the Island,afternoon on the island,1,0,0.0000
+CLAP,1318,Afternoon on the Island (for 3DS / Wii U),afternoon on the island,1,0,0.0000
+CLAP,1320,Ice Climber (Melee) (Brawl Mix),ice climber,1,0,0.0000
+CLAP,1330,Aria of the Soul,aria of the soul,1,0,0.0000
+CLAP,1331,Aria of the Soul (Unused),aria of the soul,1,0,0.0000
+CLAP,1332,Beneath the Mask,beneath the mask,1,0,0.0000
+CLAP,1333,Beneath the Mask (Unused),beneath the mask,1,0,0.0000
+CLAP,1380,Kurikinton - FATAL FURY 2,kurikinton fatal fury 2,1,0,0.0000
+CLAP,1391,Kurikinton - FATAL FURY 2,kurikinton fatal fury 2,1,0,0.0000
+CLAP,1472,Persona 3: After the Battle,persona 3 after the battle,1,1,1.0000
+CLAP,1473,Persona 3: After the Battle,persona 3 after the battle,1,1,1.0000
+CLAP,1474,Persona 4: Period,persona 4 period,1,1,1.0000
+CLAP,1475,Persona 4: Period,persona 4 period,1,1,1.0000
+CLAP,1476,Persona 5: Triumph,persona 5 triumph,1,1,1.0000
+CLAP,1477,Persona 5: Triumph,persona 5 triumph,1,1,1.0000
+MERT,1,Title Theme,title theme | mario kart world,2,2,1.0000
+MERT,2,Title Theme (Loop),title theme | mario kart world,2,2,1.0000
+MERT,3,Title Theme (Extended),title theme | mario kart world,2,2,1.0000
+MERT,4,Mario Bros. Circuit (Medley),mario bros circuit | mario kart world,3,1,0.3333
+MERT,5,Mario Bros. Circuit (Intro),mario bros circuit | mario kart world,3,1,0.3333
+MERT,6,Mario Bros. Circuit,mario bros circuit | mario kart world,3,2,0.6667
+MERT,7,Mario Bros. Circuit (Final Lap),mario bros circuit | mario kart world,3,2,0.6667
+MERT,8,Crown City (Medley),crown city | mario kart world,3,3,1.0000
+MERT,9,Crown City (Intro),crown city | mario kart world,3,3,1.0000
+MERT,10,Crown City,crown city | mario kart world,3,3,1.0000
+MERT,11,Crown City (Final Lap),crown city | mario kart world,3,2,0.6667
+MERT,12,Whistlestop Summit (Medley),whistlestop summit | mario kart world,3,3,1.0000
+MERT,13,Whistlestop Summit (Intro),whistlestop summit | mario kart world,3,2,0.6667
+MERT,14,Whistlestop Summit,whistlestop summit | mario kart world,3,2,0.6667
+MERT,15,Whistlestop Summit (Final Lap),whistlestop summit | mario kart world,3,2,0.6667
+MERT,16,DK Spaceport (Medley),dk spaceport | mario kart world,3,2,0.6667
+MERT,17,DK Spaceport (Medley) (v2),dk spaceport | mario kart world,3,2,0.6667
+MERT,18,DK Spaceport (Intro),dk spaceport | mario kart world,3,3,1.0000
+MERT,19,DK Spaceport,dk spaceport | mario kart world,3,2,0.6667
+MERT,20,Desert Hills (Medley),desert hills | mario kart world,4,3,0.7500
+MERT,21,Desert Hills (Intro),desert hills | mario kart world,4,3,0.7500
+MERT,22,Desert Hills (Intro) (Knockout Tour),desert hills | mario kart world,4,1,0.2500
+MERT,23,Desert Hills,desert hills | mario kart world,4,3,0.7500
+MERT,24,Desert Hills (Final Lap),desert hills | mario kart world,4,2,0.5000
+MERT,25,Shy Guy Bazaar (Medley),shy guy bazaar | mario kart world,4,3,0.7500
+MERT,26,Shy Guy Bazaar (Intro),shy guy bazaar | mario kart world,4,3,0.7500
+MERT,27,Shy Guy Bazaar (Intro) (Knockout Tour),shy guy bazaar | mario kart world,4,1,0.2500
+MERT,28,Shy Guy Bazaar,shy guy bazaar | mario kart world,4,2,0.5000
+MERT,29,Shy Guy Bazaar (Final Lap),shy guy bazaar | mario kart world,4,2,0.5000
+MERT,30,Wario Stadium (Medley),wario stadium | mario kart world,3,3,1.0000
+MERT,31,Wario Stadium (Intro),wario stadium | mario kart world,3,1,0.3333
+MERT,32,Wario Stadium,wario stadium | mario kart world,3,2,0.6667
+MERT,33,Wario Stadium (Final Lap),wario stadium | mario kart world,3,2,0.6667
+MERT,34,Airship Fortress (Medley),airship fortress | mario kart world,4,2,0.5000
+MERT,35,Airship Fortress (Intro),airship fortress | mario kart world,4,2,0.5000
+MERT,36,Airship Fortress (Intro) (Knockout Tour),airship fortress | mario kart world,4,1,0.2500
+MERT,37,Airship Fortress,airship fortress | mario kart world,4,2,0.5000
+MERT,38,Airship Fortress (Final Lap),airship fortress | mario kart world,4,2,0.5000
+MERT,39,DK Pass (Medley),dk pass | mario kart world,3,1,0.3333
+MERT,40,DK Pass (Intro),dk pass | mario kart world,3,2,0.6667
+MERT,41,DK Pass,dk pass | mario kart world,3,2,0.6667
+MERT,42,DK Pass (Final Lap),dk pass | mario kart world,3,2,0.6667
+MERT,43,Starview Peak (Medley),starview peak | mario kart world,5,2,0.4000
+MERT,44,Starview Peak (Intro),starview peak | mario kart world,5,1,0.2000
+MERT,45,Starview Peak,starview peak | mario kart world,5,4,0.8000
+MERT,46,Starview Peak (On the Water),starview peak | mario kart world,5,3,0.6000
+MERT,47,Starview Peak (Final Lap),starview peak | mario kart world,5,4,0.8000
+MERT,48,Starview Peak (On the Water) (Final Lap),starview peak | mario kart world,5,4,0.8000
+MERT,49,Sky-High Sundae (Medley),sky high sundae | mario kart world,4,3,0.7500
+MERT,50,Sky-High Sundae (Intro),sky high sundae | mario kart world,4,3,0.7500
+MERT,51,Sky-High Sundae (Intro) (Knockout Tour),sky high sundae | mario kart world,4,3,0.7500
+MERT,52,Sky-High Sundae,sky high sundae | mario kart world,4,2,0.5000
+MERT,53,Sky-High Sundae (Final Lap),sky high sundae | mario kart world,4,2,0.5000
+MERT,54,Wario Shipyard (Medley),wario shipyard | mario kart world,3,3,1.0000
+MERT,55,Wario Shipyard (Intro),wario shipyard | mario kart world,3,2,0.6667
+MERT,56,Wario Shipyard,wario shipyard | mario kart world,3,3,1.0000
+MERT,57,Wario Shipyard (Final Lap),wario shipyard | mario kart world,3,2,0.6667
+MERT,58,Koopa Troopa Beach (Medley),koopa troopa beach | mario kart world,3,2,0.6667
+MERT,59,Koopa Troopa Beach (Intro),koopa troopa beach | mario kart world,3,1,0.3333
+MERT,60,Koopa Troopa Beach,koopa troopa beach | mario kart world,3,2,0.6667
+MERT,61,Koopa Troopa Beach (Final Lap),koopa troopa beach | mario kart world,3,2,0.6667
+MERT,62,Faraway Oasis (Medley),faraway oasis | mario kart world,3,2,0.6667
+MERT,63,Faraway Oasis (Intro),faraway oasis | mario kart world,3,3,1.0000
+MERT,64,Faraway Oasis,faraway oasis | mario kart world,3,2,0.6667
+MERT,65,Faraway Oasis (Final Lap),faraway oasis | mario kart world,3,2,0.6667
+MERT,66,Peach Stadium (Medley),peach stadium | mario kart world,3,2,0.6667
+MERT,67,Peach Stadium (Intro),peach stadium | mario kart world,3,2,0.6667
+MERT,68,Peach Stadium,peach stadium | mario kart world,3,2,0.6667
+MERT,69,Peach Stadium (Final Lap),peach stadium | mario kart world,3,0,0.0000
+MERT,70,Peach Beach (Medley),peach beach | mario kart world,4,2,0.5000
+MERT,71,Peach Beach (Intro),peach beach | mario kart world,4,3,0.7500
+MERT,72,Peach Beach (Intro) (Knockout Tour),peach beach | mario kart world,4,3,0.7500
+MERT,73,Peach Beach,peach beach | mario kart world,4,2,0.5000
+MERT,74,Peach Beach (Final Lap),peach beach | mario kart world,4,1,0.2500
+MERT,75,Salty Salty Speedway (Medley),salty salty speedway | mario kart world,3,2,0.6667
+MERT,76,Salty Salty Speedway (Intro),salty salty speedway | mario kart world,3,2,0.6667
+MERT,77,Salty Salty Speedway,salty salty speedway | mario kart world,3,1,0.3333
+MERT,78,Salty Salty Speedway (Final Lap),salty salty speedway | mario kart world,3,1,0.3333
+MERT,79,Dino Dino Jungle (Medley),dino dino jungle | mario kart world,3,2,0.6667
+MERT,80,Dino Dino Jungle (Intro),dino dino jungle | mario kart world,3,1,0.3333
+MERT,81,Dino Dino Jungle,dino dino jungle | mario kart world,3,2,0.6667
+MERT,82,Dino Dino Jungle (Final Lap),dino dino jungle | mario kart world,3,2,0.6667
+MERT,83,Great ? Block Ruins (Medley),great block ruins | mario kart world,3,2,0.6667
+MERT,84,Great ? Block Ruins (Intro),great block ruins | mario kart world,3,2,0.6667
+MERT,85,Great ? Block Ruins,great block ruins | mario kart world,3,2,0.6667
+MERT,86,Great ? Block Ruins (Final Lap),great block ruins | mario kart world,3,2,0.6667
+MERT,87,Cheep Cheep Falls (Medley),cheep cheep falls | mario kart world,3,3,1.0000
+MERT,88,Cheep Cheep Falls (Intro),cheep cheep falls | mario kart world,3,3,1.0000
+MERT,89,Cheep Cheep Falls,cheep cheep falls | mario kart world,3,2,0.6667
+MERT,90,Cheep Cheep Falls (Final Lap),cheep cheep falls | mario kart world,3,2,0.6667
+MERT,91,Dandelion Depths (Medley),dandelion depths | mario kart world,3,2,0.6667
+MERT,92,Dandelion Depths (Intro),dandelion depths | mario kart world,3,2,0.6667
+MERT,93,Dandelion Depths,dandelion depths | mario kart world,3,2,0.6667
+MERT,94,Dandelion Depths (Final Lap),dandelion depths | mario kart world,3,1,0.3333
+MERT,95,Boo Cinema (Medley),boo cinema | mario kart world,6,4,0.6667
+MERT,96,Boo Cinema (Intro),boo cinema | mario kart world,6,0,0.0000
+MERT,97,Boo Cinema (Intro) (Knockout Tour),boo cinema | mario kart world,6,1,0.1667
+MERT,98,Boo Cinema,boo cinema | mario kart world,6,3,0.5000
+MERT,99,Boo Cinema (Inside the Screen),boo cinema | mario kart world,6,3,0.5000
+MERT,100,Boo Cinema (Final Lap),boo cinema | mario kart world,6,4,0.6667
+MERT,101,Boo Cinema (Inside the Screen) (Final Lap),boo cinema | mario kart world,6,3,0.5000
+MERT,102,Dry Bones Burnout (Medley),dry bones burnout | mario kart world,3,3,1.0000
+MERT,103,Dry Bones Burnout (Intro),dry bones burnout | mario kart world,3,3,1.0000
+MERT,104,Dry Bones Burnout,dry bones burnout | mario kart world,3,3,1.0000
+MERT,105,Dry Bones Burnout (Final Lap),dry bones burnout | mario kart world,3,2,0.6667
+MERT,106,Moo Moo Meadows (Medley),moo moo meadows | mario kart world,3,2,0.6667
+MERT,107,Moo Moo Meadows (Intro),moo moo meadows | mario kart world,3,2,0.6667
+MERT,108,Moo Moo Meadows,moo moo meadows | mario kart world,3,3,1.0000
+MERT,109,Moo Moo Meadows (Final Lap),moo moo meadows | mario kart world,3,2,0.6667
+MERT,110,Choco Mountain (Medley),choco mountain | mario kart world,3,2,0.6667
+MERT,111,Choco Mountain (Intro),choco mountain | mario kart world,3,2,0.6667
+MERT,112,Choco Mountain,choco mountain | mario kart world,3,3,1.0000
+MERT,113,Choco Mountain (Final Lap),choco mountain | mario kart world,3,2,0.6667
+MERT,114,Toad's Factory (Medley),toad s factory | mario kart world,4,1,0.2500
+MERT,115,Toad's Factory (Intro),toad s factory | mario kart world,4,2,0.5000
+MERT,116,Toad's Factory (Intro) (Knockout Tour),toad s factory | mario kart world,4,1,0.2500
+MERT,117,Toad's Factory,toad s factory | mario kart world,4,2,0.5000
+MERT,118,Toad's Factory (Final Lap),toad s factory | mario kart world,4,2,0.5000
+MERT,119,Bowser's Castle (Medley),bowser s castle | mario kart world,4,3,0.7500
+MERT,120,Bowser's Castle (Intro),bowser s castle | mario kart world,4,3,0.7500
+MERT,121,Bowser's Castle (Intro) (Knockout Tour),bowser s castle | mario kart world,4,1,0.2500
+MERT,122,Bowser's Castle,bowser s castle | mario kart world,4,2,0.5000
+MERT,123,Bowser's Castle (Final Lap),bowser s castle | mario kart world,4,2,0.5000
+MERT,124,Acorn Heights (Medley),acorn heights | mario kart world,3,3,1.0000
+MERT,125,Acorn Heights (Intro),acorn heights | mario kart world,3,3,1.0000
+MERT,126,Acorn Heights,acorn heights | mario kart world,3,3,1.0000
+MERT,127,Acorn Heights (Final Lap),acorn heights | mario kart world,3,2,0.6667
+MERT,128,Mario Circuit (Medley),mario circuit | mario kart world,3,3,1.0000
+MERT,129,Mario Circuit (Intro),mario circuit | mario kart world,3,2,0.6667
+MERT,130,Mario Circuit,mario circuit | mario kart world,3,2,0.6667
+MERT,131,Mario Circuit (Final Lap),mario circuit | mario kart world,3,2,0.6667
+MERT,132,Rainbow Road (Medley),rainbow road | mario kart world,6,2,0.3333
+MERT,134,Rainbow Road,rainbow road | mario kart world,6,3,0.5000
+MERT,135,Rainbow Road (Lap 2 Intro),rainbow road | mario kart world,6,2,0.3333
+MERT,136,Rainbow Road (On the Water),rainbow road | mario kart world,6,2,0.3333
+MERT,137,Rainbow Road (Space Station),rainbow road | mario kart world,6,1,0.1667
+MERT,138,Rainbow Road (Finale),rainbow road | mario kart world,6,0,0.0000
+MERT,149,Victory Lap,victory lap | mario kart world,1,1,1.0000
+MERT,150,Victory Lap (Rainbow Road),victory lap | mario kart world,1,1,1.0000
+MERT,159,Title Screen (Fusion) (Super Mario Kart),title screen | super mario kart,1,0,0.0000
+MERT,160,Title Screen (Latin Jazz) (Super Mario Kart),title screen | super mario kart,1,0,0.0000
+MERT,164,Choco Island (Samba) (Super Mario Kart),choco island | super mario kart,1,0,0.0000
+MERT,165,Choco Island (Bossa Nova) (Super Mario Kart),choco island | super mario kart,1,1,1.0000
+MERT,173,Koopa Troopa Beach (Rock) (Mario Kart 64),koopa troopa beach | mario kart 64,1,0,0.0000
+MERT,174,Koopa Troopa Beach (Electro) (Mario Kart 64),koopa troopa beach | mario kart 64,1,0,0.0000
+MERT,177,Frappe Snowland (Jazz Fusion) (Mario Kart 64),frappe snowland | mario kart 64,1,1,1.0000
+MERT,178,Frappe Snowland (Soul) (Mario Kart 64),frappe snowland | mario kart 64,1,0,0.0000
+MERT,203,Waluigi Pinball (Rock) (Mario Kart DS),waluigi pinball | mario kart ds,1,1,1.0000
+MERT,204,Waluigi Pinball (Funk) (Mario Kart DS),waluigi pinball | mario kart ds,1,1,1.0000
+MERT,215,Daisy Circuit (Acoustic) (Mario Kart Wii),daisy circuit | mario kart wii,1,0,0.0000
+MERT,216,Daisy Circuit (Electro) (Mario Kart Wii),daisy circuit | mario kart wii,1,0,0.0000
+MERT,232,Mario Kart 8 (Jazz Fusion 1) (Mario Kart 8 Deluxe),mario kart 8 | mario kart 8 deluxe,1,0,0.0000
+MERT,233,Mario Kart 8 (Jazz Fusion 2) (Mario Kart 8 Deluxe),mario kart 8 | mario kart 8 deluxe,1,0,0.0000
+MERT,235,Sweet Sweet Canyon (Electro) (Mario Kart 8 Deluxe),sweet sweet canyon | mario kart 8 deluxe,1,0,0.0000
+MERT,236,Sweet Sweet Canyon (Jazz) (Mario Kart 8 Deluxe),sweet sweet canyon | mario kart 8 deluxe,1,0,0.0000
+MERT,239,Toad Harbor (Rock) (Mario Kart 8 Deluxe),toad harbor | mario kart 8 deluxe,1,0,0.0000
+MERT,240,Toad Harbor (Electro) (Mario Kart 8 Deluxe),toad harbor | mario kart 8 deluxe,1,0,0.0000
+MERT,243,Sunshine Airport (Lounge Pop) (Mario Kart 8 Deluxe),sunshine airport | mario kart 8 deluxe,1,0,0.0000
+MERT,244,Sunshine Airport (Electro) (Mario Kart 8 Deluxe),sunshine airport | mario kart 8 deluxe,1,0,0.0000
+MERT,245,Dolphin Shoals (Jazz Fusion) (Mario Kart 8 Deluxe),dolphin shoals | mario kart 8 deluxe,1,0,0.0000
+MERT,246,Dolphin Shoals (Electro) (Mario Kart 8 Deluxe),dolphin shoals | mario kart 8 deluxe,1,0,0.0000
+MERT,267,Ground BGM (Latin) (Super Mario Bros.),ground bgm | super mario bros.,1,0,0.0000
+MERT,268,Ground BGM (Acoustic) (Super Mario Bros.),ground bgm | super mario bros.,1,1,1.0000
+MERT,269,Underground BGM (Jazz Fusion) (Super Mario Bros.),underground bgm | super mario bros.,1,0,0.0000
+MERT,270,Underground BGM (Acoustic) (Super Mario Bros.),underground bgm | super mario bros.,1,0,0.0000
+MERT,286,Ground BGM (Rock 'n' Roll 1) (Super Mario World),ground bgm | super mario world,3,1,0.3333
+MERT,287,Ground BGM (Rock 'n' Roll 2) (Super Mario World),ground bgm | super mario world,3,1,0.3333
+MERT,288,Ground BGM (Ska) (Super Mario World),ground bgm | super mario world,3,0,0.0000
+MERT,289,Ground BGM (Country) (Super Mario World),ground bgm | super mario world,3,0,0.0000
+MERT,302,Flower Field BGM (Ska) (Super Mario World 2 Yoshi's Island),flower field bgm | super mario world 2 yoshi's island,1,0,0.0000
+MERT,303,Flower Field BGM (Jazz) (Super Mario World 2 Yoshi's Island),flower field bgm | super mario world 2 yoshi's island,1,0,0.0000
+MERT,305,Stage Boss (Rock 'n' Roll) (Super Mario World 2 Yoshi's Island),stage boss | super mario world 2 yoshi's island,1,0,0.0000
+MERT,306,Stage Boss (Jazz) (Super Mario World 2 Yoshi's Island),stage boss | super mario world 2 yoshi's island,1,1,1.0000
+MERT,309,Title Theme (Big Band) (Super Mario 64),title theme | super mario 64,1,0,0.0000
+MERT,310,Title Theme (Latin) (Super Mario 64),title theme | super mario 64,1,0,0.0000
+MERT,319,Yoshi's Song (Latin) (Yoshi's Story),yoshi s song | yoshi's story,1,0,0.0000
+MERT,320,Yoshi's Song (Bossa Nova) (Yoshi's Story),yoshi s song | yoshi's story,1,0,0.0000
+MERT,356,Beach Theme (Jazz) (Super Mario 3D Land),beach theme | super mario 3d land,1,0,0.0000
+MERT,357,Beach Theme (Bossa Nova) (Super Mario 3D Land),beach theme | super mario 3d land,1,0,0.0000
+MERT,364,Athletic Theme (Jazz) (Super Mario 3D World),athletic theme | super mario 3d world,1,1,1.0000
+MERT,365,Athletic Theme (Soul) (Super Mario 3D World),athletic theme | super mario 3d world,1,1,1.0000
+MERT,375,Steam Gardens (Rock) (Super Mario Odyssey),steam gardens | super mario odyssey,1,0,0.0000
+MERT,376,Steam Gardens (Soul) (Super Mario Odyssey),steam gardens | super mario odyssey,1,0,0.0000
+MERT,386,Rainbow Road (Lap 1) (Melody Only),rainbow road | mario kart world,6,0,0.0000
+MERT,389,Credits - Super Smash Bros.,credits super smash bros,2,0,0.0000
+MERT,390,Credits - Super Smash Bros. (Brawl),credits super smash bros,2,0,0.0000
+MERT,391,Credits - Super Smash Bros. (for 3DS / Wii U),credits super smash bros,2,0,0.0000
+MERT,469,Ground Theme - Super Mario Bros.,ground theme super mario bros,8,0,0.0000
+MERT,470,Ground Theme (Band Performance) - Super Mario Bros. (Bass),ground theme super mario bros,8,0,0.0000
+MERT,472,Main Theme - Luigi's Mansion,main theme luigi s mansion,1,0,0.0000
+MERT,473,Main Theme - Luigi's Mansion (Brawl),main theme luigi s mansion,1,0,0.0000
+MERT,477,Fever,fever,1,1,1.0000
+MERT,478,Fever (Brawl Mix),fever,1,1,1.0000
+MERT,479,Chill (Brawl),chill,1,0,0.0000
+MERT,480,Chill (for 3DS / Wii U),chill,1,0,0.0000
+MERT,481,Ground Theme (Band Performance) - Super Mario Bros. (Drums),ground theme super mario bros,8,0,0.0000
+MERT,486,Ground Theme (Band Performance) - Super Mario Bros. (Guitar),ground theme super mario bros,8,0,0.0000
+MERT,487,Ground Theme (Band Performance) - Super Mario Bros. (Trumpet),ground theme super mario bros,8,0,0.0000
+MERT,493,Ground Theme - Super Mario Bros. 2,ground theme super mario bros 2,1,0,0.0000
+MERT,495,Ground Theme - Super Mario Bros. 2,ground theme super mario bros 2,1,0,0.0000
+MERT,498,Ground Theme - Super Mario Bros. 3 (Melee),ground theme super mario bros 3,2,1,0.5000
+MERT,499,Ground Theme - Super Mario Bros. 3 (Melee) (Brawl Mix),ground theme super mario bros 3,2,1,0.5000
+MERT,500,Ground Theme - Super Mario Bros. 3,ground theme super mario bros 3,2,0,0.0000
+MERT,504,Airship Theme - Super Mario Bros. 3,airship theme super mario bros 3,1,1,1.0000
+MERT,506,Airship Theme - Super Mario Bros. 3 (Subspace Emissary Version),airship theme super mario bros 3,1,1,1.0000
+MERT,514,Main Theme - Super Mario 64,main theme super mario 64,1,1,1.0000
+MERT,515,Main Theme - Super Mario 64,main theme super mario 64,1,1,1.0000
+MERT,516,Ground Theme - Super Mario Bros. (64),ground theme super mario bros,8,0,0.0000
+MERT,517,Slide,slide,1,0,0.0000
+MERT,518,Slide,slide,1,0,0.0000
+MERT,519,Delfino Plaza,delfino plaza,1,0,0.0000
+MERT,520,Delfino Plaza,delfino plaza,1,0,0.0000
+MERT,524,Egg Planet,egg planet,1,1,1.0000
+MERT,525,Egg Planet,egg planet,1,1,1.0000
+MERT,527,Ground Theme - Super Mario Bros. (Melee),ground theme super mario bros,8,1,0.1250
+MERT,538,Ground Theme - Super Mario Bros. (Melee) (Brawl Mix),ground theme super mario bros,8,1,0.1250
+MERT,548,"Jump Up, Super Star! (Bass)",jump up super star,5,0,0.0000
+MERT,549,Ground Theme - Super Mario Bros. (Brawl),ground theme super mario bros,8,0,0.0000
+MERT,550,"Jump Up, Super Star! (Drums)",jump up super star,5,0,0.0000
+MERT,551,"Jump Up, Super Star! (Piano & Guitar)",jump up super star,5,0,0.0000
+MERT,552,"Jump Up, Super Star! (Trumpet)",jump up super star,5,2,0.4000
+MERT,553,"Jump Up, Super Star! (Vocals)",jump up super star,5,2,0.4000
+MERT,554,"Jump Up, Super Star!",jump up super star,5,0,0.0000
+MERT,585,Jungle Level (64),jungle level,2,1,0.5000
+MERT,586,Jungle Level (Melee),jungle level,2,1,0.5000
+MERT,587,Jungle Level (Brawl),jungle level,2,0,0.0000
+MERT,588,Jungle Level Ver. 2 (Brawl),jungle level ver 2,2,2,1.0000
+MERT,589,Jungle Level Ver. 2 (Brawl) (Short),jungle level ver 2,2,2,1.0000
+MERT,590,Jungle Level Ver. 2 (Subspace Emissary Version) (Brawl),jungle level ver 2,2,2,1.0000
+MERT,595,Donkey Kong Country Returns,donkey kong country returns,1,0,0.0000
+MERT,603,DK Rap,dk rap,1,1,1.0000
+MERT,604,DK Rap (Short),dk rap,1,1,1.0000
+MERT,606,Donkey Kong Country Returns (Vocals),donkey kong country returns,1,0,0.0000
+MERT,614,The Map Page / Bonus Level,the map page bonus level,1,0,0.0000
+MERT,615,The Map Page / Bonus Level,the map page bonus level,1,0,0.0000
+MERT,620,Dark World (Brawl),dark world,1,0,0.0000
+MERT,621,Dark World (for 3DS / Wii U),dark world,1,0,0.0000
+MERT,625,Hyrule Field Theme,hyrule field theme,1,0,0.0000
+MERT,626,Hyrule Field Theme,hyrule field theme,1,0,0.0000
+MERT,628,Overworld Theme - The Legend of Zelda,overworld theme the legend of zelda,3,0,0.0000
+MERT,631,Gerudo Valley,gerudo valley,1,0,0.0000
+MERT,632,Gerudo Valley,gerudo valley,1,0,0.0000
+MERT,633,Termina Field,termina field,1,0,0.0000
+MERT,634,Termina Field,termina field,1,0,0.0000
+MERT,638,Molgera,molgera,1,0,0.0000
+MERT,639,Overworld Theme - The Legend of Zelda (64),overworld theme the legend of zelda,3,0,0.0000
+MERT,640,Molgera,molgera,1,0,0.0000
+MERT,643,Midna's Lament,midna s lament,1,0,0.0000
+MERT,644,Midna's Lament,midna s lament,1,0,0.0000
+MERT,647,Ballad of the Goddess,ballad of the goddess,1,0,0.0000
+MERT,648,Ballad of the Goddess,ballad of the goddess,1,0,0.0000
+MERT,650,Overworld Theme - The Legend of Zelda (Melee),overworld theme the legend of zelda,3,1,0.3333
+MERT,660,Overworld Theme - The Legend of Zelda (Brawl),overworld theme the legend of zelda,3,1,0.3333
+MERT,669,Vs. Ridley,vs ridley,1,1,1.0000
+MERT,670,Vs. Ridley (Brawl),vs ridley,1,0,0.0000
+MERT,673,Opening/Menu - Metroid Prime,opening menu metroid prime,1,1,1.0000
+MERT,674,Opening/Menu - Metroid Prime (Subspace Emissary Version),opening menu metroid prime,1,1,1.0000
+MERT,676,Brinstar (64),brinstar,2,0,0.0000
+MERT,687,Brinstar / Samus Appearance Jingle / Title,brinstar samus appearance jingle title,1,1,1.0000
+MERT,689,Brinstar / Samus Appearance Jingle / Title (Short),brinstar samus appearance jingle title,1,0,0.0000
+MERT,690,Brinstar (Brawl),brinstar,2,1,0.5000
+MERT,691,Brinstar (Brawl) (Subspace Emissary Version),brinstar,2,1,0.5000
+MERT,692,Brinstar Depths,brinstar depths,2,0,0.0000
+MERT,693,Brinstar Depths (Melee) (Brawl Mix),brinstar depths,2,1,0.5000
+MERT,694,Brinstar Depths (Melee),brinstar depths,2,1,0.5000
+MERT,698,Main Theme - Yoshi's New Island,main theme yoshi s new island,1,0,0.0000
+MERT,699,Main Theme - Yoshi's New Island,main theme yoshi s new island,1,0,0.0000
+MERT,701,Main Theme - Yoshi's Woolly World,main theme yoshi s woolly world,1,0,0.0000
+MERT,702,Main Theme - Yoshi's Woolly World,main theme yoshi s woolly world,1,0,0.0000
+MERT,703,Yoshi's Island (Brawl),yoshi s island,1,0,0.0000
+MERT,704,Yoshi's Island (for 3DS / Wii U),yoshi s island,1,0,0.0000
+MERT,708,Yoshi's Story (64),yoshi s story,1,0,0.0000
+MERT,709,Yoshi's Story (Melee),yoshi s story,1,0,0.0000
+MERT,711,Green Greens (Melee),green greens,2,0,0.0000
+MERT,712,Butter Building (for 3DS / Wii U),butter building,1,0,0.0000
+MERT,713,Gourmet Race (Brawl),gourmet race,2,0,0.0000
+MERT,714,Gourmet Race (64),gourmet race,2,0,0.0000
+MERT,715,Gourmet Race (Melee),gourmet race,2,0,0.0000
+MERT,722,Green Greens (for 3DS / Wii U),green greens,2,0,0.0000
+MERT,728,Forest/Nature Area,forest nature area,1,0,0.0000
+MERT,729,Forest/Nature Area,forest nature area,1,1,1.0000
+MERT,744,King Dedede's Theme (Brawl),king dedede s theme,1,0,0.0000
+MERT,746,Green Greens,green greens,2,0,0.0000
+MERT,750,King Dedede's Theme (for 3DS / Wii U),king dedede s theme,1,0,0.0000
+MERT,754,Butter Building (Brawl),butter building,1,0,0.0000
+MERT,768,Main Theme - Star Fox 64 (64),main theme star fox 64,2,0,0.0000
+MERT,769,Main Theme - Star Fox 64 (Melee),main theme star fox 64,2,0,0.0000
+MERT,770,Main Theme - Star Fox 64 (Brawl),main theme star fox 64,2,0,0.0000
+MERT,771,Star Wolf,star wolf,1,0,0.0000
+MERT,772,Star Wolf (Brawl),star wolf,1,0,0.0000
+MERT,773,Main Theme - Pokémon Red & Pokémon Blue (64),main theme pokémon red pokémon blue,2,0,0.0000
+MERT,775,Battle! (Wild Pokémon) - Pokémon Diamond / Pokémon Pearl,battle wild pokémon pokémon diamond pokémon pearl,1,0,0.0000
+MERT,776,Battle! (Wild Pokémon) - Pokémon Diamond / Pokémon Pearl,battle wild pokémon pokémon diamond pokémon pearl,1,0,0.0000
+MERT,784,Main Theme - Pokémon Red & Pokémon Blue (Melee),main theme pokémon red pokémon blue,2,1,0.5000
+MERT,795,Main Theme - Pokémon Red & Pokémon Blue (Brawl),main theme pokémon red pokémon blue,2,0,0.0000
+MERT,807,Mute City,mute city,3,0,0.0000
+MERT,816,Fire Field,fire field,1,0,0.0000
+MERT,817,Fire Field,fire field,1,1,1.0000
+MERT,818,Mute City (Melee),mute city,3,0,0.0000
+MERT,825,Mute City (Brawl),mute city,3,0,0.0000
+MERT,826,Mute City (for 3DS / Wii U),mute city,3,0,0.0000
+MERT,827,Big Blue,big blue,2,0,0.0000
+MERT,828,Big Blue,big blue,2,0,0.0000
+MERT,829,Big Blue (Melee),big blue,2,0,0.0000
+MERT,830,Sand Ocean,sand ocean,1,0,0.0000
+MERT,831,Sand Ocean,sand ocean,1,0,0.0000
+MERT,832,Pollyanna (I Believe in You),pollyanna i believe in you,1,1,1.0000
+MERT,833,Fourside,fourside,1,0,0.0000
+MERT,834,Fourside (Melee),fourside,1,0,0.0000
+MERT,840,Pollyanna (I Believe in You) (Short),pollyanna i believe in you,1,1,1.0000
+MERT,842,Magicant,magicant,1,0,0.0000
+MERT,843,Magicant (for 3DS / Wii U),magicant,1,0,0.0000
+MERT,844,Bein' Friends,bein friends,1,1,1.0000
+MERT,845,Bein' Friends (Brawl Mix),bein friends,1,1,1.0000
+MERT,864,Crimean Army Sortie,crimean army sortie,1,1,1.0000
+MERT,865,Crimean Army Sortie (Short),crimean army sortie,1,1,1.0000
+MERT,876,Id (Purpose),id purpose,1,0,0.0000
+MERT,877,Id (Purpose),id purpose,1,0,0.0000
+MERT,878,Lost in Thoughts All Alone,lost in thoughts all alone,3,0,0.0000
+MERT,879,Lost in Thoughts All Alone (JP),lost in thoughts all alone,3,2,0.6667
+MERT,880,Lost in Thoughts All Alone,lost in thoughts all alone,3,1,0.3333
+MERT,882,Lost in Thoughts All Alone (for 3DS / Wii U),lost in thoughts all alone,3,0,0.0000
+MERT,886,Fire Emblem: Three Houses Main Theme (JP),fire emblem three houses main theme,1,1,1.0000
+MERT,887,Fire Emblem: Three Houses Main Theme,fire emblem three houses main theme,1,1,1.0000
+MERT,892,Story 5 Meeting (Brawl Mix),story 5 meeting,1,1,1.0000
+MERT,896,The Edge of Dawn (Seasons of Warefare) (JP),the edge of dawn seasons of warefare,1,1,1.0000
+MERT,897,The Edge of Dawn (Seasons of Warefare),the edge of dawn seasons of warefare,1,1,1.0000
+MERT,898,Story 5 Meeting,story 5 meeting,1,1,1.0000
+MERT,906,Wrath of the Reset Bomb,wrath of the reset bomb,1,0,0.0000
+MERT,907,Wrath of the Reset Bomb,wrath of the reset bomb,1,0,0.0000
+MERT,923,Ashley's Song (JP) (Brawl),ashley s song,2,1,0.5000
+MERT,924,Ashley's Song,ashley s song,2,1,0.5000
+MERT,925,Ashley's Song (JP) (for 3DS / Wii U),ashley s song,2,0,0.0000
+MERT,926,Mike's Song (JP),mike s song,1,1,1.0000
+MERT,927,Mike's Song,mike s song,1,1,1.0000
+MERT,928,Mona Pizza's Song (JP),mona pizza s song,1,1,1.0000
+MERT,929,Mona Pizza's Song,mona pizza s song,1,1,1.0000
+MERT,930,Main Theme - Pikmin,main theme pikmin,1,0,0.0000
+MERT,932,Garden of Hope,garden of hope,1,0,0.0000
+MERT,933,Garden of Hope,garden of hope,1,0,0.0000
+MERT,939,Main Theme - Pikmin,main theme pikmin,1,0,0.0000
+MERT,960,Title Theme - Animal Crossing: Wild World,title theme animal crossing wild world,1,0,0.0000
+MERT,961,Title Theme - Animal Crossing: Wild World (Brawl),title theme animal crossing wild world,1,0,0.0000
+MERT,977,Minor Circuit,minor circuit,1,0,0.0000
+MERT,978,Minor Circuit,minor circuit,1,0,0.0000
+MERT,1009,Splattack!,splattack,1,0,0.0000
+MERT,1010,Now or Never! - Splatoon 2,now or never splatoon 2,1,0,0.0000
+MERT,1012,Now or Never! (Splatfest Version) - Splatoon,now or never splatoon,1,0,0.0000
+MERT,1013,Now or Never! (Splatfest Version) - Splatoon 2,now or never splatoon 2,1,0,0.0000
+MERT,1015,Splattack!,splattack,1,0,0.0000
+MERT,1034,Now or Never! - Splatoon,now or never splatoon,1,0,0.0000
+MERT,1039,Theme of Solid Snake,theme of solid snake,1,0,0.0000
+MERT,1040,Theme of Solid Snake,theme of solid snake,1,0,0.0000
+MERT,1044,Snake Eater,snake eater,1,1,1.0000
+MERT,1045,Snake Eater (Instrumental),snake eater,1,1,1.0000
+MERT,1113,E. Honda Stage Type A,e honda stage type a,1,1,1.0000
+MERT,1114,E. Honda Stage Type A (Pinch),e honda stage type a,1,1,1.0000
+MERT,1115,Chun-Li Stage Type A,chun li stage type a,1,1,1.0000
+MERT,1116,Chun-Li Stage Type A (Pinch),chun li stage type a,1,0,0.0000
+MERT,1117,Blanka Stage Type A,blanka stage type a,1,1,1.0000
+MERT,1118,Blanka Stage Type A (Pinch),blanka stage type a,1,1,1.0000
+MERT,1119,Zangief Stage Type A,zangief stage type a,1,1,1.0000
+MERT,1120,Zangief Stage Type A (Pinch),zangief stage type a,1,1,1.0000
+MERT,1121,Guile Stage Type A,guile stage type a,1,1,1.0000
+MERT,1122,Guile Stage Type A (Pinch),guile stage type a,1,1,1.0000
+MERT,1124,Dhalsim Stage Type A,dhalsim stage type a,1,1,1.0000
+MERT,1125,Dhalsim Stage Type A (Pinch),dhalsim stage type a,1,1,1.0000
+MERT,1126,Balrog Stage Type A,balrog stage type a,1,1,1.0000
+MERT,1127,Balrog Stage Type A (Pinch),balrog stage type a,1,1,1.0000
+MERT,1128,Vega Stage Type A,vega stage type a,1,1,1.0000
+MERT,1129,Vega Stage Type A (Pinch),vega stage type a,1,1,1.0000
+MERT,1130,Sagat Stage Type A,sagat stage type a,1,1,1.0000
+MERT,1131,Sagat Stage Type A (Pinch),sagat stage type a,1,1,1.0000
+MERT,1132,M. Bison Stage Type A,m bison stage type a,1,1,1.0000
+MERT,1133,M. Bison Stage Type A (Pinch),m bison stage type a,1,1,1.0000
+MERT,1135,T. Hawk Stage Type A,t hawk stage type a,1,0,0.0000
+MERT,1136,T. Hawk Stage Type A (Pinch),t hawk stage type a,1,1,1.0000
+MERT,1137,Fei Long Stage Type A,fei long stage type a,1,1,1.0000
+MERT,1138,Fei Long Stage Type A (Pinch),fei long stage type a,1,1,1.0000
+MERT,1140,Cammy Stage Type A,cammy stage type a,1,1,1.0000
+MERT,1141,Cammy Stage Type A (Pinch),cammy stage type a,1,1,1.0000
+MERT,1142,Ryu Stage Type B,ryu stage type b,1,1,1.0000
+MERT,1144,Ryu Stage Type B (Pinch),ryu stage type b,1,1,1.0000
+MERT,1145,Ken Stage Type B,ken stage type b,1,0,0.0000
+MERT,1146,Ken Stage Type B (Pinch),ken stage type b,1,0,0.0000
+MERT,1147,E. Honda Stage Type B,e honda stage type b,1,1,1.0000
+MERT,1148,E. Honda Stage Type B (Pinch),e honda stage type b,1,1,1.0000
+MERT,1149,Chun-Li Stage Type B,chun li stage type b,1,1,1.0000
+MERT,1150,Chun-Li Stage Type B (Pinch),chun li stage type b,1,0,0.0000
+MERT,1151,Blanka Stage Type B,blanka stage type b,1,1,1.0000
+MERT,1152,Blanka Stage Type B (Pinch),blanka stage type b,1,1,1.0000
+MERT,1153,Zangief Stage Type B,zangief stage type b,1,1,1.0000
+MERT,1154,Zangief Stage Type B (Pinch),zangief stage type b,1,1,1.0000
+MERT,1155,Guile Stage Type B,guile stage type b,1,1,1.0000
+MERT,1156,Guile Stage Type B (Pinch),guile stage type b,1,1,1.0000
+MERT,1157,Dhalsim Stage Type B,dhalsim stage type b,1,1,1.0000
+MERT,1158,Dhalsim Stage Type B (Pinch),dhalsim stage type b,1,1,1.0000
+MERT,1159,Balrog Stage Type B,balrog stage type b,1,1,1.0000
+MERT,1160,Balrog Stage Type B (Pinch),balrog stage type b,1,1,1.0000
+MERT,1161,Vega Stage Type B,vega stage type b,1,0,0.0000
+MERT,1162,Vega Stage Type B (Pinch),vega stage type b,1,0,0.0000
+MERT,1164,Ryu Stage Type A,ryu stage type a,1,0,0.0000
+MERT,1165,M. Bison Stage Type B,m bison stage type b,1,0,0.0000
+MERT,1166,M. Bison Stage Type B (Pinch),m bison stage type b,1,1,1.0000
+MERT,1168,Fei Long Stage Type B,fei long stage type b,1,0,0.0000
+MERT,1169,Fei Long Stage Type B (Pinch),fei long stage type b,1,1,1.0000
+MERT,1171,Cammy Stage Type B,cammy stage type b,1,1,1.0000
+MERT,1172,Ryu Stage Type A (Pinch),ryu stage type a,1,0,0.0000
+MERT,1173,Cammy Stage Type B (Pinch),cammy stage type b,1,1,1.0000
+MERT,1174,Ken Stage Type A,ken stage type a,1,1,1.0000
+MERT,1175,Ken Stage Type A (Pinch),ken stage type a,1,0,0.0000
+MERT,1198,Vampire Killer,vampire killer,1,0,0.0000
+MERT,1209,Vampire Killer,vampire killer,1,1,1.0000
+MERT,1232,Duck Hunt Medley,duck hunt medley,1,0,0.0000
+MERT,1233,Ice Climber (Brawl),ice climber,1,0,0.0000
+MERT,1244,Wrecking Crew Medley,wrecking crew medley,1,0,0.0000
+MERT,1247,Wrecking Crew Medley (for 3DS / Wii U),wrecking crew medley,1,0,0.0000
+MERT,1252,Famicom Medley (Brawl),famicom medley,1,0,0.0000
+MERT,1253,Famicom Medley,famicom medley,1,1,1.0000
+MERT,1255,Duck Hunt Medley (for 3DS / Wii U),duck hunt medley,1,0,0.0000
+MERT,1262,Light Plane,light plane,3,0,0.0000
+MERT,1263,Light Plane,light plane,3,0,0.0000
+MERT,1264,Light Plane (for 3DS / Wii U),light plane,3,1,0.3333
+MERT,1265,Light Plane (Vocal Mix) (for 3DS / Wii U),light plane,3,1,0.3333
+MERT,1277,Balloon Trip (Brawl),balloon trip,1,0,0.0000
+MERT,1282,Electroplankton,electroplankton,1,0,0.0000
+MERT,1283,Electroplankton,electroplankton,1,0,0.0000
+MERT,1284,Bathtime Theme,bathtime theme,2,0,0.0000
+MERT,1285,Bathtime Theme (for 3DS / Wii U),bathtime theme,2,1,0.5000
+MERT,1286,Bathtime Theme (Vocal Mix) (for 3DS / Wii U),bathtime theme,2,1,0.5000
+MERT,1288,Balloon Trip (for 3DS / Wii U),balloon trip,1,0,0.0000
+MERT,1294,Wii Shop Channel,wii shop channel,1,0,0.0000
+MERT,1295,Wii Shop Channel,wii shop channel,1,0,0.0000
+MERT,1317,Afternoon on the Island,afternoon on the island,1,0,0.0000
+MERT,1318,Afternoon on the Island (for 3DS / Wii U),afternoon on the island,1,0,0.0000
+MERT,1320,Ice Climber (Melee) (Brawl Mix),ice climber,1,0,0.0000
+MERT,1330,Aria of the Soul,aria of the soul,1,0,0.0000
+MERT,1331,Aria of the Soul (Unused),aria of the soul,1,0,0.0000
+MERT,1332,Beneath the Mask,beneath the mask,1,0,0.0000
+MERT,1333,Beneath the Mask (Unused),beneath the mask,1,0,0.0000
+MERT,1380,Kurikinton - FATAL FURY 2,kurikinton fatal fury 2,1,0,0.0000
+MERT,1391,Kurikinton - FATAL FURY 2,kurikinton fatal fury 2,1,0,0.0000
+MERT,1472,Persona 3: After the Battle,persona 3 after the battle,1,1,1.0000
+MERT,1473,Persona 3: After the Battle,persona 3 after the battle,1,1,1.0000
+MERT,1474,Persona 4: Period,persona 4 period,1,1,1.0000
+MERT,1475,Persona 4: Period,persona 4 period,1,1,1.0000
+MERT,1476,Persona 5: Triumph,persona 5 triumph,1,1,1.0000
+MERT,1477,Persona 5: Triumph,persona 5 triumph,1,1,1.0000
+MFCC,1,Title Theme,title theme | mario kart world,2,2,1.0000
+MFCC,2,Title Theme (Loop),title theme | mario kart world,2,2,1.0000
+MFCC,3,Title Theme (Extended),title theme | mario kart world,2,2,1.0000
+MFCC,4,Mario Bros. Circuit (Medley),mario bros circuit | mario kart world,3,3,1.0000
+MFCC,5,Mario Bros. Circuit (Intro),mario bros circuit | mario kart world,3,1,0.3333
+MFCC,6,Mario Bros. Circuit,mario bros circuit | mario kart world,3,2,0.6667
+MFCC,7,Mario Bros. Circuit (Final Lap),mario bros circuit | mario kart world,3,2,0.6667
+MFCC,8,Crown City (Medley),crown city | mario kart world,3,3,1.0000
+MFCC,9,Crown City (Intro),crown city | mario kart world,3,1,0.3333
+MFCC,10,Crown City,crown city | mario kart world,3,2,0.6667
+MFCC,11,Crown City (Final Lap),crown city | mario kart world,3,2,0.6667
+MFCC,12,Whistlestop Summit (Medley),whistlestop summit | mario kart world,3,1,0.3333
+MFCC,13,Whistlestop Summit (Intro),whistlestop summit | mario kart world,3,0,0.0000
+MFCC,14,Whistlestop Summit,whistlestop summit | mario kart world,3,2,0.6667
+MFCC,15,Whistlestop Summit (Final Lap),whistlestop summit | mario kart world,3,2,0.6667
+MFCC,16,DK Spaceport (Medley),dk spaceport | mario kart world,3,3,1.0000
+MFCC,17,DK Spaceport (Medley) (v2),dk spaceport | mario kart world,3,3,1.0000
+MFCC,18,DK Spaceport (Intro),dk spaceport | mario kart world,3,3,1.0000
+MFCC,19,DK Spaceport,dk spaceport | mario kart world,3,3,1.0000
+MFCC,20,Desert Hills (Medley),desert hills | mario kart world,4,2,0.5000
+MFCC,21,Desert Hills (Intro),desert hills | mario kart world,4,1,0.2500
+MFCC,22,Desert Hills (Intro) (Knockout Tour),desert hills | mario kart world,4,1,0.2500
+MFCC,23,Desert Hills,desert hills | mario kart world,4,2,0.5000
+MFCC,24,Desert Hills (Final Lap),desert hills | mario kart world,4,2,0.5000
+MFCC,25,Shy Guy Bazaar (Medley),shy guy bazaar | mario kart world,4,2,0.5000
+MFCC,26,Shy Guy Bazaar (Intro),shy guy bazaar | mario kart world,4,0,0.0000
+MFCC,27,Shy Guy Bazaar (Intro) (Knockout Tour),shy guy bazaar | mario kart world,4,0,0.0000
+MFCC,28,Shy Guy Bazaar,shy guy bazaar | mario kart world,4,2,0.5000
+MFCC,29,Shy Guy Bazaar (Final Lap),shy guy bazaar | mario kart world,4,2,0.5000
+MFCC,30,Wario Stadium (Medley),wario stadium | mario kart world,3,2,0.6667
+MFCC,31,Wario Stadium (Intro),wario stadium | mario kart world,3,0,0.0000
+MFCC,32,Wario Stadium,wario stadium | mario kart world,3,2,0.6667
+MFCC,33,Wario Stadium (Final Lap),wario stadium | mario kart world,3,2,0.6667
+MFCC,34,Airship Fortress (Medley),airship fortress | mario kart world,4,1,0.2500
+MFCC,35,Airship Fortress (Intro),airship fortress | mario kart world,4,0,0.0000
+MFCC,36,Airship Fortress (Intro) (Knockout Tour),airship fortress | mario kart world,4,1,0.2500
+MFCC,37,Airship Fortress,airship fortress | mario kart world,4,1,0.2500
+MFCC,38,Airship Fortress (Final Lap),airship fortress | mario kart world,4,1,0.2500
+MFCC,39,DK Pass (Medley),dk pass | mario kart world,3,3,1.0000
+MFCC,40,DK Pass (Intro),dk pass | mario kart world,3,0,0.0000
+MFCC,41,DK Pass,dk pass | mario kart world,3,2,0.6667
+MFCC,42,DK Pass (Final Lap),dk pass | mario kart world,3,2,0.6667
+MFCC,43,Starview Peak (Medley),starview peak | mario kart world,5,5,1.0000
+MFCC,44,Starview Peak (Intro),starview peak | mario kart world,5,1,0.2000
+MFCC,45,Starview Peak,starview peak | mario kart world,5,4,0.8000
+MFCC,46,Starview Peak (On the Water),starview peak | mario kart world,5,4,0.8000
+MFCC,47,Starview Peak (Final Lap),starview peak | mario kart world,5,4,0.8000
+MFCC,48,Starview Peak (On the Water) (Final Lap),starview peak | mario kart world,5,4,0.8000
+MFCC,49,Sky-High Sundae (Medley),sky high sundae | mario kart world,4,4,1.0000
+MFCC,50,Sky-High Sundae (Intro),sky high sundae | mario kart world,4,2,0.5000
+MFCC,51,Sky-High Sundae (Intro) (Knockout Tour),sky high sundae | mario kart world,4,1,0.2500
+MFCC,52,Sky-High Sundae,sky high sundae | mario kart world,4,2,0.5000
+MFCC,53,Sky-High Sundae (Final Lap),sky high sundae | mario kart world,4,2,0.5000
+MFCC,54,Wario Shipyard (Medley),wario shipyard | mario kart world,3,3,1.0000
+MFCC,55,Wario Shipyard (Intro),wario shipyard | mario kart world,3,1,0.3333
+MFCC,56,Wario Shipyard,wario shipyard | mario kart world,3,1,0.3333
+MFCC,57,Wario Shipyard (Final Lap),wario shipyard | mario kart world,3,1,0.3333
+MFCC,58,Koopa Troopa Beach (Medley),koopa troopa beach | mario kart world,3,0,0.0000
+MFCC,59,Koopa Troopa Beach (Intro),koopa troopa beach | mario kart world,3,0,0.0000
+MFCC,60,Koopa Troopa Beach,koopa troopa beach | mario kart world,3,1,0.3333
+MFCC,61,Koopa Troopa Beach (Final Lap),koopa troopa beach | mario kart world,3,1,0.3333
+MFCC,62,Faraway Oasis (Medley),faraway oasis | mario kart world,3,2,0.6667
+MFCC,63,Faraway Oasis (Intro),faraway oasis | mario kart world,3,0,0.0000
+MFCC,64,Faraway Oasis,faraway oasis | mario kart world,3,2,0.6667
+MFCC,65,Faraway Oasis (Final Lap),faraway oasis | mario kart world,3,2,0.6667
+MFCC,66,Peach Stadium (Medley),peach stadium | mario kart world,3,3,1.0000
+MFCC,67,Peach Stadium (Intro),peach stadium | mario kart world,3,3,1.0000
+MFCC,68,Peach Stadium,peach stadium | mario kart world,3,2,0.6667
+MFCC,69,Peach Stadium (Final Lap),peach stadium | mario kart world,3,1,0.3333
+MFCC,70,Peach Beach (Medley),peach beach | mario kart world,4,4,1.0000
+MFCC,71,Peach Beach (Intro),peach beach | mario kart world,4,4,1.0000
+MFCC,72,Peach Beach (Intro) (Knockout Tour),peach beach | mario kart world,4,4,1.0000
+MFCC,73,Peach Beach,peach beach | mario kart world,4,4,1.0000
+MFCC,74,Peach Beach (Final Lap),peach beach | mario kart world,4,4,1.0000
+MFCC,75,Salty Salty Speedway (Medley),salty salty speedway | mario kart world,3,3,1.0000
+MFCC,76,Salty Salty Speedway (Intro),salty salty speedway | mario kart world,3,1,0.3333
+MFCC,77,Salty Salty Speedway,salty salty speedway | mario kart world,3,2,0.6667
+MFCC,78,Salty Salty Speedway (Final Lap),salty salty speedway | mario kart world,3,2,0.6667
+MFCC,79,Dino Dino Jungle (Medley),dino dino jungle | mario kart world,3,1,0.3333
+MFCC,80,Dino Dino Jungle (Intro),dino dino jungle | mario kart world,3,1,0.3333
+MFCC,81,Dino Dino Jungle,dino dino jungle | mario kart world,3,1,0.3333
+MFCC,82,Dino Dino Jungle (Final Lap),dino dino jungle | mario kart world,3,1,0.3333
+MFCC,83,Great ? Block Ruins (Medley),great block ruins | mario kart world,3,3,1.0000
+MFCC,84,Great ? Block Ruins (Intro),great block ruins | mario kart world,3,1,0.3333
+MFCC,85,Great ? Block Ruins,great block ruins | mario kart world,3,2,0.6667
+MFCC,86,Great ? Block Ruins (Final Lap),great block ruins | mario kart world,3,2,0.6667
+MFCC,87,Cheep Cheep Falls (Medley),cheep cheep falls | mario kart world,3,3,1.0000
+MFCC,88,Cheep Cheep Falls (Intro),cheep cheep falls | mario kart world,3,3,1.0000
+MFCC,89,Cheep Cheep Falls,cheep cheep falls | mario kart world,3,3,1.0000
+MFCC,90,Cheep Cheep Falls (Final Lap),cheep cheep falls | mario kart world,3,3,1.0000
+MFCC,91,Dandelion Depths (Medley),dandelion depths | mario kart world,3,2,0.6667
+MFCC,92,Dandelion Depths (Intro),dandelion depths | mario kart world,3,1,0.3333
+MFCC,93,Dandelion Depths,dandelion depths | mario kart world,3,2,0.6667
+MFCC,94,Dandelion Depths (Final Lap),dandelion depths | mario kart world,3,1,0.3333
+MFCC,95,Boo Cinema (Medley),boo cinema | mario kart world,6,2,0.3333
+MFCC,96,Boo Cinema (Intro),boo cinema | mario kart world,6,1,0.1667
+MFCC,97,Boo Cinema (Intro) (Knockout Tour),boo cinema | mario kart world,6,1,0.1667
+MFCC,98,Boo Cinema,boo cinema | mario kart world,6,1,0.1667
+MFCC,99,Boo Cinema (Inside the Screen),boo cinema | mario kart world,6,2,0.3333
+MFCC,100,Boo Cinema (Final Lap),boo cinema | mario kart world,6,1,0.1667
+MFCC,101,Boo Cinema (Inside the Screen) (Final Lap),boo cinema | mario kart world,6,2,0.3333
+MFCC,102,Dry Bones Burnout (Medley),dry bones burnout | mario kart world,3,3,1.0000
+MFCC,103,Dry Bones Burnout (Intro),dry bones burnout | mario kart world,3,2,0.6667
+MFCC,104,Dry Bones Burnout,dry bones burnout | mario kart world,3,2,0.6667
+MFCC,105,Dry Bones Burnout (Final Lap),dry bones burnout | mario kart world,3,2,0.6667
+MFCC,106,Moo Moo Meadows (Medley),moo moo meadows | mario kart world,3,3,1.0000
+MFCC,107,Moo Moo Meadows (Intro),moo moo meadows | mario kart world,3,1,0.3333
+MFCC,108,Moo Moo Meadows,moo moo meadows | mario kart world,3,2,0.6667
+MFCC,109,Moo Moo Meadows (Final Lap),moo moo meadows | mario kart world,3,2,0.6667
+MFCC,110,Choco Mountain (Medley),choco mountain | mario kart world,3,3,1.0000
+MFCC,111,Choco Mountain (Intro),choco mountain | mario kart world,3,3,1.0000
+MFCC,112,Choco Mountain,choco mountain | mario kart world,3,3,1.0000
+MFCC,113,Choco Mountain (Final Lap),choco mountain | mario kart world,3,3,1.0000
+MFCC,114,Toad's Factory (Medley),toad s factory | mario kart world,4,0,0.0000
+MFCC,115,Toad's Factory (Intro),toad s factory | mario kart world,4,1,0.2500
+MFCC,116,Toad's Factory (Intro) (Knockout Tour),toad s factory | mario kart world,4,1,0.2500
+MFCC,117,Toad's Factory,toad s factory | mario kart world,4,1,0.2500
+MFCC,118,Toad's Factory (Final Lap),toad s factory | mario kart world,4,1,0.2500
+MFCC,119,Bowser's Castle (Medley),bowser s castle | mario kart world,4,2,0.5000
+MFCC,120,Bowser's Castle (Intro),bowser s castle | mario kart world,4,2,0.5000
+MFCC,121,Bowser's Castle (Intro) (Knockout Tour),bowser s castle | mario kart world,4,1,0.2500
+MFCC,122,Bowser's Castle,bowser s castle | mario kart world,4,2,0.5000
+MFCC,123,Bowser's Castle (Final Lap),bowser s castle | mario kart world,4,2,0.5000
+MFCC,124,Acorn Heights (Medley),acorn heights | mario kart world,3,2,0.6667
+MFCC,125,Acorn Heights (Intro),acorn heights | mario kart world,3,2,0.6667
+MFCC,126,Acorn Heights,acorn heights | mario kart world,3,2,0.6667
+MFCC,127,Acorn Heights (Final Lap),acorn heights | mario kart world,3,2,0.6667
+MFCC,128,Mario Circuit (Medley),mario circuit | mario kart world,3,1,0.3333
+MFCC,129,Mario Circuit (Intro),mario circuit | mario kart world,3,1,0.3333
+MFCC,130,Mario Circuit,mario circuit | mario kart world,3,1,0.3333
+MFCC,131,Mario Circuit (Final Lap),mario circuit | mario kart world,3,1,0.3333
+MFCC,132,Rainbow Road (Medley),rainbow road | mario kart world,6,1,0.1667
+MFCC,134,Rainbow Road,rainbow road | mario kart world,6,1,0.1667
+MFCC,135,Rainbow Road (Lap 2 Intro),rainbow road | mario kart world,6,0,0.0000
+MFCC,136,Rainbow Road (On the Water),rainbow road | mario kart world,6,0,0.0000
+MFCC,137,Rainbow Road (Space Station),rainbow road | mario kart world,6,0,0.0000
+MFCC,138,Rainbow Road (Finale),rainbow road | mario kart world,6,0,0.0000
+MFCC,149,Victory Lap,victory lap | mario kart world,1,1,1.0000
+MFCC,150,Victory Lap (Rainbow Road),victory lap | mario kart world,1,1,1.0000
+MFCC,159,Title Screen (Fusion) (Super Mario Kart),title screen | super mario kart,1,0,0.0000
+MFCC,160,Title Screen (Latin Jazz) (Super Mario Kart),title screen | super mario kart,1,0,0.0000
+MFCC,164,Choco Island (Samba) (Super Mario Kart),choco island | super mario kart,1,1,1.0000
+MFCC,165,Choco Island (Bossa Nova) (Super Mario Kart),choco island | super mario kart,1,1,1.0000
+MFCC,173,Koopa Troopa Beach (Rock) (Mario Kart 64),koopa troopa beach | mario kart 64,1,0,0.0000
+MFCC,174,Koopa Troopa Beach (Electro) (Mario Kart 64),koopa troopa beach | mario kart 64,1,0,0.0000
+MFCC,177,Frappe Snowland (Jazz Fusion) (Mario Kart 64),frappe snowland | mario kart 64,1,0,0.0000
+MFCC,178,Frappe Snowland (Soul) (Mario Kart 64),frappe snowland | mario kart 64,1,0,0.0000
+MFCC,203,Waluigi Pinball (Rock) (Mario Kart DS),waluigi pinball | mario kart ds,1,0,0.0000
+MFCC,204,Waluigi Pinball (Funk) (Mario Kart DS),waluigi pinball | mario kart ds,1,0,0.0000
+MFCC,215,Daisy Circuit (Acoustic) (Mario Kart Wii),daisy circuit | mario kart wii,1,0,0.0000
+MFCC,216,Daisy Circuit (Electro) (Mario Kart Wii),daisy circuit | mario kart wii,1,0,0.0000
+MFCC,232,Mario Kart 8 (Jazz Fusion 1) (Mario Kart 8 Deluxe),mario kart 8 | mario kart 8 deluxe,1,0,0.0000
+MFCC,233,Mario Kart 8 (Jazz Fusion 2) (Mario Kart 8 Deluxe),mario kart 8 | mario kart 8 deluxe,1,0,0.0000
+MFCC,235,Sweet Sweet Canyon (Electro) (Mario Kart 8 Deluxe),sweet sweet canyon | mario kart 8 deluxe,1,0,0.0000
+MFCC,236,Sweet Sweet Canyon (Jazz) (Mario Kart 8 Deluxe),sweet sweet canyon | mario kart 8 deluxe,1,0,0.0000
+MFCC,239,Toad Harbor (Rock) (Mario Kart 8 Deluxe),toad harbor | mario kart 8 deluxe,1,0,0.0000
+MFCC,240,Toad Harbor (Electro) (Mario Kart 8 Deluxe),toad harbor | mario kart 8 deluxe,1,0,0.0000
+MFCC,243,Sunshine Airport (Lounge Pop) (Mario Kart 8 Deluxe),sunshine airport | mario kart 8 deluxe,1,0,0.0000
+MFCC,244,Sunshine Airport (Electro) (Mario Kart 8 Deluxe),sunshine airport | mario kart 8 deluxe,1,0,0.0000
+MFCC,245,Dolphin Shoals (Jazz Fusion) (Mario Kart 8 Deluxe),dolphin shoals | mario kart 8 deluxe,1,0,0.0000
+MFCC,246,Dolphin Shoals (Electro) (Mario Kart 8 Deluxe),dolphin shoals | mario kart 8 deluxe,1,0,0.0000
+MFCC,267,Ground BGM (Latin) (Super Mario Bros.),ground bgm | super mario bros.,1,0,0.0000
+MFCC,268,Ground BGM (Acoustic) (Super Mario Bros.),ground bgm | super mario bros.,1,0,0.0000
+MFCC,269,Underground BGM (Jazz Fusion) (Super Mario Bros.),underground bgm | super mario bros.,1,0,0.0000
+MFCC,270,Underground BGM (Acoustic) (Super Mario Bros.),underground bgm | super mario bros.,1,0,0.0000
+MFCC,286,Ground BGM (Rock 'n' Roll 1) (Super Mario World),ground bgm | super mario world,3,1,0.3333
+MFCC,287,Ground BGM (Rock 'n' Roll 2) (Super Mario World),ground bgm | super mario world,3,1,0.3333
+MFCC,288,Ground BGM (Ska) (Super Mario World),ground bgm | super mario world,3,0,0.0000
+MFCC,289,Ground BGM (Country) (Super Mario World),ground bgm | super mario world,3,0,0.0000
+MFCC,302,Flower Field BGM (Ska) (Super Mario World 2 Yoshi's Island),flower field bgm | super mario world 2 yoshi's island,1,0,0.0000
+MFCC,303,Flower Field BGM (Jazz) (Super Mario World 2 Yoshi's Island),flower field bgm | super mario world 2 yoshi's island,1,0,0.0000
+MFCC,305,Stage Boss (Rock 'n' Roll) (Super Mario World 2 Yoshi's Island),stage boss | super mario world 2 yoshi's island,1,1,1.0000
+MFCC,306,Stage Boss (Jazz) (Super Mario World 2 Yoshi's Island),stage boss | super mario world 2 yoshi's island,1,0,0.0000
+MFCC,309,Title Theme (Big Band) (Super Mario 64),title theme | super mario 64,1,0,0.0000
+MFCC,310,Title Theme (Latin) (Super Mario 64),title theme | super mario 64,1,0,0.0000
+MFCC,319,Yoshi's Song (Latin) (Yoshi's Story),yoshi s song | yoshi's story,1,0,0.0000
+MFCC,320,Yoshi's Song (Bossa Nova) (Yoshi's Story),yoshi s song | yoshi's story,1,0,0.0000
+MFCC,356,Beach Theme (Jazz) (Super Mario 3D Land),beach theme | super mario 3d land,1,0,0.0000
+MFCC,357,Beach Theme (Bossa Nova) (Super Mario 3D Land),beach theme | super mario 3d land,1,0,0.0000
+MFCC,364,Athletic Theme (Jazz) (Super Mario 3D World),athletic theme | super mario 3d world,1,0,0.0000
+MFCC,365,Athletic Theme (Soul) (Super Mario 3D World),athletic theme | super mario 3d world,1,0,0.0000
+MFCC,375,Steam Gardens (Rock) (Super Mario Odyssey),steam gardens | super mario odyssey,1,0,0.0000
+MFCC,376,Steam Gardens (Soul) (Super Mario Odyssey),steam gardens | super mario odyssey,1,1,1.0000
+MFCC,386,Rainbow Road (Lap 1) (Melody Only),rainbow road | mario kart world,6,0,0.0000
+MFCC,389,Credits - Super Smash Bros.,credits super smash bros,2,0,0.0000
+MFCC,390,Credits - Super Smash Bros. (Brawl),credits super smash bros,2,0,0.0000
+MFCC,391,Credits - Super Smash Bros. (for 3DS / Wii U),credits super smash bros,2,0,0.0000
+MFCC,469,Ground Theme - Super Mario Bros.,ground theme super mario bros,8,0,0.0000
+MFCC,470,Ground Theme (Band Performance) - Super Mario Bros. (Bass),ground theme super mario bros,8,0,0.0000
+MFCC,472,Main Theme - Luigi's Mansion,main theme luigi s mansion,1,0,0.0000
+MFCC,473,Main Theme - Luigi's Mansion (Brawl),main theme luigi s mansion,1,0,0.0000
+MFCC,477,Fever,fever,1,0,0.0000
+MFCC,478,Fever (Brawl Mix),fever,1,0,0.0000
+MFCC,479,Chill (Brawl),chill,1,0,0.0000
+MFCC,480,Chill (for 3DS / Wii U),chill,1,0,0.0000
+MFCC,481,Ground Theme (Band Performance) - Super Mario Bros. (Drums),ground theme super mario bros,8,0,0.0000
+MFCC,486,Ground Theme (Band Performance) - Super Mario Bros. (Guitar),ground theme super mario bros,8,0,0.0000
+MFCC,487,Ground Theme (Band Performance) - Super Mario Bros. (Trumpet),ground theme super mario bros,8,0,0.0000
+MFCC,493,Ground Theme - Super Mario Bros. 2,ground theme super mario bros 2,1,0,0.0000
+MFCC,495,Ground Theme - Super Mario Bros. 2,ground theme super mario bros 2,1,0,0.0000
+MFCC,498,Ground Theme - Super Mario Bros. 3 (Melee),ground theme super mario bros 3,2,0,0.0000
+MFCC,499,Ground Theme - Super Mario Bros. 3 (Melee) (Brawl Mix),ground theme super mario bros 3,2,1,0.5000
+MFCC,500,Ground Theme - Super Mario Bros. 3,ground theme super mario bros 3,2,0,0.0000
+MFCC,504,Airship Theme - Super Mario Bros. 3,airship theme super mario bros 3,1,1,1.0000
+MFCC,506,Airship Theme - Super Mario Bros. 3 (Subspace Emissary Version),airship theme super mario bros 3,1,1,1.0000
+MFCC,514,Main Theme - Super Mario 64,main theme super mario 64,1,0,0.0000
+MFCC,515,Main Theme - Super Mario 64,main theme super mario 64,1,0,0.0000
+MFCC,516,Ground Theme - Super Mario Bros. (64),ground theme super mario bros,8,0,0.0000
+MFCC,517,Slide,slide,1,1,1.0000
+MFCC,518,Slide,slide,1,0,0.0000
+MFCC,519,Delfino Plaza,delfino plaza,1,0,0.0000
+MFCC,520,Delfino Plaza,delfino plaza,1,0,0.0000
+MFCC,524,Egg Planet,egg planet,1,0,0.0000
+MFCC,525,Egg Planet,egg planet,1,0,0.0000
+MFCC,527,Ground Theme - Super Mario Bros. (Melee),ground theme super mario bros,8,1,0.1250
+MFCC,538,Ground Theme - Super Mario Bros. (Melee) (Brawl Mix),ground theme super mario bros,8,1,0.1250
+MFCC,548,"Jump Up, Super Star! (Bass)",jump up super star,5,0,0.0000
+MFCC,549,Ground Theme - Super Mario Bros. (Brawl),ground theme super mario bros,8,0,0.0000
+MFCC,550,"Jump Up, Super Star! (Drums)",jump up super star,5,0,0.0000
+MFCC,551,"Jump Up, Super Star! (Piano & Guitar)",jump up super star,5,0,0.0000
+MFCC,552,"Jump Up, Super Star! (Trumpet)",jump up super star,5,0,0.0000
+MFCC,553,"Jump Up, Super Star! (Vocals)",jump up super star,5,0,0.0000
+MFCC,554,"Jump Up, Super Star!",jump up super star,5,0,0.0000
+MFCC,585,Jungle Level (64),jungle level,2,0,0.0000
+MFCC,586,Jungle Level (Melee),jungle level,2,0,0.0000
+MFCC,587,Jungle Level (Brawl),jungle level,2,0,0.0000
+MFCC,588,Jungle Level Ver. 2 (Brawl),jungle level ver 2,2,2,1.0000
+MFCC,589,Jungle Level Ver. 2 (Brawl) (Short),jungle level ver 2,2,1,0.5000
+MFCC,590,Jungle Level Ver. 2 (Subspace Emissary Version) (Brawl),jungle level ver 2,2,1,0.5000
+MFCC,595,Donkey Kong Country Returns,donkey kong country returns,1,0,0.0000
+MFCC,603,DK Rap,dk rap,1,1,1.0000
+MFCC,604,DK Rap (Short),dk rap,1,1,1.0000
+MFCC,606,Donkey Kong Country Returns (Vocals),donkey kong country returns,1,0,0.0000
+MFCC,614,The Map Page / Bonus Level,the map page bonus level,1,0,0.0000
+MFCC,615,The Map Page / Bonus Level,the map page bonus level,1,0,0.0000
+MFCC,620,Dark World (Brawl),dark world,1,0,0.0000
+MFCC,621,Dark World (for 3DS / Wii U),dark world,1,0,0.0000
+MFCC,625,Hyrule Field Theme,hyrule field theme,1,0,0.0000
+MFCC,626,Hyrule Field Theme,hyrule field theme,1,0,0.0000
+MFCC,628,Overworld Theme - The Legend of Zelda,overworld theme the legend of zelda,3,0,0.0000
+MFCC,631,Gerudo Valley,gerudo valley,1,0,0.0000
+MFCC,632,Gerudo Valley,gerudo valley,1,0,0.0000
+MFCC,633,Termina Field,termina field,1,0,0.0000
+MFCC,634,Termina Field,termina field,1,0,0.0000
+MFCC,638,Molgera,molgera,1,0,0.0000
+MFCC,639,Overworld Theme - The Legend of Zelda (64),overworld theme the legend of zelda,3,0,0.0000
+MFCC,640,Molgera,molgera,1,0,0.0000
+MFCC,643,Midna's Lament,midna s lament,1,0,0.0000
+MFCC,644,Midna's Lament,midna s lament,1,0,0.0000
+MFCC,647,Ballad of the Goddess,ballad of the goddess,1,0,0.0000
+MFCC,648,Ballad of the Goddess,ballad of the goddess,1,0,0.0000
+MFCC,650,Overworld Theme - The Legend of Zelda (Melee),overworld theme the legend of zelda,3,1,0.3333
+MFCC,660,Overworld Theme - The Legend of Zelda (Brawl),overworld theme the legend of zelda,3,0,0.0000
+MFCC,669,Vs. Ridley,vs ridley,1,0,0.0000
+MFCC,670,Vs. Ridley (Brawl),vs ridley,1,0,0.0000
+MFCC,673,Opening/Menu - Metroid Prime,opening menu metroid prime,1,1,1.0000
+MFCC,674,Opening/Menu - Metroid Prime (Subspace Emissary Version),opening menu metroid prime,1,1,1.0000
+MFCC,676,Brinstar (64),brinstar,2,0,0.0000
+MFCC,687,Brinstar / Samus Appearance Jingle / Title,brinstar samus appearance jingle title,1,0,0.0000
+MFCC,689,Brinstar / Samus Appearance Jingle / Title (Short),brinstar samus appearance jingle title,1,0,0.0000
+MFCC,690,Brinstar (Brawl),brinstar,2,1,0.5000
+MFCC,691,Brinstar (Brawl) (Subspace Emissary Version),brinstar,2,1,0.5000
+MFCC,692,Brinstar Depths,brinstar depths,2,0,0.0000
+MFCC,693,Brinstar Depths (Melee) (Brawl Mix),brinstar depths,2,1,0.5000
+MFCC,694,Brinstar Depths (Melee),brinstar depths,2,1,0.5000
+MFCC,698,Main Theme - Yoshi's New Island,main theme yoshi s new island,1,0,0.0000
+MFCC,699,Main Theme - Yoshi's New Island,main theme yoshi s new island,1,0,0.0000
+MFCC,701,Main Theme - Yoshi's Woolly World,main theme yoshi s woolly world,1,0,0.0000
+MFCC,702,Main Theme - Yoshi's Woolly World,main theme yoshi s woolly world,1,0,0.0000
+MFCC,703,Yoshi's Island (Brawl),yoshi s island,1,0,0.0000
+MFCC,704,Yoshi's Island (for 3DS / Wii U),yoshi s island,1,0,0.0000
+MFCC,708,Yoshi's Story (64),yoshi s story,1,0,0.0000
+MFCC,709,Yoshi's Story (Melee),yoshi s story,1,0,0.0000
+MFCC,711,Green Greens (Melee),green greens,2,0,0.0000
+MFCC,712,Butter Building (for 3DS / Wii U),butter building,1,0,0.0000
+MFCC,713,Gourmet Race (Brawl),gourmet race,2,0,0.0000
+MFCC,714,Gourmet Race (64),gourmet race,2,0,0.0000
+MFCC,715,Gourmet Race (Melee),gourmet race,2,0,0.0000
+MFCC,722,Green Greens (for 3DS / Wii U),green greens,2,0,0.0000
+MFCC,728,Forest/Nature Area,forest nature area,1,0,0.0000
+MFCC,729,Forest/Nature Area,forest nature area,1,0,0.0000
+MFCC,744,King Dedede's Theme (Brawl),king dedede s theme,1,0,0.0000
+MFCC,746,Green Greens,green greens,2,0,0.0000
+MFCC,750,King Dedede's Theme (for 3DS / Wii U),king dedede s theme,1,0,0.0000
+MFCC,754,Butter Building (Brawl),butter building,1,0,0.0000
+MFCC,768,Main Theme - Star Fox 64 (64),main theme star fox 64,2,0,0.0000
+MFCC,769,Main Theme - Star Fox 64 (Melee),main theme star fox 64,2,0,0.0000
+MFCC,770,Main Theme - Star Fox 64 (Brawl),main theme star fox 64,2,0,0.0000
+MFCC,771,Star Wolf,star wolf,1,0,0.0000
+MFCC,772,Star Wolf (Brawl),star wolf,1,0,0.0000
+MFCC,773,Main Theme - Pokémon Red & Pokémon Blue (64),main theme pokémon red pokémon blue,2,0,0.0000
+MFCC,775,Battle! (Wild Pokémon) - Pokémon Diamond / Pokémon Pearl,battle wild pokémon pokémon diamond pokémon pearl,1,0,0.0000
+MFCC,776,Battle! (Wild Pokémon) - Pokémon Diamond / Pokémon Pearl,battle wild pokémon pokémon diamond pokémon pearl,1,0,0.0000
+MFCC,784,Main Theme - Pokémon Red & Pokémon Blue (Melee),main theme pokémon red pokémon blue,2,0,0.0000
+MFCC,795,Main Theme - Pokémon Red & Pokémon Blue (Brawl),main theme pokémon red pokémon blue,2,0,0.0000
+MFCC,807,Mute City,mute city,3,0,0.0000
+MFCC,816,Fire Field,fire field,1,0,0.0000
+MFCC,817,Fire Field,fire field,1,0,0.0000
+MFCC,818,Mute City (Melee),mute city,3,0,0.0000
+MFCC,825,Mute City (Brawl),mute city,3,0,0.0000
+MFCC,826,Mute City (for 3DS / Wii U),mute city,3,0,0.0000
+MFCC,827,Big Blue,big blue,2,0,0.0000
+MFCC,828,Big Blue,big blue,2,0,0.0000
+MFCC,829,Big Blue (Melee),big blue,2,0,0.0000
+MFCC,830,Sand Ocean,sand ocean,1,0,0.0000
+MFCC,831,Sand Ocean,sand ocean,1,0,0.0000
+MFCC,832,Pollyanna (I Believe in You),pollyanna i believe in you,1,0,0.0000
+MFCC,833,Fourside,fourside,1,0,0.0000
+MFCC,834,Fourside (Melee),fourside,1,0,0.0000
+MFCC,840,Pollyanna (I Believe in You) (Short),pollyanna i believe in you,1,0,0.0000
+MFCC,842,Magicant,magicant,1,0,0.0000
+MFCC,843,Magicant (for 3DS / Wii U),magicant,1,0,0.0000
+MFCC,844,Bein' Friends,bein friends,1,1,1.0000
+MFCC,845,Bein' Friends (Brawl Mix),bein friends,1,1,1.0000
+MFCC,864,Crimean Army Sortie,crimean army sortie,1,0,0.0000
+MFCC,865,Crimean Army Sortie (Short),crimean army sortie,1,0,0.0000
+MFCC,876,Id (Purpose),id purpose,1,0,0.0000
+MFCC,877,Id (Purpose),id purpose,1,0,0.0000
+MFCC,878,Lost in Thoughts All Alone,lost in thoughts all alone,3,0,0.0000
+MFCC,879,Lost in Thoughts All Alone (JP),lost in thoughts all alone,3,1,0.3333
+MFCC,880,Lost in Thoughts All Alone,lost in thoughts all alone,3,1,0.3333
+MFCC,882,Lost in Thoughts All Alone (for 3DS / Wii U),lost in thoughts all alone,3,0,0.0000
+MFCC,886,Fire Emblem: Three Houses Main Theme (JP),fire emblem three houses main theme,1,1,1.0000
+MFCC,887,Fire Emblem: Three Houses Main Theme,fire emblem three houses main theme,1,1,1.0000
+MFCC,892,Story 5 Meeting (Brawl Mix),story 5 meeting,1,1,1.0000
+MFCC,896,The Edge of Dawn (Seasons of Warefare) (JP),the edge of dawn seasons of warefare,1,1,1.0000
+MFCC,897,The Edge of Dawn (Seasons of Warefare),the edge of dawn seasons of warefare,1,1,1.0000
+MFCC,898,Story 5 Meeting,story 5 meeting,1,1,1.0000
+MFCC,906,Wrath of the Reset Bomb,wrath of the reset bomb,1,0,0.0000
+MFCC,907,Wrath of the Reset Bomb,wrath of the reset bomb,1,0,0.0000
+MFCC,923,Ashley's Song (JP) (Brawl),ashley s song,2,1,0.5000
+MFCC,924,Ashley's Song,ashley s song,2,1,0.5000
+MFCC,925,Ashley's Song (JP) (for 3DS / Wii U),ashley s song,2,0,0.0000
+MFCC,926,Mike's Song (JP),mike s song,1,0,0.0000
+MFCC,927,Mike's Song,mike s song,1,0,0.0000
+MFCC,928,Mona Pizza's Song (JP),mona pizza s song,1,1,1.0000
+MFCC,929,Mona Pizza's Song,mona pizza s song,1,1,1.0000
+MFCC,930,Main Theme - Pikmin,main theme pikmin,1,0,0.0000
+MFCC,932,Garden of Hope,garden of hope,1,0,0.0000
+MFCC,933,Garden of Hope,garden of hope,1,0,0.0000
+MFCC,939,Main Theme - Pikmin,main theme pikmin,1,0,0.0000
+MFCC,960,Title Theme - Animal Crossing: Wild World,title theme animal crossing wild world,1,0,0.0000
+MFCC,961,Title Theme - Animal Crossing: Wild World (Brawl),title theme animal crossing wild world,1,0,0.0000
+MFCC,977,Minor Circuit,minor circuit,1,0,0.0000
+MFCC,978,Minor Circuit,minor circuit,1,0,0.0000
+MFCC,1009,Splattack!,splattack,1,0,0.0000
+MFCC,1010,Now or Never! - Splatoon 2,now or never splatoon 2,1,0,0.0000
+MFCC,1012,Now or Never! (Splatfest Version) - Splatoon,now or never splatoon,1,0,0.0000
+MFCC,1013,Now or Never! (Splatfest Version) - Splatoon 2,now or never splatoon 2,1,0,0.0000
+MFCC,1015,Splattack!,splattack,1,0,0.0000
+MFCC,1034,Now or Never! - Splatoon,now or never splatoon,1,0,0.0000
+MFCC,1039,Theme of Solid Snake,theme of solid snake,1,0,0.0000
+MFCC,1040,Theme of Solid Snake,theme of solid snake,1,0,0.0000
+MFCC,1044,Snake Eater,snake eater,1,0,0.0000
+MFCC,1045,Snake Eater (Instrumental),snake eater,1,0,0.0000
+MFCC,1113,E. Honda Stage Type A,e honda stage type a,1,1,1.0000
+MFCC,1114,E. Honda Stage Type A (Pinch),e honda stage type a,1,1,1.0000
+MFCC,1115,Chun-Li Stage Type A,chun li stage type a,1,0,0.0000
+MFCC,1116,Chun-Li Stage Type A (Pinch),chun li stage type a,1,0,0.0000
+MFCC,1117,Blanka Stage Type A,blanka stage type a,1,1,1.0000
+MFCC,1118,Blanka Stage Type A (Pinch),blanka stage type a,1,0,0.0000
+MFCC,1119,Zangief Stage Type A,zangief stage type a,1,1,1.0000
+MFCC,1120,Zangief Stage Type A (Pinch),zangief stage type a,1,1,1.0000
+MFCC,1121,Guile Stage Type A,guile stage type a,1,1,1.0000
+MFCC,1122,Guile Stage Type A (Pinch),guile stage type a,1,1,1.0000
+MFCC,1124,Dhalsim Stage Type A,dhalsim stage type a,1,1,1.0000
+MFCC,1125,Dhalsim Stage Type A (Pinch),dhalsim stage type a,1,1,1.0000
+MFCC,1126,Balrog Stage Type A,balrog stage type a,1,0,0.0000
+MFCC,1127,Balrog Stage Type A (Pinch),balrog stage type a,1,0,0.0000
+MFCC,1128,Vega Stage Type A,vega stage type a,1,1,1.0000
+MFCC,1129,Vega Stage Type A (Pinch),vega stage type a,1,1,1.0000
+MFCC,1130,Sagat Stage Type A,sagat stage type a,1,1,1.0000
+MFCC,1131,Sagat Stage Type A (Pinch),sagat stage type a,1,1,1.0000
+MFCC,1132,M. Bison Stage Type A,m bison stage type a,1,1,1.0000
+MFCC,1133,M. Bison Stage Type A (Pinch),m bison stage type a,1,0,0.0000
+MFCC,1135,T. Hawk Stage Type A,t hawk stage type a,1,0,0.0000
+MFCC,1136,T. Hawk Stage Type A (Pinch),t hawk stage type a,1,0,0.0000
+MFCC,1137,Fei Long Stage Type A,fei long stage type a,1,1,1.0000
+MFCC,1138,Fei Long Stage Type A (Pinch),fei long stage type a,1,1,1.0000
+MFCC,1140,Cammy Stage Type A,cammy stage type a,1,1,1.0000
+MFCC,1141,Cammy Stage Type A (Pinch),cammy stage type a,1,1,1.0000
+MFCC,1142,Ryu Stage Type B,ryu stage type b,1,1,1.0000
+MFCC,1144,Ryu Stage Type B (Pinch),ryu stage type b,1,1,1.0000
+MFCC,1145,Ken Stage Type B,ken stage type b,1,1,1.0000
+MFCC,1146,Ken Stage Type B (Pinch),ken stage type b,1,0,0.0000
+MFCC,1147,E. Honda Stage Type B,e honda stage type b,1,1,1.0000
+MFCC,1148,E. Honda Stage Type B (Pinch),e honda stage type b,1,1,1.0000
+MFCC,1149,Chun-Li Stage Type B,chun li stage type b,1,1,1.0000
+MFCC,1150,Chun-Li Stage Type B (Pinch),chun li stage type b,1,1,1.0000
+MFCC,1151,Blanka Stage Type B,blanka stage type b,1,1,1.0000
+MFCC,1152,Blanka Stage Type B (Pinch),blanka stage type b,1,1,1.0000
+MFCC,1153,Zangief Stage Type B,zangief stage type b,1,1,1.0000
+MFCC,1154,Zangief Stage Type B (Pinch),zangief stage type b,1,1,1.0000
+MFCC,1155,Guile Stage Type B,guile stage type b,1,1,1.0000
+MFCC,1156,Guile Stage Type B (Pinch),guile stage type b,1,1,1.0000
+MFCC,1157,Dhalsim Stage Type B,dhalsim stage type b,1,1,1.0000
+MFCC,1158,Dhalsim Stage Type B (Pinch),dhalsim stage type b,1,1,1.0000
+MFCC,1159,Balrog Stage Type B,balrog stage type b,1,1,1.0000
+MFCC,1160,Balrog Stage Type B (Pinch),balrog stage type b,1,1,1.0000
+MFCC,1161,Vega Stage Type B,vega stage type b,1,0,0.0000
+MFCC,1162,Vega Stage Type B (Pinch),vega stage type b,1,0,0.0000
+MFCC,1164,Ryu Stage Type A,ryu stage type a,1,1,1.0000
+MFCC,1165,M. Bison Stage Type B,m bison stage type b,1,0,0.0000
+MFCC,1166,M. Bison Stage Type B (Pinch),m bison stage type b,1,0,0.0000
+MFCC,1168,Fei Long Stage Type B,fei long stage type b,1,0,0.0000
+MFCC,1169,Fei Long Stage Type B (Pinch),fei long stage type b,1,0,0.0000
+MFCC,1171,Cammy Stage Type B,cammy stage type b,1,1,1.0000
+MFCC,1172,Ryu Stage Type A (Pinch),ryu stage type a,1,1,1.0000
+MFCC,1173,Cammy Stage Type B (Pinch),cammy stage type b,1,1,1.0000
+MFCC,1174,Ken Stage Type A,ken stage type a,1,1,1.0000
+MFCC,1175,Ken Stage Type A (Pinch),ken stage type a,1,0,0.0000
+MFCC,1198,Vampire Killer,vampire killer,1,0,0.0000
+MFCC,1209,Vampire Killer,vampire killer,1,0,0.0000
+MFCC,1232,Duck Hunt Medley,duck hunt medley,1,0,0.0000
+MFCC,1233,Ice Climber (Brawl),ice climber,1,0,0.0000
+MFCC,1244,Wrecking Crew Medley,wrecking crew medley,1,1,1.0000
+MFCC,1247,Wrecking Crew Medley (for 3DS / Wii U),wrecking crew medley,1,0,0.0000
+MFCC,1252,Famicom Medley (Brawl),famicom medley,1,0,0.0000
+MFCC,1253,Famicom Medley,famicom medley,1,1,1.0000
+MFCC,1255,Duck Hunt Medley (for 3DS / Wii U),duck hunt medley,1,0,0.0000
+MFCC,1262,Light Plane,light plane,3,0,0.0000
+MFCC,1263,Light Plane,light plane,3,0,0.0000
+MFCC,1264,Light Plane (for 3DS / Wii U),light plane,3,1,0.3333
+MFCC,1265,Light Plane (Vocal Mix) (for 3DS / Wii U),light plane,3,1,0.3333
+MFCC,1277,Balloon Trip (Brawl),balloon trip,1,0,0.0000
+MFCC,1282,Electroplankton,electroplankton,1,0,0.0000
+MFCC,1283,Electroplankton,electroplankton,1,0,0.0000
+MFCC,1284,Bathtime Theme,bathtime theme,2,0,0.0000
+MFCC,1285,Bathtime Theme (for 3DS / Wii U),bathtime theme,2,1,0.5000
+MFCC,1286,Bathtime Theme (Vocal Mix) (for 3DS / Wii U),bathtime theme,2,1,0.5000
+MFCC,1288,Balloon Trip (for 3DS / Wii U),balloon trip,1,0,0.0000
+MFCC,1294,Wii Shop Channel,wii shop channel,1,0,0.0000
+MFCC,1295,Wii Shop Channel,wii shop channel,1,0,0.0000
+MFCC,1317,Afternoon on the Island,afternoon on the island,1,0,0.0000
+MFCC,1318,Afternoon on the Island (for 3DS / Wii U),afternoon on the island,1,0,0.0000
+MFCC,1320,Ice Climber (Melee) (Brawl Mix),ice climber,1,0,0.0000
+MFCC,1330,Aria of the Soul,aria of the soul,1,0,0.0000
+MFCC,1331,Aria of the Soul (Unused),aria of the soul,1,0,0.0000
+MFCC,1332,Beneath the Mask,beneath the mask,1,0,0.0000
+MFCC,1333,Beneath the Mask (Unused),beneath the mask,1,0,0.0000
+MFCC,1380,Kurikinton - FATAL FURY 2,kurikinton fatal fury 2,1,0,0.0000
+MFCC,1391,Kurikinton - FATAL FURY 2,kurikinton fatal fury 2,1,0,0.0000
+MFCC,1472,Persona 3: After the Battle,persona 3 after the battle,1,1,1.0000
+MFCC,1473,Persona 3: After the Battle,persona 3 after the battle,1,1,1.0000
+MFCC,1474,Persona 4: Period,persona 4 period,1,1,1.0000
+MFCC,1475,Persona 4: Period,persona 4 period,1,1,1.0000
+MFCC,1476,Persona 5: Triumph,persona 5 triumph,1,1,1.0000
+MFCC,1477,Persona 5: Triumph,persona 5 triumph,1,1,1.0000

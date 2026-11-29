@@ -10,7 +10,7 @@ from pathlib import Path
 import faiss
 import numpy as np
 
-from localpicks.store import SearchError, embedding_path
+from localpicks.store import SearchError, embedding_path, load_embedding
 
 DEFAULT_RESULTS = 10
 
@@ -42,7 +42,7 @@ def build_index(
     if not available:
         raise SearchError("No embeddings found. Run `localpicks features` first.")
 
-    vectors = np.stack([np.load(path) for _, path in available]).astype(np.float32)
+    vectors = np.stack([load_embedding(path) for _, path in available])
     # The vectors have unit length, so inner product is cosine similarity.
     index = faiss.IndexFlatIP(vectors.shape[1])
     index.add(vectors)

@@ -50,7 +50,9 @@ class SmokeReport:
     attempts: int
 
 
-def ollama_chat(model: str, host: str) -> ChatFn:
+def ollama_chat(
+    model: str, host: str, options: dict | None = None, keep_alive: str | None = None
+) -> ChatFn:
     client = ollama.Client(host=host)
 
     def chat(messages: list[dict], schema: dict) -> str:
@@ -58,11 +60,17 @@ def ollama_chat(model: str, host: str) -> ChatFn:
             model=model,
             messages=messages,
             format=schema,
-            options={"temperature": 0},
+            options=options or {"temperature": 0},
+            keep_alive=keep_alive,
         )
         return response.message.content or ""
 
     return chat
+
+
+def installed_models(host: str) -> list[str]:
+    """Models Ollama has pulled; asks the server, runs no inference."""
+    return [m.model for m in ollama.Client(host=host).list().models]
 
 
 def run_smoke_test(chat: ChatFn) -> SmokeReport:

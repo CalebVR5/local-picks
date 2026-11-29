@@ -1,0 +1,4 @@
+representation,method,setting,clusters,noise_share,silhouette_reduced,silhouette_original,soundtrack_purity,soundtrack_majority,source_purity,source_nmi
+MERT,kmeans,10,10,0.0000,0.3530,0.0405,0.8463,0.7387,0.1614,0.2439
+CLAP,kmeans,10,10,0.0000,0.4402,0.1259,0.9404,0.7387,0.1659,0.2923
+MFCC,kmeans,10,10,0.0000,,0.1230,0.7596,0.7387,0.1380,0.1854
