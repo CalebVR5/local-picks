@@ -7,6 +7,7 @@ the CLI. Pages only call the functions here, never the database directly.
 
 from __future__ import annotations
 
+import base64
 import csv
 import math
 import random
@@ -17,11 +18,18 @@ import numpy as np
 import streamlit as st
 
 from localpicks import feedback
+from localpicks.clips import CLIP_SECONDS, ClipUnavailable, clip_window, ensure_clip
 from localpicks.config import Config, load_config
 from localpicks.db import connect, init_db
 from localpicks.hybrid import COMPONENTS, PRIOR_WEIGHTS, HybridIndex
 from localpicks.library import Library, Track, load_library
-from localpicks.preference import REFIT_EVERY, PreferenceModel, Rating, fit_preferences
+from localpicks.preference import (
+    REFIT_EVERY,
+    Listen,
+    PreferenceModel,
+    Rating,
+    fit_preferences,
+)
 
 NEIGHBOURS = 6
 _CLUSTER_PALETTE = ["#ef6f52", "#f2a53c", "#c5d86d", "#a995f0", "#6fb7e8",
@@ -245,15 +253,28 @@ def ratings() -> list[Rating]:
         return feedback.load_ratings(conn)
 
 
+def listens() -> list[Listen]:
+    with _conn() as conn:
+        return feedback.load_listens(conn)
+
+
 @lru_cache(maxsize=8)
-def _fit(block: tuple[Rating, ...]) -> PreferenceModel | None:
-    return fit_preferences(index(), list(block))
+def _fit(block: tuple[Rating, ...], heard: tuple[Listen, ...]) -> PreferenceModel | None:
+    return fit_preferences(index(), list(block), list(heard))
 
 
 def preferences(all_ratings: list[Rating] | None = None) -> PreferenceModel | None:
-    """The model refit on the last whole block of REFIT_EVERY ratings."""
+    """The model refit on the last whole block of REFIT_EVERY ratings, plus weak listens.
+
+    Only listens from before the block's last rating are passed in, so the
+    cached model stays the same until the next block completes.
+    """
     rs = ratings() if all_ratings is None else all_ratings
-    return _fit(tuple(rs[: len(rs) // REFIT_EVERY * REFIT_EVERY]))
+    block = tuple(rs[: len(rs) // REFIT_EVERY * REFIT_EVERY])
+    cutoff = block[-1].rated_at if block else None
+    heard = tuple(item for item in listens()
+                  if cutoff and item.signal and item.listened_at and item.listened_at <= cutoff)
+    return _fit(block, heard)
 
 
 def _waveform(track_id: int) -> list[float]:
@@ -263,12 +284,16 @@ def _waveform(track_id: int) -> list[float]:
             for j in range(56)]
 
 
-def recommend(seed_id: int, count: int = 10) -> dict:
-    """Rank picks for a seed, log the request and return it ready to show."""
+def recommend(seed_id: int, count: int = 10, query: str | None = None,
+              exclude: frozenset[int] = frozenset()) -> dict:
+    """Rank picks for a seed, log the request and return it ready to show.
+
+    `query` labels the request in rec_log (radio lists are logged as "radio").
+    """
     model = preferences()
-    rec = index().recommend(seed_id, count=count, preferences=model)
+    rec = index().recommend(seed_id, count=count, preferences=model, exclude=exclude)
     with _conn() as conn:
-        request_id = feedback.log_request(conn, rec)
+        request_id = feedback.log_request(conn, rec, query=query)
     items = []
     for p in rec.picks:
         t = track(p.track_id)
@@ -290,12 +315,20 @@ def recommend(seed_id: int, count: int = 10) -> dict:
             "latency_ms": rec.latency_ms}
 
 
-def rate(track_id: int, stars: int, request_id: int, seed_id: int) -> tuple[int, bool]:
-    """Save a rating. Returns (ratings so far, whether this rating finished a refit block)."""
+def rate(track_id: int, stars: int, request_id: int | None, seed_id: int | None,
+         rating_id: int | None = None) -> tuple[int, bool, int]:
+    """Save a rating, or correct `rating_id` if given.
+
+    Returns (ratings so far, whether this rating finished a refit block, rating_id).
+    """
     with _conn() as conn:
-        _, is_new = feedback.record_rating(conn, track_id, stars, request_id, seed_id)
+        if rating_id is not None:
+            feedback.update_rating(conn, rating_id, stars)
+            is_new = False
+        else:
+            rating_id, is_new = feedback.record_rating(conn, track_id, stars, request_id, seed_id)
         total = conn.execute("SELECT COUNT(*) FROM ratings").fetchone()[0]
-    return total, is_new and total % REFIT_EVERY == 0
+    return total, is_new and total % REFIT_EVERY == 0, rating_id
 
 
 def seed_ratings(seed_id: int) -> dict[int, int]:
@@ -313,3 +346,53 @@ def weight_table(model: PreferenceModel | None) -> list[dict]:
     current = model.weights if model else PRIOR_WEIGHTS
     return [{"component": COMPONENT_LABELS[c], "prior": PRIOR_WEIGHTS[c], "now": current[c]}
             for c in COMPONENTS]
+
+
+# --------------------------------------------------------------------------
+# Listening
+# --------------------------------------------------------------------------
+
+
+@lru_cache(maxsize=24)
+def _clip_uri(track_id: int) -> str:
+    t = library().track(track_id)
+    cfg = config()
+    path = ensure_clip(cfg.library_path, cfg.cache_dir, t.file_path, t.file_hash,
+                       t.duration_seconds)
+    return "data:audio/mpeg;base64," + base64.b64encode(path.read_bytes()).decode()
+
+
+def clip(track_id: int) -> tuple[str | None, str | None]:
+    """(data URI of the track's preview clip, None) or (None, why it cannot play)."""
+    try:
+        return _clip_uri(track_id), None
+    except ClipUnavailable as exc:
+        return None, str(exc)
+
+
+def clip_seconds(track_id: int) -> float:
+    return clip_window(track(track_id)["duration_seconds"], CLIP_SECONDS)[1]
+
+
+def log_listen(track_id: int, seconds_heard: float, clip_len: float, skipped: bool,
+               source: str, request_id: int | None = None, seed_id: int | None = None) -> None:
+    with _conn() as conn:
+        feedback.log_listen(conn, track_id, seconds_heard, clip_len, skipped, source,
+                            request_id, seed_id)
+
+
+def listen_count() -> int:
+    with _conn() as conn:
+        return conn.execute("SELECT COUNT(*) FROM listens").fetchone()[0]
+
+
+def track_stars(track_id: int, request_id: int | None, seed_id: int | None) -> int:
+    """The stars already given to this track in this request (or for this seed), else 0."""
+    with _conn() as conn:
+        if request_id is not None:
+            row = conn.execute("SELECT stars FROM ratings WHERE request_id = ? AND track_id = ?"
+                               " ORDER BY rating_id DESC LIMIT 1", (request_id, track_id)).fetchone()
+        else:
+            row = conn.execute("SELECT stars FROM ratings WHERE track_id = ? AND seed_track_id IS ?"
+                               " ORDER BY rating_id DESC LIMIT 1", (track_id, seed_id)).fetchone()
+    return row["stars"] if row else 0

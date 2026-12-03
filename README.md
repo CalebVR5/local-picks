@@ -100,6 +100,29 @@ uv run localpicks export-logs                           # exports/rec_log.csv, r
 uv run streamlit run src/localpicks/ui/app.py           # the app
 ```
 
+## Listening
+
+The Listen page plays 30-second clips from the middle of each track through a
+queue. Send tracks there with Play in the Library or Map, or Play all on the
+Recommend page; each pick on Recommend also plays its clip in place. When the
+queue runs out, radio adds ten hybrid picks seeded from the last track you did
+not skip, and logs them in `rec_log` as `radio`.
+
+Clips are cut with ffmpeg the first time they are played and cached in
+`data/cache/clips/` (git-ignored), so the music drive is only needed once
+per track. Audio never leaves this computer.
+
+Every clip played goes to the `listens` table with the seconds heard and
+whether it was skipped. Skipping within 10 seconds is a weak "no", hearing a
+whole clip a weak "yes". The preference model adds these at a quarter of a
+star rating's weight. They never count toward the 10-rating refit, and only
+listens from before the latest refit are used, so the model still changes
+only every 10 ratings. `fit_preferences(index, ratings)` without listens gives
+the ratings-only model, so results can be reported both ways.
+`localpicks export-logs` also writes `listens.csv`.
+
+When recording a demo, mute system audio so no game music ends up in the video.
+
 ## Tests
 
 ```bash

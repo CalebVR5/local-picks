@@ -1,4 +1,4 @@
--- LocalPicks schema, version 1. JSON columns hold JSON text.
+-- LocalPicks schema, version 2. JSON columns hold JSON text.
 BEGIN;
 
 CREATE TABLE tracks (
@@ -91,6 +91,21 @@ CREATE TABLE ratings (
 );
 CREATE INDEX idx_ratings_track_id ON ratings(track_id);
 
-PRAGMA user_version = 1;
+-- One row per clip played. Weak feedback: kept apart from star ratings.
+CREATE TABLE listens (
+    listen_id      INTEGER PRIMARY KEY,
+    track_id       INTEGER NOT NULL
+                   REFERENCES tracks(track_id) ON DELETE CASCADE,
+    request_id     INTEGER REFERENCES rec_log(request_id) ON DELETE SET NULL,
+    seed_track_id  INTEGER REFERENCES tracks(track_id) ON DELETE SET NULL,
+    source         TEXT NOT NULL,     -- 'listen' (Listen page) or 'recommend' (inline preview)
+    seconds_heard  REAL NOT NULL CHECK (seconds_heard >= 0),
+    clip_seconds   REAL NOT NULL CHECK (clip_seconds > 0),
+    skipped        INTEGER NOT NULL CHECK (skipped IN (0, 1)),
+    listened_at    TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+);
+CREATE INDEX idx_listens_track_id ON listens(track_id);
+
+PRAGMA user_version = 2;
 
 COMMIT;

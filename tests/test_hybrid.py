@@ -277,7 +277,7 @@ def test_requests_and_ratings_are_logged(lib_setup, tmp_path):
     assert [r.stars for r in load_ratings(conn)] == [2, 5]
 
     counts = export_logs(conn, tmp_path / "out")
-    assert counts == {"rec_log.csv": 1, "ratings.csv": 2}
+    assert counts == {"rec_log.csv": 1, "ratings.csv": 2, "listens.csv": 0}
     with (tmp_path / "out" / "ratings.csv").open() as handle:
         rows = list(csv.DictReader(handle))
     assert rows[0]["title"] == f"Track {first}" and rows[0]["seed_title"] == "Track 1"

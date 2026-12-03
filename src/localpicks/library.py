@@ -51,6 +51,8 @@ class Track:
     instrumentation: list[str] = field(default_factory=list)
     description: str | None = None
     zero_shot: list[str] = field(default_factory=list)  # "mood:calm", "style:funk", ...
+    file_path: str = ""   # relative to the library folder
+    file_hash: str = ""
 
     def tags(self) -> set[str]:
         """Descriptive tags from the LLM and zero-shot tagging, prefixed by kind."""
@@ -104,7 +106,7 @@ def load_library(
     """
     rows = conn.execute(
         "SELECT t.track_id, t.title, t.composer, t.soundtrack, t.source_label, t.year,"
-        " t.duration_seconds, t.title_group, t.file_hash, a.bpm, a.musical_key, a.mode,"
+        " t.duration_seconds, t.title_group, t.file_path, t.file_hash, a.bpm, a.musical_key, a.mode,"
         " a.loudness, a.spectral_centroid, a.onset_density, a.harmonic_percussive_ratio,"
         " c.cluster_id, c.cluster_name, c.umap_x, c.umap_y"
         " FROM tracks t JOIN audio_features a USING (track_id)"
@@ -146,6 +148,8 @@ def load_library(
             instrumentation=e.get("instrumentation", []),
             description=e.get("description"),
             zero_shot=zero_shot.get(row["track_id"], []),
+            file_path=row["file_path"],
+            file_hash=row["file_hash"],
         ))
     if len(tracks) < 2:
         raise SearchError(

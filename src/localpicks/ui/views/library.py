@@ -46,16 +46,17 @@ def _row(t: dict) -> str:
     title, tid = escape(t["title"]), t["track_id"]
     return (
         f'<tr><td><div class="lp-song">{ui.cover(tid, color)}<div class="tx"><b title="{title}">{title}</b>'
-        f'<span>{escape(t["composer"] or data.soundtrack_short(t["soundtrack"]))}</span></div></div></td>'
+        f'<span title="{escape(t["composer"])}">{escape(t["composer"] or data.soundtrack_short(t["soundtrack"]))}</span></div></div></td>'
         f'<td class="c-soundtrack">{escape(data.soundtrack_short(t["soundtrack"]))}</td>'
         f'<td class="c-source">{escape(t["source_label"])}</td>'
         f'<td class="c-year num">{t["year"] or ""}</td>'
-        f'<td class="c-cluster"><span class="lp-dot" style="--c:{color}">{escape(t["cluster_name"])}</span></td>'
+        f'<td class="c-cluster"><span class="lp-dot" style="--c:{color}" title="{escape(t["cluster_name"])}">{escape(t["cluster_name"])}</span></td>'
         f'<td class="c-mood">{escape(", ".join(t["moods"]))}</td>'
         f'<td class="c-bpm num">{t["bpm"]:.0f}</td>'
         f'<td class="c-key">{escape(t["musical_key"])} {escape(t["mode"])}</td>'
         f'<td class="c-length num">{ui.duration(t["duration_seconds"])}</td>'
         f'<td class="lp-acts">'
+        f'<button type="button" data-act="play" data-id="{tid}" aria-label="Play {title}" title="Play a 30-second clip on the Listen page">Play</button>'
         f'<button type="button" data-act="similar" data-id="{tid}" aria-label="Find tracks similar to {title}" title="Recommend songs like this one">Similar</button>'
         f'<button type="button" data-act="map" data-id="{tid}" aria-label="Show {title} on the map" title="Show this track on the map">Map</button>'
         f"</td></tr>"
@@ -199,6 +200,9 @@ def render() -> None:
     elif act["act"] == "page":
         ss.lib_page = max(0, min(pages - 1, ss.lib_page + (1 if act["id"] == "next" else -1)))
         st.rerun()
+    elif act["act"] == "play":
+        nav.play_now(int(act["id"]))
+        nav.go("listen")
     elif act["act"] == "similar":
         nav.start_recommendation(int(act["id"]))
         nav.go("recommend")

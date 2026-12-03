@@ -115,7 +115,9 @@ class HybridIndex:
         count: int = DEFAULT_COUNT,
         preferences: PreferenceModel | None = None,
         mmr_lambda: float = MMR_LAMBDA,
+        exclude: set[int] | frozenset[int] = frozenset(),
     ) -> Recommendation:
+        """Rank picks for `seed_id`, leaving out the track ids in `exclude`."""
         started = time.perf_counter()
         lib = self.library
         seed_row = lib.row(seed_id)
@@ -127,6 +129,9 @@ class HybridIndex:
 
         eligible = self.title_groups != self.title_groups[seed_row]
         eligible[seed_row] = False
+        for track_id in exclude:
+            if track_id in lib:
+                eligible[lib.row(track_id)] = False
         order = [int(i) for i in np.argsort(-np.where(eligible, score, -np.inf))]
         pool = [i for i in order[:CANDIDATE_POOL] if eligible[i]]
         chosen = _mmr(pool, score, lib.clap, self.title_groups, count, mmr_lambda)

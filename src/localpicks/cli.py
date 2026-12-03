@@ -929,7 +929,7 @@ def _build_parser() -> argparse.ArgumentParser:
                            help="plain CLAP nearest neighbours, the Update 1 baseline")
     recommend.add_argument("--no-log", action="store_true",
                            help="do not record this request in rec_log")
-    commands.add_parser("export-logs", help="write rec_log.csv and ratings.csv")
+    commands.add_parser("export-logs", help="write rec_log.csv, ratings.csv and listens.csv")
     suggest = commands.add_parser("groups-suggest", help="write title groups for review")
     suggest.add_argument("--force", action="store_true", help="overwrite the review file")
     commands.add_parser("groups-apply", help="load reviewed title groups")

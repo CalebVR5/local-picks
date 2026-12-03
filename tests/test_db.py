@@ -32,6 +32,7 @@ def test_creates_every_table_and_sets_version(conn):
         "evidence",
         "ratings",
         "rec_log",
+        "listens",
     }
     assert conn.execute("PRAGMA user_version").fetchone()[0] == SCHEMA_VERSION
 

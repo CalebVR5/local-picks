@@ -117,6 +117,10 @@ def render() -> None:
         if act:
             nav.select_on_map(int(act["id"]) if act["act"] == "select" else None)
             st.rerun()
-        if st.button("Recommend from this track", type="primary", width="stretch"):
+        b1, b2 = st.columns(2)
+        if b1.button("Play", icon=":material/play_arrow:", width="stretch"):
+            nav.play_now(ss.map_selected)
+            nav.go("listen")
+        if b2.button("Recommend from this", type="primary", width="stretch"):
             nav.start_recommendation(ss.map_selected)
             nav.go("recommend")

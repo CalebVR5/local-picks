@@ -2,7 +2,8 @@
 
 Each list is ranked by the hybrid recommender and logged in rec_log. Ratings
 are saved to the ratings table at once, and every REFIT_EVERY ratings the
-preference model refits; the next list uses it.
+preference model refits; the next list uses it. Each pick plays a 30-second
+preview, logged in listens when it stops.
 """
 
 from __future__ import annotations
@@ -80,6 +81,29 @@ def _gallery() -> str:
     return f'<div class="lp-gallery">{cards}</div>'
 
 
+def _previews(evt: dict | None, req: dict, result: dict) -> bool:
+    """Handle preview events from the picks. Returns True when a clip was fetched."""
+    ss = st.session_state
+    if not evt or (evt.get("sid"), evt.get("n")) == ss.get("rec_evt_n"):
+        return False
+    ss.rec_evt_n = (evt.get("sid"), evt.get("n"))
+    fetched = False
+    for e in evt.get("events", []):
+        if e.get("type") == "listen" and e.get("request") == req["id"]:
+            data.log_listen(int(e["track_id"]), float(e["heard"]), float(e["clip_seconds"]),
+                            bool(e["skipped"]), "recommend", result["request_id"], req["seed"])
+        elif e.get("type") == "play" and e.get("request") == req["id"]:
+            track_id = int(e["track_id"])
+            uri, error = data.clip(track_id)
+            # Only the clip asked for travels to the page, to keep each redraw small.
+            ss.rec_clips = {"request": req["id"], "uris": {track_id: uri} if uri else {},
+                            "errors": {track_id: error} if error else {}}
+            if error:
+                st.toast(error, icon=":material/music_off:")
+            fetched = True
+    return fetched
+
+
 def _result(req: dict) -> dict:
     """The ranked, logged list for this request; computed once, not on every rerun."""
     ss = st.session_state
@@ -129,8 +153,13 @@ def render() -> None:
     summary = st.container()
     ui.heading("Ten picks", "The percentage is how closely a pick matches your seed. Rate each one "
                "from 1 to 5 stars to teach the ranker your taste.")
-    rated, more = ui.picks(key="picks", request=req["id"], items=result["items"],
-                           ratings=data.seed_ratings(req["seed"]))
+    clips = ss.get("rec_clips") if ss.get("rec_clips", {}).get("request") == req["id"] else {}
+    rated, more, evt = ui.picks(key="picks", request=req["id"], items=result["items"],
+                                ratings=data.seed_ratings(req["seed"]),
+                                clips=(clips or {}).get("uris"),
+                                clip_errors=(clips or {}).get("errors"))
+    if _previews(evt, req, result):
+        st.rerun()
 
     if more and more.get("request") == req["id"]:
         ss.rec_pending_seed = int(more["track_id"])
@@ -139,7 +168,7 @@ def render() -> None:
         stamp = (req["id"], int(rated["track_id"]), int(rated["stars"]))
         if ss.get("rec_last_rating") != stamp:  # the component repeats its last event on reruns
             ss.rec_last_rating = stamp
-            total, refit = data.rate(int(rated["track_id"]), int(rated["stars"]),
+            total, refit, _ = data.rate(int(rated["track_id"]), int(rated["stars"]),
                                      result["request_id"], req["seed"])
             if refit:
                 ss.rec_toast = (f"{total} ratings in. The ranker refit on them, "
@@ -148,5 +177,9 @@ def render() -> None:
                 st.rerun()
     with summary:
         ui.raw(_seed_card(seed, n), key="seed_card")
+    if st.button("Play all ten on the Listen page", icon=":material/headphones:", type="primary"):
+        nav.play_queue([nav.new_entry(item["track_id"], result["request_id"], req["seed"],
+                                      item["reasons"]) for item in result["items"]])
+        nav.go("listen")
     with st.expander("How this list was ranked"):
         ui.raw(_weights(result), key="rec_weights")

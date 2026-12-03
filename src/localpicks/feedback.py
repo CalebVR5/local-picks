@@ -13,7 +13,7 @@ import sqlite3
 from pathlib import Path
 
 from localpicks.hybrid import Recommendation
-from localpicks.preference import Rating
+from localpicks.preference import Listen, Rating
 
 
 def log_request(conn: sqlite3.Connection, rec: Recommendation, query: str | None = None) -> int:
@@ -74,12 +74,58 @@ def record_rating(
     return int(cursor.lastrowid), True
 
 
+def update_rating(conn: sqlite3.Connection, rating_id: int, stars: int) -> None:
+    """Change the stars of one rating (a correction, not a new rating)."""
+    if not 1 <= int(stars) <= 5:
+        raise ValueError(f"Stars must be 1 to 5, not {stars}.")
+    with conn:
+        conn.execute(
+            "UPDATE ratings SET stars = ?, rated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now')"
+            " WHERE rating_id = ?", (int(stars), rating_id))
+
+
 def load_ratings(conn: sqlite3.Connection) -> list[Rating]:
     """Every rating, oldest first."""
     return [
-        Rating(row["track_id"], row["seed_track_id"], row["stars"], row["request_id"])
+        Rating(row["track_id"], row["seed_track_id"], row["stars"], row["request_id"],
+               row["rated_at"])
         for row in conn.execute(
-            "SELECT track_id, seed_track_id, stars, request_id FROM ratings ORDER BY rating_id"
+            "SELECT track_id, seed_track_id, stars, request_id, rated_at FROM ratings"
+            " ORDER BY rating_id"
+        )
+    ]
+
+
+def log_listen(
+    conn: sqlite3.Connection,
+    track_id: int,
+    seconds_heard: float,
+    clip_seconds: float,
+    skipped: bool,
+    source: str,
+    request_id: int | None = None,
+    seed_track_id: int | None = None,
+) -> int:
+    """Store one clip play and return its listen_id."""
+    heard = min(max(float(seconds_heard), 0.0), float(clip_seconds))
+    with conn:
+        cursor = conn.execute(
+            "INSERT INTO listens (track_id, request_id, seed_track_id, source, seconds_heard,"
+            " clip_seconds, skipped) VALUES (?, ?, ?, ?, ?, ?, ?)",
+            (track_id, request_id, seed_track_id, source, round(heard, 2),
+             float(clip_seconds), int(bool(skipped))),
+        )
+    return int(cursor.lastrowid)
+
+
+def load_listens(conn: sqlite3.Connection) -> list[Listen]:
+    """Every clip play, oldest first."""
+    return [
+        Listen(row["track_id"], row["seed_track_id"], row["seconds_heard"],
+               row["clip_seconds"], bool(row["skipped"]), row["listened_at"])
+        for row in conn.execute(
+            "SELECT track_id, seed_track_id, seconds_heard, clip_seconds, skipped, listened_at"
+            " FROM listens ORDER BY listen_id"
         )
     ]
 
@@ -95,7 +141,7 @@ def request_ratings(conn: sqlite3.Connection, request_id: int) -> dict[int, int]
 
 
 def export_logs(conn: sqlite3.Connection, exports_dir: Path) -> dict[str, int]:
-    """Write rec_log.csv and ratings.csv; returns the row count of each."""
+    """Write rec_log.csv, ratings.csv and listens.csv; returns the row count of each."""
     exports_dir.mkdir(parents=True, exist_ok=True)
     counts = {}
     queries = {
@@ -110,6 +156,11 @@ def export_logs(conn: sqlite3.Connection, exports_dir: Path) -> dict[str, int]:
             " g.track_id, t.title, g.stars FROM ratings g"
             " LEFT JOIN tracks t ON t.track_id = g.track_id"
             " LEFT JOIN tracks s ON s.track_id = g.seed_track_id ORDER BY g.rating_id"
+        ),
+        "listens.csv": (
+            "SELECT l.listen_id, l.listened_at, l.source, l.request_id, l.seed_track_id,"
+            " l.track_id, t.title, l.seconds_heard, l.clip_seconds, l.skipped"
+            " FROM listens l LEFT JOIN tracks t ON t.track_id = l.track_id ORDER BY l.listen_id"
         ),
     }
     for name, sql in queries.items():

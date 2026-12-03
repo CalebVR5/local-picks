@@ -246,11 +246,41 @@ export default function (component) {
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>';
   let root = parentElement.querySelector('.lp-picks');
-  if (!root) { root = document.createElement('div'); root.className = 'lp-picks'; parentElement.appendChild(root); }
+  if (!root) { root = document.createElement('div'); root.className = 'lp-picks'; root._sid = Math.random().toString(36).slice(2); parentElement.appendChild(root); }
 
-  const stop = () => {
-    root.querySelectorAll('.lp-pick.playing').forEach((c) => c.classList.remove('playing'));
-    if (root._audio) { root._audio.pause(); root._audio = null; }
+  // Events go out through one trigger, batched per tick (stopping one clip and starting another).
+  const send = (evt) => {
+    (root._out = root._out || []).push(evt);
+    if (root._flush) return;
+    root._flush = true;
+    queueMicrotask(() => { root._flush = false; root._n = (root._n || 0) + 1; setTriggerValue('evt', { sid: root._sid, n: root._n, events: root._out }); root._out = []; });
+  };
+  const stop = (ended = false) => {
+    const a = root._audio;
+    if (a && root._playing != null && root._started) {
+      const len = isFinite(a.duration) && a.duration > 0 ? a.duration : 30;
+      send({ type: 'listen', track_id: root._playing, heard: ended ? len : Math.max(root._heard || 0, a.currentTime || 0),
+             clip_seconds: len, skipped: !ended, request: root._playReq });
+    }
+    root.querySelectorAll('.lp-pick.playing, .lp-pick.loading').forEach((c) => c.classList.remove('playing', 'loading'));
+    if (a) { a.onended = a.ontimeupdate = null; a.pause(); }
+    root._audio = null; root._playing = null; root._want = null; root._started = false; root._heard = 0;
+  };
+  const start = (id, uri) => {
+    const card = root.querySelector(`.lp-pick[data-id="${id}"]`);
+    if (!card) return;
+    const a = new Audio(uri);
+    root._audio = a; root._playing = id; root._want = null; root._heard = 0; root._playReq = data.request;
+    card.classList.add('loading');
+    a.onplaying = () => {
+      root._started = true;
+      card.classList.remove('loading');
+      card.style.setProperty('--len', `${isFinite(a.duration) ? a.duration : 30}s`);
+      card.classList.add('playing');
+    };
+    a.ontimeupdate = () => { root._heard = Math.max(root._heard || 0, a.currentTime); };
+    a.onended = () => stop(true);
+    a.play().catch(() => stop());
   };
 
   if (root._req !== data.request) {
@@ -273,7 +303,7 @@ export default function (component) {
         <div class="lp-rank">${i + 1}</div>
         <div class="lp-cover" style="--c:${p.color};--a:${id * 47 % 360};--px:${28 + id * 13 % 46}%;--py:${26 + id * 29 % 48}%"><div class="disc"></div><div class="sleeve"></div></div>
         <div class="lp-pick-ttl"><b>${esc(p.title)}</b><span>${esc(p.byline)}</span></div>
-        <div class="lp-prev"><button type="button" class="lp-play" aria-label="Play preview of ${esc(p.title)}" title="${p.preview_url ? 'Play preview' : 'Preview is silent until the library is connected'}"></button>
+        <div class="lp-prev"><button type="button" class="lp-play" aria-label="Play preview of ${esc(p.title)}" title="Play a 30-second preview"></button>
           <div class="lp-wave" aria-hidden="true"><div class="cold">${bars}</div><div class="hot">${bars}</div></div></div>
         <div class="lp-stars" role="group" aria-label="Rate ${esc(p.title)}">${stars}</div>
         <div class="lp-match" title="Match with your seed song"><svg viewBox="0 0 62 62"><circle class="t" cx="31" cy="31" r="26"/><circle class="p" cx="31" cy="31" r="26"/></svg>
@@ -310,34 +340,51 @@ export default function (component) {
       return;
     }
     if (e.target.closest('.lp-play')) {
-      const was = card.classList.contains('playing');
+      const id = pick.track_id;
+      const was = root._playing === id || root._want === id;
       stop();
       if (was) return;
-      card.classList.add('playing');
-      if (pick.preview_url) { root._audio = new Audio(pick.preview_url); root._audio.play().catch(() => {}); }
+      if (data.clips[id]) { start(id, data.clips[id]); return; }
+      root._want = id;
+      card.classList.add('loading');
+      send({ type: 'play', track_id: id, request: data.request });
     }
   };
-  root.onanimationend = (e) => { if (e.animationName === 'lp-playhead') stop(); };
+  // A clip asked for on the last click has arrived: play it.
+  if (root._want != null && data.clips[root._want]) start(root._want, data.clips[root._want]);
+  else if (root._want != null && data.clip_errors[root._want]) {
+    root.querySelectorAll('.lp-pick.loading').forEach((c) => c.classList.remove('loading'));
+    root._want = null;
+  }
+  // Stop the clip when the page is left (the element leaves the document).
+  return () => setTimeout(() => { if (!root.isConnected) stop(); }, 0);
 }
 """
 
 _picks = st.components.v2.component("lp_picks", js=_PICKS_JS, isolate_styles=False)
 
 
-def picks(*, key: str, request: int, items: list[dict],
-          ratings: dict[int, int]) -> tuple[dict | None, dict | None]:
-    """Show ranked picks. Returns (rated, more) for this script run.
+def picks(*, key: str, request: int, items: list[dict], ratings: dict[int, int],
+          clips: dict[int, str] | None = None,
+          clip_errors: dict[int, str] | None = None) -> tuple[dict | None, dict | None, dict | None]:
+    """Show ranked picks. Returns (rated, more, evt) for this script run.
 
     `rated` is {"track_id", "stars", "request"} when a pick is rated and
     `more` is {"track_id", "request"} when "More like this" is clicked.
+    `evt` is {"n", "events"}: "play" asks for a pick's clip (pass it back in
+    `clips`, as a data URI, or the reason it failed in `clip_errors`); "listen"
+    reports a preview that stopped, with seconds heard and whether it was cut short.
     """
     result = _picks(
         key=key,
-        data={"request": request, "picks": items, "ratings": {str(k): v for k, v in ratings.items()}},
+        data={"request": request, "picks": items, "ratings": {str(k): v for k, v in ratings.items()},
+              "clips": {str(k): v for k, v in (clips or {}).items()},
+              "clip_errors": {str(k): v for k, v in (clip_errors or {}).items()}},
         on_rated_change=lambda: None,
         on_more_change=lambda: None,
+        on_evt_change=lambda: None,
     )
-    return result.rated, result.more
+    return result.rated, result.more, result.evt
 
 
 # --------------------------------------------------------------------------
@@ -507,3 +554,149 @@ def library_map(*, key: str, points: list[dict], mode: str, legend: dict,
         on_selected_change=lambda: None,
     )
     return result.selected
+
+
+# --------------------------------------------------------------------------
+# Player: now playing, progress, skip, stars and the queue
+# --------------------------------------------------------------------------
+
+_PLAYER_JS = r"""
+export default function (component) {
+  const { data, parentElement, setTriggerValue } = component;
+  const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>';
+  const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+  let root = parentElement.querySelector(':scope > .lp-player');
+  if (!root) {
+    root = document.createElement('div');
+    root.className = 'lp-player';
+    parentElement.appendChild(root);
+    root._n = 0;
+    root._sid = Math.random().toString(36).slice(2);
+    root._audio = new Audio();
+    root._audio.preload = 'auto';
+  }
+  const audio = root._audio;
+  // Events go out through one trigger, batched per tick, so two at once never clobber each other.
+  const send = (evt) => {
+    (root._out = root._out || []).push(evt);
+    if (root._flush) return;
+    root._flush = true;
+    queueMicrotask(() => { root._flush = false; root._n += 1; setTriggerValue('evt', { sid: root._sid, n: root._n, events: root._out }); root._out = []; });
+  };
+  const heard = () => Math.max(root._heard || 0, audio.currentTime || 0);
+  const clipLen = () => (isFinite(audio.duration) && audio.duration > 0 ? audio.duration : data.clip_seconds);
+
+  const t = data.track;
+  const sig = `${data.qid}|${data.stars}|${data.queue.map((q) => q.qid + q.state).join(',')}|${data.error || ''}|${data.clip ? 1 : 0}`;
+  if (root._sig !== sig) {
+    root._sig = sig;
+    const stars = [1, 2, 3, 4, 5].map((n) => `<button type="button" data-star="${n}" class="${n <= data.stars ? 'lit' : ''}" aria-label="Rate ${n} star${n > 1 ? 's' : ''}" aria-pressed="${n === data.stars}">${STAR}</button>`).join('');
+    const reasons = (t.reasons || []).map((r, j) => `<div class="lp-reason" style="--j:${j};--d:0ms"><b>${esc(r.label)}</b><span>${esc(r.detail)}</span></div>`).join('');
+    const about = reasons ? `<div class="lp-reasons">${reasons}</div>` : (t.description ? `<p class="lp-about">${esc(t.description)}</p>` : '');
+    const queue = data.queue.map((q, i) => `
+      <li class="lp-q ${q.state}" style="--c:${q.color};--i:${i}">
+        ${q.state === 'next' ? `<button type="button" data-jump="${q.qid}" aria-label="Play ${esc(q.title)} now">` : '<div>'}
+          <span class="mark" aria-hidden="true"></span>
+          <span class="tx"><b>${esc(q.title)}</b><span>${esc(q.byline)}</span></span>
+          ${q.radio ? '<em>Radio</em>' : ''}${q.state === 'skipped' ? '<em class="sk">Skipped</em>' : ''}
+        ${q.state === 'next' ? '</button>' : '</div>'}
+      </li>`).join('');
+    root.innerHTML = `
+      <section class="lp-now" style="--c:${t.color}" aria-label="Now playing">
+        <div class="lp-deckart"><div class="lp-cover" style="--c:${t.color};--a:${t.track_id * 47 % 360};--px:${28 + t.track_id * 13 % 46}%;--py:${26 + t.track_id * 29 % 48}%"><div class="disc"></div><div class="sleeve"></div></div></div>
+        <div class="lp-nowtx">
+          <span class="lp-kicker">${esc(t.kicker)}</span>
+          <h3>${esc(t.title)}</h3>
+          <p>${esc(t.byline)}</p>
+          <div class="lp-chips">${(t.chips || []).map((c, i) => `<span class="lp-chip${i === 0 ? ' dot' : ' soft'}"${i === 0 ? ` style="--c:${t.color}"` : ''}>${esc(c)}</span>`).join('')}</div>
+        </div>
+        <div class="lp-transport">
+          <button type="button" class="lp-bigplay" aria-label="Play" ${data.clip ? '' : 'disabled'}></button>
+          <div class="lp-progress"><div class="lp-bar2" role="progressbar" aria-label="Clip progress" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+            <div class="lp-times"><span class="cur">0:00</span><span class="len">${fmt(data.clip_seconds)}</span></div></div>
+          <button type="button" class="lp-skip" aria-label="${data.error ? 'Next track' : 'Skip to the next track'}">${data.error ? 'Next' : 'Skip'}</button>
+        </div>
+        ${data.error ? `<div class="lp-clipwarn" role="status">${esc(data.error)}</div>` : ''}
+        <div class="lp-rate"><span>Your rating</span><div class="lp-stars" role="group" aria-label="Rate ${esc(t.title)}">${stars}</div></div>
+        ${about}
+      </section>
+      <section class="lp-queue" aria-label="Queue"><h4>Queue</h4><ol>${queue}</ol>
+        <p class="lp-qnote">When the queue runs out, radio keeps going from the last track you did not skip.</p></section>`;
+  }
+
+  const bar = root.querySelector('.lp-bar2 i'), cur = root.querySelector('.cur'), len = root.querySelector('.len');
+  const btn = root.querySelector('.lp-bigplay');
+  const paint = () => {
+    const d = clipLen(), p = d ? Math.min(1, (audio.currentTime || 0) / d) : 0;
+    bar.style.transform = `scaleX(${p})`;
+    cur.textContent = fmt(audio.currentTime || 0);
+    len.textContent = fmt(d);
+    root.querySelector('.lp-bar2').setAttribute('aria-valuenow', String(Math.round(p * 100)));
+    const playing = !audio.paused && !audio.ended;
+    root.classList.toggle('playing', playing);
+    btn.setAttribute('aria-label', playing ? 'Pause' : 'Play');
+  };
+
+  if (root._qid !== data.qid) {           // a new track: load it, and play if allowed
+    root._qid = data.qid;
+    root._heard = 0;
+    audio.pause();
+    if (data.clip) {
+      audio.src = data.clip;
+      audio.currentTime = 0;
+      if (data.autoplay) audio.play().catch(() => paint());
+    } else {
+      audio.removeAttribute('src');
+      audio.load();
+    }
+  }
+  audio.ontimeupdate = () => { root._heard = Math.max(root._heard || 0, audio.currentTime); paint(); };
+  audio.onplay = audio.onpause = paint;
+  audio.onended = () => { paint(); send({ type: 'ended', qid: root._qid, heard: clipLen(), clip_seconds: clipLen() }); };
+  paint();
+
+  root.onclick = (e) => {
+    if (e.target.closest('.lp-bigplay')) {
+      if (audio.paused) audio.play().then(() => send({ type: 'started', qid: root._qid })).catch(() => {});
+      else audio.pause();
+      return;
+    }
+    if (e.target.closest('.lp-skip')) {
+      audio.pause();
+      send({ type: 'skip', qid: root._qid, heard: heard(), clip_seconds: clipLen() });
+      return;
+    }
+    const jump = e.target.closest('[data-jump]');
+    if (jump) {
+      audio.pause();
+      send({ type: 'jump', qid: root._qid, target: Number(jump.dataset.jump), heard: heard(), clip_seconds: clipLen() });
+      return;
+    }
+    const star = e.target.closest('[data-star]');
+    if (star) {
+      const n = Number(star.dataset.star);
+      [...star.parentElement.querySelectorAll('button')].forEach((b, k) => {
+        b.classList.remove('pop'); void b.offsetWidth;
+        b.classList.toggle('lit', k < n);
+        b.setAttribute('aria-pressed', String(k + 1 === n));
+        if (k < n) { b.style.setProperty('--n', k); b.classList.add('pop'); }
+      });
+      send({ type: 'rate', qid: root._qid, stars: n });
+    }
+  };
+  // Stop the clip when the page is left (the element leaves the document).
+  return () => setTimeout(() => { if (!root.isConnected) audio.pause(); }, 0);
+}
+"""
+
+_player = st.components.v2.component("lp_player", js=_PLAYER_JS, isolate_styles=False)
+
+
+def player(*, key: str, data: dict) -> dict | None:
+    """Show the player. Returns {"n", "events": [...]} on the run after an event.
+
+    Event types: started, ended, skip, jump (with target), rate (with stars).
+    ended, skip and jump carry the qid playing, seconds heard and clip length.
+    """
+    return _player(key=key, data=data, on_evt_change=lambda: None).evt

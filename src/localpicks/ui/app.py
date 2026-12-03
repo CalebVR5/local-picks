@@ -4,7 +4,7 @@ Run from the project root:
 
     uv run streamlit run src/localpicks/ui/app.py
 
-Library, Recommend and Map read the real library through localpicks.ui.data.
+Library, Recommend, Listen and Map read the real library through localpicks.ui.data.
 The folder scan and the Evaluate page still show sample runs.
 """
 
@@ -13,7 +13,7 @@ from __future__ import annotations
 import streamlit as st
 
 from localpicks.ui import data, sample, theme
-from localpicks.ui.views import evaluate, library, map as map_view, recommend
+from localpicks.ui.views import evaluate, library, listen, map as map_view, recommend
 
 st.set_page_config(page_title="LocalPicks", page_icon=":material/album:", layout="wide",
                    initial_sidebar_state="auto")
@@ -24,6 +24,8 @@ PAGES = {
                        url_path="library", default=True),
     "recommend": st.Page(recommend.render, title="Recommend", icon=":material/auto_awesome:",
                          url_path="recommend"),
+    "listen": st.Page(listen.render, title="Listen", icon=":material/headphones:",
+                      url_path="listen"),
     "map": st.Page(map_view.render, title="Map", icon=":material/bubble_chart:", url_path="map"),
     "evaluate": st.Page(evaluate.render, title="Evaluate", icon=":material/monitoring:",
                         url_path="evaluate"),
