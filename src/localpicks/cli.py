@@ -148,7 +148,8 @@ def _describe_track(row) -> str:
 
 
 def _cmd_recommend(
-    config: Config, seed_text: str | None, track_id: int | None, count: int
+    config: Config, seed_text: str | None, track_id: int | None, count: int,
+    audio_only: bool = False, log: bool = True,
 ) -> int:
     from localpicks.search import (
         find_seeds,
@@ -179,6 +180,8 @@ def _cmd_recommend(
                 return 1
             seed = matches[0]
 
+        if not audio_only:
+            return _hybrid_recommend(config, conn, seed, count, log)
         started = time.perf_counter()
         results = nearest_tracks(conn, index, seed, count)
         milliseconds = (time.perf_counter() - started) * 1000
@@ -191,6 +194,47 @@ def _cmd_recommend(
         bpm = f"{item.bpm:.0f} BPM" if item.bpm is not None else "BPM n/a"
         print(f"{rank:>3}. {item.similarity:.3f}  {item.title} [{label}]  {bpm}")
     print(f"Searched in {milliseconds:.1f} ms")
+    return 0
+
+
+def _hybrid_recommend(config: Config, conn, seed, count: int, log: bool) -> int:
+    from localpicks.feedback import load_ratings, log_request
+    from localpicks.hybrid import HybridIndex
+    from localpicks.library import load_library
+    from localpicks.preference import fit_preferences
+
+    started = time.perf_counter()
+    library = load_library(conn, config.cache_dir)
+    index = HybridIndex(library)
+    model = fit_preferences(index, load_ratings(conn))
+    load_ms = (time.perf_counter() - started) * 1000
+    rec = index.recommend(seed["track_id"], count=count, preferences=model)
+    request_id = log_request(conn, rec) if log else None
+
+    learned = f", weights refit on {rec.ratings_used} ratings" if rec.ratings_used else ""
+    print(f"Seed: {_describe_track(seed)} (track {seed['track_id']}){learned}")
+    for rank, pick in enumerate(rec.picks, start=1):
+        track = library.track(pick.track_id)
+        label = track.source_label or track.soundtrack or "unknown source"
+        print(f"{rank:>3}. {pick.match:.2f}  {track.title} [{label}]")
+        for reason in pick.reasons:
+            print(f"        {reason['label']}: {reason['detail']}")
+    logged = f"; logged as request {request_id}" if request_id else ""
+    print(f"Ranked in {rec.latency_ms:.1f} ms after {load_ms:.0f} ms loading{logged}")
+    return 0
+
+
+def _cmd_export_logs(config: Config) -> int:
+    from localpicks.feedback import export_logs
+
+    conn = connect(config.db_path)
+    try:
+        init_db(conn)
+        counts = export_logs(conn, config.exports_dir)
+    finally:
+        conn.close()
+    for name, rows in counts.items():
+        print(f"{config.exports_dir / name}: {rows} rows")
     return 0
 
 
@@ -876,11 +920,16 @@ def _build_parser() -> argparse.ArgumentParser:
     features.add_argument("--device", choices=["auto", "mps", "cpu"], default="auto")
     features.add_argument("--model", choices=["clap", "mert"], default="clap")
     commands.add_parser("build-index", help="build the vector search index")
-    recommend = commands.add_parser("recommend", help="find the nearest tracks")
+    recommend = commands.add_parser("recommend", help="recommend tracks for a seed (hybrid ranker)")
     target = recommend.add_mutually_exclusive_group(required=True)
     target.add_argument("--seed", help="title of the seed track")
     target.add_argument("--track-id", type=int, help="ID of the seed track")
     recommend.add_argument("--count", type=int, default=10, help="results to return")
+    recommend.add_argument("--audio-only", action="store_true",
+                           help="plain CLAP nearest neighbours, the Update 1 baseline")
+    recommend.add_argument("--no-log", action="store_true",
+                           help="do not record this request in rec_log")
+    commands.add_parser("export-logs", help="write rec_log.csv and ratings.csv")
     suggest = commands.add_parser("groups-suggest", help="write title groups for review")
     suggest.add_argument("--force", action="store_true", help="overwrite the review file")
     commands.add_parser("groups-apply", help="load reviewed title groups")
@@ -937,7 +986,10 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "build-index":
             return _cmd_build_index(config)
         if args.command == "recommend":
-            return _cmd_recommend(config, args.seed, args.track_id, args.count)
+            return _cmd_recommend(config, args.seed, args.track_id, args.count,
+                                  args.audio_only, not args.no_log)
+        if args.command == "export-logs":
+            return _cmd_export_logs(config)
         if args.command == "groups-suggest":
             return _cmd_groups_suggest(config, args.force)
         if args.command == "groups-apply":

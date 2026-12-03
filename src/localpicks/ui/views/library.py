@@ -6,7 +6,7 @@ from html import escape
 
 import streamlit as st
 
-from localpicks.ui import components as ui, nav, sample
+from localpicks.ui import components as ui, data, nav, sample
 
 PAGE_SIZE = 25
 
@@ -15,7 +15,7 @@ COLUMNS = {
     "title": ("Title", lambda t: t["title"].lower(), ""),
     "soundtrack": ("Soundtrack", lambda t: t["soundtrack"], "c-soundtrack"),
     "source": ("Source", lambda t: t["source_label"], "c-source"),
-    "year": ("Year", lambda t: t["year"], "c-year num"),
+    "year": ("Year", lambda t: t["year"] or 0, "c-year num"),
     "cluster": ("Cluster", lambda t: t["cluster_name"], "c-cluster"),
     "mood": ("Mood", None, "c-mood"),
     "bpm": ("BPM", lambda t: t["bpm"], "c-bpm num"),
@@ -42,18 +42,18 @@ def _head(sort: tuple[str, bool]) -> str:
 
 
 def _row(t: dict) -> str:
-    color = sample.CLUSTER_COLORS[t["cluster_id"]]
+    color = data.cluster_color(t["cluster_id"])
     title, tid = escape(t["title"]), t["track_id"]
     return (
         f'<tr><td><div class="lp-song">{ui.cover(tid, color)}<div class="tx"><b title="{title}">{title}</b>'
-        f'<span>{escape(t["composer"])}</span></div></div></td>'
-        f'<td class="c-soundtrack">{escape(sample.SOUNDTRACK_SHORT[t["soundtrack"]])}</td>'
+        f'<span>{escape(t["composer"] or data.soundtrack_short(t["soundtrack"]))}</span></div></div></td>'
+        f'<td class="c-soundtrack">{escape(data.soundtrack_short(t["soundtrack"]))}</td>'
         f'<td class="c-source">{escape(t["source_label"])}</td>'
-        f'<td class="c-year num">{t["year"]}</td>'
+        f'<td class="c-year num">{t["year"] or ""}</td>'
         f'<td class="c-cluster"><span class="lp-dot" style="--c:{color}">{escape(t["cluster_name"])}</span></td>'
         f'<td class="c-mood">{escape(", ".join(t["moods"]))}</td>'
         f'<td class="c-bpm num">{t["bpm"]:.0f}</td>'
-        f'<td class="c-key">{escape(t["musical_key"])} {t["mode"]}</td>'
+        f'<td class="c-key">{escape(t["musical_key"])} {escape(t["mode"])}</td>'
         f'<td class="c-length num">{ui.duration(t["duration_seconds"])}</td>'
         f'<td class="lp-acts">'
         f'<button type="button" data-act="similar" data-id="{tid}" aria-label="Find tracks similar to {title}" title="Recommend songs like this one">Similar</button>'
@@ -82,7 +82,7 @@ def _table(found: list[dict], sort: tuple[str, bool], page: int) -> str:
 def _ribbon(active: list[str]) -> str:
     """Clusters drawn to scale. Each segment is a button that filters the list."""
     segs = ""
-    for i, c in enumerate(sample.cluster_summary()):
+    for i, c in enumerate(data.cluster_summary()):
         on = c["name"] in active
         cls = "on" if on else ("off" if active else "")
         segs += (f'<button type="button" class="{cls}" data-act="cluster" data-id="{escape(c["name"])}" '
@@ -109,7 +109,7 @@ def render() -> None:
     ss.setdefault("lib_page", 0)
     ss.setdefault("lib_sort", ("title", False))
     ss.setdefault("lib_cluster", [])
-    s = sample.library_stats()
+    s = data.library_stats()
 
     ui.page_head("Library", "Search and filter your tracks, or scan a folder to add more.",
                  facts=[(s["tracks"], "tracks"), (s["hours"], "hours"),
@@ -117,7 +117,7 @@ def render() -> None:
 
     # ---- music folder -----------------------------------------------------
     c1, c2 = st.columns([5, 1], vertical_alignment="bottom")
-    folder = c1.text_input("Music folder", value="~/Music", placeholder="/Volumes/SSD/Music",
+    folder = c1.text_input("Music folder", value=str(data.config().library_path or "~/Music"), placeholder="/Volumes/SSD/Music",
                            help="MP3, FLAC and WAV files in this folder and its subfolders are read.")
     scanning = ss.scan_run != ss.scan_completed
     if c2.button("Scanning" if scanning else "Scan folder", type="primary", width="stretch",
@@ -135,7 +135,7 @@ def render() -> None:
             idle=("Ready", "Choose a folder and scan it"),
             running_text=f"Scanning {s['tracks']:,} tracks",
             done=(f"{s['tracks']:,} tracks", "Scan finished"),
-            files=sample.scan_file_names(),
+            files=data.scan_file_names(),
         )
         if finished and ss.scan_completed != ss.scan_run:
             ss.scan_completed = ss.scan_run
@@ -145,7 +145,7 @@ def render() -> None:
 
     # ---- filters ----------------------------------------------------------
     ui.heading("Tracks")
-    opts = sample.filter_options()
+    opts = data.filter_options()
     f = st.columns([2.4, 1, 1, 1.2])
     query = f[0].text_input("Search", placeholder="Title, composer or source", key="lib_q",
                             on_change=_first_page, icon=":material/search:")
@@ -156,7 +156,7 @@ def render() -> None:
                           format_func=str.capitalize)
     soundtrack = f[3].selectbox("Soundtrack", opts["soundtrack"], index=None, key="lib_st",
                                 placeholder="Any soundtrack", on_change=_first_page,
-                                format_func=sample.SOUNDTRACK_SHORT.get)
+                                format_func=data.soundtrack_short)
 
     picked = ui.interactive(_ribbon(ss.lib_cluster), key="ribbon")
     if picked:  # a click on the ribbon toggles that cluster
@@ -166,7 +166,7 @@ def render() -> None:
         _first_page()
         st.rerun()
 
-    found = sample.search(query, ss.lib_cluster, [style] if style else (), [mood] if mood else (),
+    found = data.search(query, ss.lib_cluster, [style] if style else (), [mood] if mood else (),
                           [soundtrack] if soundtrack else ())
     col, desc = ss.lib_sort
     found = sorted(found, key=COLUMNS[col][1], reverse=desc)

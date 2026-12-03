@@ -272,7 +272,7 @@ export default function (component) {
       return `<article class="lp-pick" data-id="${id}" style="--i:${i};--c:${p.color};--score:${p.score}">
         <div class="lp-rank">${i + 1}</div>
         <div class="lp-cover" style="--c:${p.color};--a:${id * 47 % 360};--px:${28 + id * 13 % 46}%;--py:${26 + id * 29 % 48}%"><div class="disc"></div><div class="sleeve"></div></div>
-        <div class="lp-pick-ttl"><b>${esc(p.title)}</b><span>${esc(p.composer)}, ${esc(p.source_label)} in ${esc(p.soundtrack_short)}</span></div>
+        <div class="lp-pick-ttl"><b>${esc(p.title)}</b><span>${esc(p.byline)}</span></div>
         <div class="lp-prev"><button type="button" class="lp-play" aria-label="Play preview of ${esc(p.title)}" title="${p.preview_url ? 'Play preview' : 'Preview is silent until the library is connected'}"></button>
           <div class="lp-wave" aria-hidden="true"><div class="cold">${bars}</div><div class="hot">${bars}</div></div></div>
         <div class="lp-stars" role="group" aria-label="Rate ${esc(p.title)}">${stars}</div>

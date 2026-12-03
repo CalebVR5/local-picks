@@ -76,6 +76,30 @@ uv run localpicks label-check
 uv run localpicks label-eval    # precision, recall and the by-field graph
 ```
 
+## Recommending and ratings
+
+`localpicks recommend` ranks tracks for a seed with the hybrid recommender.
+Each track gets seven scores against the seed: CLAP and MERT similarity
+(as library percentiles), tag overlap, texture, tempo, key and same cluster. The
+weighted mean, led by the two audio models, is the match score. Versions
+of the seed's song are left out, each song appears at most once, and MMR
+re-ranks the top 100 so the list is not ten copies of one sound. Every pick
+carries up to three reasons.
+
+Ratings (1 to 5 stars, given in the app) go to the `ratings` table. Every
+10 ratings a ridge-regression preference model refits. It re-weights the seven
+scores and adds a small taste bonus for the kind of music you rate highly.
+Every list shown, in the app or from the CLI, is logged in `rec_log` with its
+component scores, weights and latency.
+
+```bash
+uv run localpicks recommend --seed "Gravity Man"       # hybrid, logged
+uv run localpicks recommend --track-id 446 --no-log    # not logged
+uv run localpicks recommend --track-id 446 --audio-only  # CLAP-only baseline
+uv run localpicks export-logs                           # exports/rec_log.csv, ratings.csv
+uv run streamlit run src/localpicks/ui/app.py           # the app
+```
+
 ## Tests
 
 ```bash

@@ -361,6 +361,12 @@ th.num .lp-sort { flex-direction: row-reverse; }
 .lp-bar.ours .ln + .ln i { background: linear-gradient(90deg, #b9762a, var(--amber)); box-shadow: none; }
 .lp-bar .ln b { font-size: .84rem; font-variant-numeric: tabular-nums; font-weight: 600; color: var(--dim); animation: lp-fade .5s both; animation-delay: calc(700ms + var(--i) * 110ms); }
 .lp-bar.ours .ln b { color: var(--paper); }
+.lp-weights { height: auto; }
+.lp-weights .lp-bar { grid-template-columns: 118px 1fr 48px; }
+.lp-weights .lp-bar .ln i { max-width: calc(100% - 48px); width: calc(var(--v) * 200%); }
+.lp-weights .lp-bar em { font-style: normal; font-size: .8rem; font-variant-numeric: tabular-nums; text-align: right; }
+.lp-weights .lp-bar em.up { color: var(--sage); }
+.lp-weights .lp-bar em.down { color: var(--coral); }
 .lp-key { display: flex; gap: 18px; color: var(--dim); font-size: .82rem; margin-top: 18px; }
 .lp-key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: #4d6a70; margin-right: 7px; vertical-align: -1px; }
 .lp-key span + span i { background: #35505a; }

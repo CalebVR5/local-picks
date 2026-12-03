@@ -4,14 +4,15 @@ Run from the project root:
 
     uv run streamlit run src/localpicks/ui/app.py
 
-The app is a shell for now: every page reads from localpicks.ui.sample.
+Library, Recommend and Map read the real library through localpicks.ui.data.
+The folder scan and the Evaluate page still show sample runs.
 """
 
 from __future__ import annotations
 
 import streamlit as st
 
-from localpicks.ui import sample, theme
+from localpicks.ui import data, sample, theme
 from localpicks.ui.views import evaluate, library, map as map_view, recommend
 
 st.set_page_config(page_title="LocalPicks", page_icon=":material/album:", layout="wide",
@@ -36,12 +37,12 @@ with st.sidebar:
             '<div class="lp-brand-tag">Picks from the music you own</div></div></div>')
     for page in PAGES.values():
         st.page_link(page, label=page.title, icon=page.icon)
-    s = sample.library_stats()
+    s = data.library_stats()
     mix = "".join(f'<i style="flex:{c["count"]};--c:{c["color"]};--i:{i}" '
                   f'title="{c["name"]}: {c["count"]} tracks"></i>'
-                  for i, c in enumerate(sample.cluster_summary()))
-    note = ('<div class="lp-side-note">Sample data. Scanning, ranking and evaluation '
-            "are not connected yet.</div>") if sample.IS_SAMPLE else ""
+                  for i, c in enumerate(data.cluster_summary()))
+    note = ('<div class="lp-side-note">The folder scan and the Evaluate page still show '
+            "sample runs.</div>") if sample.IS_SAMPLE else ""
     st.html(f'<div class="lp-side-card">'
             f'<div class="lp-side-row"><b>{s["tracks"]:,}</b><span>tracks indexed</span></div>'
             f'<div class="lp-side-row"><b>{s["hours"]:.1f}</b><span>hours of audio</span></div>'

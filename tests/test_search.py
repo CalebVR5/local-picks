@@ -166,7 +166,8 @@ def test_cli_prints_ranked_results(config_file, capsys, monkeypatch):
     monkeypatch.setattr("localpicks.store.CLAP_MODEL_ID", MODEL)
     main(["--config", str(path), "build-index"])
 
-    code = main(["--config", str(path), "recommend", "--seed", "Alpha", "--count", "1"])
+    code = main(["--config", str(path), "recommend", "--seed", "Alpha", "--count", "1",
+                 "--audio-only"])
 
     output = capsys.readouterr().out
     assert code == 0
